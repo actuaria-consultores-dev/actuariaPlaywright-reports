@@ -1,0 +1,62 @@
+[LOG] Using Firebase Production Services for environment: stage [2:08:19 PM]
+[WARNING] [PostHog.js] Events are being dropped because the user agent looks like a bot. Set `opt_out_useragent_filter: true` to capture them, e.g. in end-to-end tests. Note that logs from `captureLog` are not subject to this filter. [2:08:20 PM]
+[LOG] trackEvent view_login {timestamp: 2026-12-10T14:08:23.050Z} [2:08:23 PM]
+[LOG] Using Firebase Production Services for environment: stage [2:08:24 PM]
+[INFO] Versión del cliente {modulo: host, version: 2.0.3, build: 2026-12-09T22:55:42.670Z} [2:08:25 PM]
+[WARNING] [PostHog.js] Events are being dropped because the user agent looks like a bot. Set `opt_out_useragent_filter: true` to capture them, e.g. in end-to-end tests. Note that logs from `captureLog` are not subject to this filter. [2:08:25 PM]
+[LOG] Using Firebase Production Services for environment: stage [2:08:26 PM]
+[INFO] Versión del cliente {modulo: host, version: 2.0.3, build: 2026-12-09T22:55:42.670Z} [2:08:27 PM]
+[WARNING] [PostHog.js] Events are being dropped because the user agent looks like a bot. Set `opt_out_useragent_filter: true` to capture them, e.g. in end-to-end tests. Note that logs from `captureLog` are not subject to this filter. [2:08:28 PM]
+❌ CONSOLE ERROR: [OCULTO] FirebaseError: Firebase: Error (auth/user-[OCULTO]
+    at createErrorInternal (https://act-compass-stage-proj.firebaseapp.com/assets/pagos-CSN3NWO3.js:10879:41)
+    at _fail (https://act-compass-stage-proj.firebaseapp.com/assets/pagos-CSN3NWO3.js:10844:11)
+    at _performFetchWithErrorHandling (https://act-compass-stage-proj.firebaseapp.com/assets/pagos-CSN3NWO3.js:11341:17)
+    at async requestSts[OCULTO]
+    at async Sts[OCULTO] (https://act-compass-stage-proj.firebaseapp.com/assets/pagos-CSN3NWO3.js:11965:58)
+    at async Sts[OCULTO] (https://act-compass-stage-proj.firebaseapp.com/assets/pagos-CSN3NWO3.js:11956:13)
+    at async _logoutIfInvalidated (https://act-compass-stage-proj.firebaseapp.com/assets/pagos-CSN3NWO3.js:11636:16)
+    at async UserImpl.getId[OCULTO]
+    at async check[OCULTO] (https://act-compass-stage-proj.firebaseapp.com/assets/index-C9Q7EPTR.js:30347:11)
+❌ CONSOLE ERROR: Token expirado: FirebaseError: Firebase: Error (auth/user-token-expired).
+    at createErrorInternal (https://act-compass-stage-proj.firebaseapp.com/assets/pagos-CSN3NWO3.js:10879:41)
+    at _fail (https://act-compass-stage-proj.firebaseapp.com/assets/pagos-CSN3NWO3.js:10844:11)
+    at _performFetchWithErrorHandling (https://act-compass-stage-proj.firebaseapp.com/assets/pagos-CSN3NWO3.js:11341:17)
+    at async requestStsToken (https://act-compass-stage-proj.firebaseapp.com/assets/pagos-CSN3NWO3.js:11873:22)
+    at async StsTokenManager.refresh (https://act-compass-stage-proj.firebaseapp.com/assets/pagos-CSN3NWO3.js:11965:58)
+    at async StsTokenManager.getToken (https://act-compass-stage-proj.firebaseapp.com/assets/pagos-CSN3NWO3.js:11956:13)
+    at async _logoutIfInvalidated (https://act-compass-stage-proj.firebaseapp.com/assets/pagos-CSN3NWO3.js:11636:16)
+    at async UserImpl.getIdToken (https://act-compass-stage-proj.firebaseapp.com/assets/pagos-CSN3NWO3.js:12057:29)
+    at async checkTokenValidity (https://act-compass-stage-proj.firebaseapp.com/assets/index-C9Q7EPTR.js:30347:11)
+❌ CONSOLE ERROR: {error: AxiosError: Request failed with status code 401
+    at settle (https://act-compass-stage-proj.fireb…, message: Jwt is missing, content: Object}
+❌ CONSOLE ERROR: {error: AxiosError: Request failed with status code 401
+    at settle (https://act-compass-stage-proj.fireb…, message: Jwt is missing, content: Object}
+[LOG] trackEvent view_login {timestamp: 2026-12-10T14:09:27.422Z} [2:09:27 PM]
+
+⚠️  2 error(s) detected during test execution:
+  1. Token expirado: FirebaseError: Firebase: Error (auth/user-token-expired).
+    at createErrorInternal (https://act-compass-stage-proj.firebaseapp.com/assets/pagos-CSN3NWO3.js:10879:41)
+    at _fail (https://act-compass-stage-proj.firebaseapp.com/assets/pagos-CSN3NWO3.js:10844:11)
+    at _performFetchWithErrorHandling (https://act-compass-stage-proj.firebaseapp.com/assets/pagos-CSN3NWO3.js:11341:17)
+    at async requestStsToken (https://act-compass-stage-proj.firebaseapp.com/assets/pagos-CSN3NWO3.js:11873:22)
+    at async StsTokenManager.refresh (https://act-compass-stage-proj.firebaseapp.com/assets/pagos-CSN3NWO3.js:11965:58)
+    at async StsTokenManager.getToken (https://act-compass-stage-proj.firebaseapp.com/assets/pagos-CSN3NWO3.js:11956:13)
+    at async _logoutIfInvalidated (https://act-compass-stage-proj.firebaseapp.com/assets/pagos-CSN3NWO3.js:11636:16)
+    at async UserImpl.getIdToken (https://act-compass-stage-proj.firebaseapp.com/assets/pagos-CSN3NWO3.js:12057:29)
+    at async checkTokenValidity (https://act-compass-stage-proj.firebaseapp.com/assets/index-C9Q7EPTR.js:30347:11)
+  2. {error: AxiosError: Request failed with status code 401
+    at settle (https://act-compass-stage-proj.fireb…, message: Jwt is missing, content: Object}
+
+⚠️  2 error(s) detected during test execution:
+  1. Token expirado: FirebaseError: Firebase: Error (auth/user-token-expired).
+    at createErrorInternal (https://act-compass-stage-proj.firebaseapp.com/assets/pagos-CSN3NWO3.js:10879:41)
+    at _fail (https://act-compass-stage-proj.firebaseapp.com/assets/pagos-CSN3NWO3.js:10844:11)
+    at _performFetchWithErrorHandling (https://act-compass-stage-proj.firebaseapp.com/assets/pagos-CSN3NWO3.js:11341:17)
+    at async requestStsToken (https://act-compass-stage-proj.firebaseapp.com/assets/pagos-CSN3NWO3.js:11873:22)
+    at async StsTokenManager.refresh (https://act-compass-stage-proj.firebaseapp.com/assets/pagos-CSN3NWO3.js:11965:58)
+    at async StsTokenManager.getToken (https://act-compass-stage-proj.firebaseapp.com/assets/pagos-CSN3NWO3.js:11956:13)
+    at async _logoutIfInvalidated (https://act-compass-stage-proj.firebaseapp.com/assets/pagos-CSN3NWO3.js:11636:16)
+    at async UserImpl.getIdToken (https://act-compass-stage-proj.firebaseapp.com/assets/pagos-CSN3NWO3.js:12057:29)
+    at async checkTokenValidity (https://act-compass-stage-proj.firebaseapp.com/assets/index-C9Q7EPTR.js:30347:11)
+  2. {error: AxiosError: Request failed with status code 401
+    at settle (https://act-compass-stage-proj.fireb…, message: Jwt is missing, content: Object}

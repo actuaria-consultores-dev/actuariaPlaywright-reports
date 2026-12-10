@@ -1,0 +1,2 @@
+✅ [MailTmService] Enlace extraído exitosamente (texto: "Establecer contraseña")
+ℹ️  [MailTmService] Enlace obtenido: https://click.example.com/invite?upn=abc-3D-3D

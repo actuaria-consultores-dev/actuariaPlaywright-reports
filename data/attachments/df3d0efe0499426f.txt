@@ -1,0 +1,18 @@
+🎭️ [Inicio Tests] Empezando pre condición
+🔐 [Inicio Tests] Iniciando sesión (de***@[OCULTO])
+🔐 [LoginPage] Iniciando sesión (de***@[OCULTO])
+✅ [LoginPage] Login completado
+✅ [Inicio Tests] Login exitoso
+🔍 [Inicio Tests] Verificando navegación a página principal
+✅ [Inicio Tests] Navegación exitosa a dashboard
+🎭️ [Inicio Tests] TC10: Verificar cambios en cantidad de botones
+📊 [Inicio Tests] Botones con el menú expandido: 16
+🔍 [Inicio Tests] Menú expandido: contrayéndolo con el toggle...
+📊 [Inicio Tests] Botones con el menú contraído: 16
+✅ [Inicio Tests] El menú conserva los 16 botones en ambos estados
+🔍 [Inicio Tests] Menú contraído: abriéndolo con el toggle...
+✅ [Inicio Tests] Conteo estabilizado en 16 botones
+
+ℹ️  2 non-blocking error(s) ignored by filter.
+
+📋 6 console message(s) logged to stderr

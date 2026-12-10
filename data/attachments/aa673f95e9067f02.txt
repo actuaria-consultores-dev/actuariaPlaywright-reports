@@ -1,0 +1,34 @@
+🎭️ [Inicio Tests] Empezando pre condición
+🔐 [Inicio Tests] Iniciando sesión (de***@[OCULTO])
+🔐 [LoginPage] Iniciando sesión (de***@[OCULTO])
+✅ [LoginPage] Login completado
+✅ [Inicio Tests] Login exitoso
+🔍 [Inicio Tests] Verificando navegación a página principal
+✅ [Inicio Tests] Navegación exitosa a dashboard
+🎭️ [Inicio Tests] TC08: Verificar consistencia en múltiples ciclos
+📊 [Inicio Tests] 
+--- Ciclo 1 ---
+📊 [Inicio Tests] Ciclo 1: menú expandido con 8 enlaces
+🔍 [Inicio Tests] Menú expandido: contrayéndolo con el toggle...
+📊 [Inicio Tests] Ciclo 1: ancho 256px → 78.59375px
+✅ [Inicio Tests] Ciclo 1 completado
+📊 [Inicio Tests] 
+--- Ciclo 2 ---
+🔍 [Inicio Tests] Menú contraído: abriéndolo con el toggle...
+📊 [Inicio Tests] Ciclo 2: menú expandido con 8 enlaces
+🔍 [Inicio Tests] Menú expandido: contrayéndolo con el toggle...
+📊 [Inicio Tests] Ciclo 2: ancho 256px → 67.828125px
+✅ [Inicio Tests] Ciclo 2 completado
+📊 [Inicio Tests] 
+--- Ciclo 3 ---
+🔍 [Inicio Tests] Menú contraído: abriéndolo con el toggle...
+📊 [Inicio Tests] Ciclo 3: menú expandido con 8 enlaces
+🔍 [Inicio Tests] Menú expandido: contrayéndolo con el toggle...
+📊 [Inicio Tests] Ciclo 3: ancho 256px → 70.3125px
+✅ [Inicio Tests] Ciclo 3 completado
+🔍 [Inicio Tests] Menú contraído: abriéndolo con el toggle...
+✅ [Inicio Tests] Menú consistente tras 3 ciclos; queda expandido
+
+ℹ️  2 non-blocking error(s) ignored by filter.
+
+📋 6 console message(s) logged to stderr

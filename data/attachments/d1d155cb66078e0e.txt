@@ -1,0 +1,252 @@
+# Instructions
+
+- Following Playwright test failed.
+- Explain why, be concise, respect Playwright best practices.
+- Provide a snippet of code with the fix, if possible.
+
+# Test info
+
+- Name: specs/CrearUsuario/crear_usuario_onboarding_delegation.test.ts >> Verificar Onboarding - Delegación de Administración (Mail.tm) >> Crear Usuario y completar onboarding RUC → Delegar Administración | [AP] | TC01-02
+- Location: tests/specs/CrearUsuario/crear_usuario_onboarding_delegation.test.ts:31:2
+
+# Error details
+
+```
+Error: ⏱️ Timeout esperando mensaje "Es la primera vez que vemos esta empresa" (estado=visible, 10000ms).
+  Locator: getByText('Es la primera vez que vemos')
+  URL actual: https://act-compass-stage-proj.firebaseapp.com/onboarding/jerarquia
+  Headings visibles en pantalla: ¿Cuál es el RUC de tu empresa?
+  Error original: locator.waitFor: Timeout 10000ms exceeded.
+Call log:
+  - waiting for getByText('Es la primera vez que vemos') to be visible
+
+```
+
+# Page snapshot
+
+```yaml
+- generic [ref=e3]:
+  - banner [ref=e4]:
+    - img "actuaria+" [ref=e6] [cursor=pointer]
+  - generic [ref=e7]:
+    - complementary [ref=e8]:
+      - generic [ref=e9]:
+        - generic [ref=e10]:
+          - generic [ref=e11]: Novedad · actuaria+
+          - paragraph [ref=e12]: Empecemos por tu empresa.
+          - paragraph [ref=e13]: Si tu empresa ya está en actuaria+, te ayudamos a solicitar acceso al administrador. Si no, configurarla toma menos de un minuto.
+        - generic [ref=e14]:
+          - generic [ref=e15]:
+            - generic [ref=e16]: "1"
+            - generic [ref=e19]:
+              - paragraph [ref=e20]: Empresa
+              - paragraph [ref=e21]: Identifica tu empresa
+          - generic [ref=e22]:
+            - generic [ref=e23]: "2"
+            - generic [ref=e26]:
+              - paragraph [ref=e27]: Define tu rol
+              - paragraph [ref=e28]: Asume o delega la administración
+          - generic [ref=e29]:
+            - generic [ref=e30]: "3"
+            - generic [ref=e33]:
+              - paragraph [ref=e34]: Conoce la jerarquía
+              - paragraph [ref=e35]: Roles y niveles por módulo
+          - generic [ref=e36]:
+            - generic [ref=e37]: "4"
+            - generic [ref=e39]:
+              - paragraph [ref=e40]: Configura accesos
+              - paragraph [ref=e41]: Por usuario, módulo y nivel
+    - main [ref=e42]:
+      - generic [ref=e43]:
+        - paragraph [ref=e44]: Paso 1 de 4 · Empresa
+        - heading "¿Cuál es el RUC de tu empresa?" [level=1] [ref=e45]
+        - paragraph [ref=e46]: Lo verificamos en tiempo real para identificar tu empresa en actuaria+.
+        - generic [ref=e47]:
+          - generic [ref=e48]:
+            - generic [ref=e49]: RUC de tu empresa
+            - generic [ref=e50]:
+              - textbox "RUC de tu empresa" [active] [ref=e54]:
+                - /placeholder: "1791337778001"
+                - text: "5751385468001"
+              - group
+          - generic [ref=e55]: No compartimos este dato con terceros.
+          - generic [ref=e59]:
+            - progressbar [ref=e60]
+            - generic [ref=e63]: Verificando empresa...
+          - button "Continuar →" [disabled]
+```
+
+# Test source
+
+```ts
+  318 |     async verifyAccesoPorAdministrador(timeout: number = 8000): Promise<void> {
+  319 |         this.logger.verificacion('Verificando pantalla: Tu acceso lo define tu administrador');
+  320 |         await this.waitForVisible(this.accesoPorAdministradorHeading, 'heading "Tu acceso lo define tu administrador"', timeout);
+  321 |         this.logger.exito('Pantalla de acceso por administrador verificada');
+  322 |     }
+  323 | 
+  324 |         /**
+  325 |      * Fill admin email for delegation
+  326 |      */
+  327 |     async fillAdminEmail(email: string): Promise<void> {
+  328 |         this.logger.autenticacion('Ingresando email del administrador', email);
+  329 |         await this.adminEmailInput.fill(email, { timeout: ACTION_TIMEOUT_MS });
+  330 |         this.logger.exito('Email del administrador ingresado');
+  331 |     }
+  332 | 
+  333 |     /**
+  334 |      * Submit admin email (enviar)
+  335 |      */
+  336 |     async enviarDelegation(timeout: number = 25000): Promise<void> {
+  337 |         this.logger.cambio('Haciendo clic en Enviar →');
+  338 |         await this.enviarButton.click({ timeout: SLOW_ACTION_TIMEOUT_MS });
+  339 |         await this.page.waitForTimeout(timeout); // Wait for invitation email to be sent
+  340 |         this.logger.exito('Invitación enviada al administrador');
+  341 |     }
+  342 | 
+  343 |                 /**
+  344 |      * Verify delegation request in review
+  345 |      */
+  346 |     async verifySolicitudEnRevision(timeout: number = 10000): Promise<void> {
+  347 |         this.logger.verificacion('Verificando: Tu solicitud está en revisión');
+  348 |         await this.waitForVisible(this.solicitudEnRevisionHeading, 'heading "Tu solicitud está en revisión"', timeout);
+  349 |         this.logger.exito('Solicitud en revisión verificada');
+  350 |     }
+  351 | 
+  352 |     // ========== EXISTING COMPANY (YA ESTÁ EN ACTUARIA+) METHODS ==========
+  353 | 
+  354 |         /**
+  355 |      * Enter RUC for an existing company (already has an admin)
+  356 |      * Verifies the "Ya está en Actuaria+" message appears
+  357 |      */
+  358 |     async enterExistingCompanyRUC(ruc: string, timeout: number = 15000): Promise<void> {
+  359 |         this.logger.cambio('Ingresando RUC de empresa existente');
+  360 |         await this.rucInput.fill(ruc, { timeout: ACTION_TIMEOUT_MS });
+  361 |         await this.page.waitForTimeout(2000);
+  362 | 
+  363 |         this.logger.verificacion('Verificando que la empresa ya está en Actuaria+');
+  364 |         await this.waitForVisible(this.yaEstaEnActuariaMessage, 'mensaje "Ya está en Actuaria+" (empresa con admin)', timeout);
+  365 |         this.logger.exito('Empresa ya está en Actuaria+, se solicitará acceso');
+  366 |     }
+  367 | 
+  368 |     /**
+  369 |      * Verify "Ya está en Actuaria+" message is visible
+  370 |      */
+  371 |     async verifyYaEstaEnActuariaMessage(timeout: number = 10000): Promise<void> {
+  372 |         this.logger.verificacion('Verificando mensaje: Ya está en Actuaria+');
+  373 |         await this.waitForVisible(this.yaEstaEnActuariaMessage, 'mensaje "Ya está en Actuaria+"', timeout);
+  374 |         this.logger.exito('Mensaje "Ya está en Actuaria+" verificado');
+  375 |     }
+  376 | 
+  377 |     /**
+  378 |      * Verify "Encontramos la empresa" message appears
+  379 |      */
+  380 |     async verifyEncontramosEmpresaMessage(timeout: number = 10000): Promise<void> {
+  381 |         this.logger.verificacion('Verificando mensaje: Encontramos la empresa');
+  382 |         await this.waitForVisible(this.encontramosEmpresaMessage, 'mensaje "Encontramos la empresa"', timeout);
+  383 |         this.logger.exito('Mensaje de empresa encontrada verificado');
+  384 |     }
+  385 | 
+  386 |     /**
+  387 |      * Click "Solicitar acceso →" button
+  388 |      */
+  389 |     async clickSolicitarAcceso(): Promise<void> {
+  390 |         this.logger.cambio('Haciendo clic en Solicitar acceso →');
+  391 |         await expect(this.solicitarAccesoButton).toBeEnabled({ timeout: 5000 });
+  392 |         await this.solicitarAccesoButton.click({ timeout: ACTION_TIMEOUT_MS });
+  393 |         this.logger.exito('Solicitud de acceso enviada');
+  394 |     }
+  395 | 
+  396 |     /**
+  397 |      * Click "Cerrar sesión" button
+  398 |      */
+  399 |     async clickCerrarSesion(): Promise<void> {
+  400 |         this.logger.cambio('Haciendo clic en Cerrar sesión');
+  401 |         await expect(this.cerrarSesionButton).toBeEnabled({ timeout: 5000 });
+  402 |         await this.cerrarSesionButton.click({ timeout: ACTION_TIMEOUT_MS });
+  403 |         this.logger.exito('Sesión cerrada - redirigiendo a login');
+  404 |     }
+  405 | 
+  406 |     // ========== NEW COMPANY CREATION METHODS ==========
+  407 | 
+  408 |         /**
+  409 |      * Enter RUC for a new company (first time seen - no existing admin)
+  410 |      * Verifies the "Es la primera vez que vemos" message appears
+  411 |      */
+  412 |     async enterNewCompanyRUC(ruc: string, timeout: number = 30000): Promise<void> {
+  413 |         this.logger.cambio('Ingresando RUC para nueva empresa');
+  414 |         await this.rucInput.fill(ruc, { timeout: ACTION_TIMEOUT_MS });
+  415 |         await this.page.waitForTimeout(2000);
+  416 | 
+  417 |         this.logger.verificacion('Verificando que es la primera vez que vemos este RUC');
+> 418 |         await this.waitForVisible(this.firstTimeMessage, 'mensaje "Es la primera vez que vemos esta empresa"', timeout);
+      |                    ^ Error: ⏱️ Timeout esperando mensaje "Es la primera vez que vemos esta empresa" (estado=visible, 10000ms).
+  419 |         this.logger.exito('Primera vez que se ve, se requiere crear empresa');
+  420 |     }
+  421 | 
+  422 |     /**
+  423 |      * Fill company details for new company creation
+  424 |      * Fills all required fields: Razón Social, Nombre Comercial, Provincia, Ciudad, Dirección, Teléfono
+  425 |      */
+  426 |     async fillCompanyDetails(details: {
+  427 |         razonSocial: string;
+  428 |         nombreComercial: string;
+  429 |         provincia: string;
+  430 |         ciudad: string;
+  431 |         direccion: string;
+  432 |         telefono: string;
+  433 |     }): Promise<void> {
+  434 |         this.logger.cambio('Rellenando datos de la empresa');
+  435 | 
+  436 |                 await this.razonSocialInput.fill(details.razonSocial, { timeout: ACTION_TIMEOUT_MS });
+  437 |         this.logger.exito('Razón Social ingresada');
+  438 | 
+  439 |         await this.nombreComercialInput.fill(details.nombreComercial, { timeout: ACTION_TIMEOUT_MS });
+  440 |         this.logger.exito('Nombre Comercial ingresado');
+  441 | 
+  442 |         // Select Provincia from combobox
+  443 |         await this.provinciaCombobox.click({ timeout: ACTION_TIMEOUT_MS });
+  444 |         await this.page.waitForTimeout(500);
+  445 |         await this.page.getByRole('option', { name: details.provincia }).click({ timeout: ACTION_TIMEOUT_MS });
+  446 |         this.logger.exito('Provincia seleccionada');
+  447 | 
+  448 |         await this.page.waitForTimeout(1000);
+  449 | 
+  450 |         // Select Ciudad from combobox
+  451 |         await this.ciudadCombobox.click({ timeout: ACTION_TIMEOUT_MS });
+  452 |         await this.page.waitForTimeout(500);
+  453 |         await this.page.getByRole('option', { name: details.ciudad }).click({ timeout: ACTION_TIMEOUT_MS });
+  454 |         this.logger.exito('Ciudad seleccionada');
+  455 | 
+  456 |         await this.direccionInput.fill(details.direccion, { timeout: ACTION_TIMEOUT_MS });
+  457 |         this.logger.exito('Dirección ingresada');
+  458 | 
+  459 |         await this.telefonoInput.fill(details.telefono, { timeout: ACTION_TIMEOUT_MS });
+  460 |         this.logger.exito('Teléfono ingresado');
+  461 | 
+  462 |         this.logger.exito('Datos de empresa rellenados correctamente');
+  463 |     }
+  464 | 
+  465 |     /**
+  466 |      * Click "Crear empresa y continuar →" button
+  467 |      * Waits for button to be enabled before clicking
+  468 |      */
+  469 |     async crearEmpresaYContinuar(): Promise<void> {
+  470 |         this.logger.cambio('Haciendo clic en Crear empresa y continuar →');
+  471 |         await expect(this.crearEmpresaButton).toBeEnabled({ timeout: 5000 });
+  472 |         await this.crearEmpresaButton.click({ timeout: SLOW_ACTION_TIMEOUT_MS });
+  473 |         this.logger.exito('Botón Crear empresa clickeado');
+  474 |     }
+  475 | 
+  476 |     /**
+  477 |      * Verify company was created successfully
+  478 |      * Asserts the "La empresa se creó" success message is visible
+  479 |      */
+  480 |     async verifyEmpresaCreada(timeout: number = 10000): Promise<void> {
+  481 |         this.logger.verificacion('Verificando mensaje: La empresa se creó');
+  482 |         await this.waitForVisible(this.empresaCreadaMessage, 'mensaje "La empresa se creó"', timeout);
+  483 |         this.logger.exito('Empresa creada correctamente');
+  484 |     }
+  485 | }
+  486 | 
+```

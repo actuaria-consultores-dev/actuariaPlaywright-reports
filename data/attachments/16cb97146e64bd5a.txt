@@ -1,0 +1,129 @@
+🎭️ [Crear Usuario Onboarding Tests] Navegando a formulario de registro
+🔍 [Crear Usuario Onboarding Tests] Navegando al formulario de creación de cuenta
+🔍 [LoginPage] Navegando a formulario de creación de cuenta
+✅ [LoginPage] Formulario de creación de cuenta abierto
+✅ [Crear Usuario Onboarding Tests] Formulario de creación de cuenta listo (URL: https://act-compass-stage-proj.firebaseapp.com/auth/registro)
+🔍 [MailTmService] ========================================
+🔍 [MailTmService] CREANDO INBOX EN MAIL.TM
+🔍 [MailTmService] ========================================
+ℹ️  [MailTmService] Config: maxRetries=5, baseUrl=https://api.mail.tm
+🔄 [MailTmService] [STAGGER] Esperando 2940ms para evitar rate limiting en API...
+🔄 [MailTmService] --- Intento 1/5 de creación ---
+📊 [MailTmService] Paso 1: Obteniendo dominios disponibles...
+ℹ️  [MailTmService] GET /domains → Status: 200 OK
+ℹ️  [MailTmService] Dominio obtenido: "euploading.com"
+📊 [MailTmService] Paso 2: Creando cuenta: 20o4m5ytmxhmn29l@euploading.com
+ℹ️  [MailTmService] POST /accounts → Status: 201 Created
+✅ [MailTmService] Cuenta CREADA exitosamente
+📊 [MailTmService] Paso 3: Obteniendo token de autenticación...
+ℹ️  [MailTmService] POST /token → Status: 200 OK
+✅ [MailTmService] Token obtenido: id="6b1ab11454a0..."
+✅ [MailTmService] 🎉 INBOX CREADO EXITOSAMENTE
+🔍 [MailTmService] ========================================
+✅ [Crear Usuario Onboarding Tests] Inbox Mail.tm creado: 20o4m5ytmxhmn29l@euploading.com
+🎭️ [Crear Usuario Onboarding Tests] TC01-01 - Registro y onboarding administrador (Mail.tm)
+🎭️ [CrearUsuarioWorkflows] Iniciando workflow completo de registro y verificación con Mail.tm
+🔄 [CrearUsuarioWorkflows] Rellenando formulario de creación de usuario
+🔄 [LoginPage] Rellenando formulario de creación de usuario
+✅ [LoginPage] Formulario rellenado correctamente
+✅ [CrearUsuarioWorkflows] Formulario rellenado
+🔄 [CrearUsuarioWorkflows] Enviando formulario de registro
+✅ [CrearUsuarioWorkflows] Botón registrar clickeado
+📊 [CrearUsuarioWorkflows] Verificando que el registro se completó
+🔄 [CrearUsuarioWorkflows] URL actual después del registro verificada
+✅ [CrearUsuarioWorkflows] Usuario redirigido correctamente
+🔄 [CrearUsuarioWorkflows] Esperando 10000ms para que el email se envíe...
+✅ [CrearUsuarioWorkflows] Registro verificado exitosamente
+🔍 [CrearUsuarioWorkflows] Esperando email de bienvenida vía Mail.tm API
+🔍 [MailTmService] ========================================
+🔍 [MailTmService] ESPERANDO MENSAJE EN MAIL.TM
+🔍 [MailTmService] ========================================
+ℹ️  [MailTmService] Esperando mensaje en inbox temporal
+ℹ️  [MailTmService] Config: maxRetries=15, retryDelay=4000ms
+ℹ️  [MailTmService] Tiempo máximo de espera: 60s
+🔄 [MailTmService] --- Intento 1/15 (tiempo transcurrido: 0.0s) ---
+📊 [MailTmService] Consultando GET /messages...
+ℹ️  [MailTmService] GET /messages → Status: 200 OK
+ℹ️  [MailTmService] 📬 Mensajes en inbox: 1
+ℹ️  [MailTmService]   → Mensaje encontrado: "BIENVENIDO A Actuaria+" | De: no-reply-qa@portal.actuaria.com
+📊 [MailTmService] Filtrando por remitente → ✅ COINCIDE
+📊 [MailTmService] Obteniendo contenido completo del mensaje 6b1ab118a2ce...
+📊 [MailTmService] GET /messages/6b1ab118a2ce...
+ℹ️  [MailTmService] GET /messages/6b1ab118a2ce... → Status: 200 OK
+✅ [MailTmService] Contenido obtenido: subject="BIENVENIDO A Actuaria+", html.length=4755
+✅ [MailTmService] 🎉 MENSAJE ENCONTRADO después de 0.8s!
+ℹ️  [MailTmService]   Asunto: "BIENVENIDO A Actuaria+"
+ℹ️  [MailTmService]   Creado: 2026-12-10T14:03:02+00:00
+🔍 [MailTmService] ========================================
+✅ [MailTmService] Enlace extraído exitosamente (texto: "Ver mis empresas")
+ℹ️  [MailTmService] Enlace obtenido: https://u29999903.ct.sendgrid.net/ls/click?upn=u001.MDjcH71av7TUniE2TH2i-2BQ81DsGKtxXhW5eVCPB3gqV13jkoqanDctsDoZPHpZFd40k8u8v3xEhrmMXkNJ2Rdc7SWM8ovossOyRmgxtYCqptLHMOj0vVmmRCFCLmnEJbZ54M_YDC-2F-2FiQQ2btZ2XoKTKqeNoPSTRUPSIq0NNwHMHl-2BN-2BWNQpSn-2FC3Rtg4cbN1XZgkzs5g9JqxY3jn-2FmPo-2BokBheNRrEqKRgLywnP9LMPdPe5WbnOshcN4XpjRuL9J-2FF6u2MUXkUL9QVWXCFRJ6d1uyEy8JGxRNpcddQ8kv1I2AT1jQaPdhqysz3FNgbK2bmOlcyRZ9haX8LKOwjk3p1hff6DeW0uoTfuYA-2B49c7HhiUnnK0CLYb1leiypw-2F5nZN5inGhPKfuxky6YwCNR2PzzRmqS9epOz2Usc6n0tZOle9TQ-3D
+✅ [CrearUsuarioWorkflows] Email de bienvenida recibido y contenido extraído
+
+✅ ✅ ✅ [CrearUsuarioWorkflows] Workflow de registro y verificación de email (Mail.tm) completado
+
+
+📍 Paso 2: Onboarding administrador: RUC → Rol → Configurar accesos → Heading final
+ℹ️  [Crear Usuario Onboarding Tests] Contexto → RUC: 1791973666001 | heading final esperado: "Listo, eres el administrador"
+🎭️ [OnboardingWorkflows] Iniciando flujo completo de onboarding (Administrador)
+
+📍 Paso 1: Esperando página de onboarding /jerarquia
+🔍 [OnboardingPage] Esperando página de onboarding /jerarquia
+✅ [OnboardingPage] Página de onboarding cargada
+✅ [OnboardingWorkflows] Página de onboarding cargada
+
+📍 Paso 2: Ingresando RUC: 1791973666001
+🔄 [OnboardingPage] Ingresando RUC de la empresa
+📊 [OnboardingPage] Esperando fin de verificación de RUC (loader "Verificando empresa...")
+📊 [OnboardingPage] Verificando disponibilidad de RUC
+✅ [OnboardingPage] RUC verificado correctamente
+✅ [OnboardingWorkflows] RUC verificado
+
+📍 Paso 3: Haciendo clic en Continuar →
+🔄 [OnboardingPage] Haciendo clic en Continuar →
+✅ [OnboardingPage] Continuar clickeado - avanzando a siguiente pantalla
+✅ [OnboardingWorkflows] RUC screen completado
+
+📍 Paso 4: Verificando opciones de rol disponibles
+📊 [OnboardingPage] Verificando opciones de rol
+✅ [OnboardingPage] Opciones de rol visibles
+✅ [OnboardingWorkflows] Pantalla de rol verificada
+
+📍 Paso 5: Seleccionando rol: administrador
+🔄 [OnboardingPage] Haciendo clic en Continuar como Administrador →
+✅ [OnboardingPage] Role seleccionado: Administrador
+✅ [OnboardingWorkflows] Rol de Administrador seleccionado
+
+📍 Paso 6: Verificando cajas de configuración de acceso
+📊 [OnboardingPage] Verificando pantallas de configuración de acceso
+✅ [OnboardingPage] Todas las cajas de configuración visibles
+✅ [OnboardingWorkflows] Pantalla de acceso verificada
+
+📍 Paso 7: Haciendo clic en Configurar mi acceso →
+🔄 [OnboardingPage] Haciendo clic en Configurar mi acceso →
+✅ [OnboardingPage] Iniciando configuración de acceso
+✅ [OnboardingWorkflows] Configuración de acceso iniciada
+
+📍 Paso 8: Verificando mensaje final: "Listo, eres el administrador"
+📊 [OnboardingPage] Verificando mensaje final
+✅ [OnboardingPage] Mensaje final de administrador verificado
+✅ [OnboardingWorkflows] Mensaje final verificado - Onboarding completado
+
+✅ ✅ ✅ [OnboardingWorkflows] Flujo completo de onboarding (Administrador) finalizado
+
+
+======================================================================
+🎯 Checklist onboarding administrador
+======================================================================
+   • 1_empresa_identificada: OK
+   • 2_pantalla_rol: OK
+   • 3_pantalla_accesos: OK
+   • 4_heading_final: OK
+======================================================================
+
+
+✅ ✅ ✅ [Crear Usuario Onboarding Tests] TC01-01 completado - Usuario registrado y onboarding completado
+
+
+ℹ️  1 non-blocking error(s) ignored by filter.
+
+📋 3 console message(s) logged to stderr

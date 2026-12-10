@@ -1,0 +1,242 @@
+[LOG] Using Firebase Production Services for environment: stage [2:12:25 PM]
+[WARNING] [PostHog.js] Events are being dropped because the user agent looks like a bot. Set `opt_out_useragent_filter: true` to capture them, e.g. in end-to-end tests. Note that logs from `captureLog` are not subject to this filter. [2:12:25 PM]
+[LOG] trackEvent view_login {timestamp: 2026-12-10T14:12:27.090Z} [2:12:27 PM]
+[LOG] Using Firebase Production Services for environment: stage [2:12:28 PM]
+[INFO] Versión del cliente {modulo: host, version: 2.0.3, build: 2026-12-09T22:55:42.670Z} [2:12:29 PM]
+[WARNING] [PostHog.js] Events are being dropped because the user agent looks like a bot. Set `opt_out_useragent_filter: true` to capture them, e.g. in end-to-end tests. Note that logs from `captureLog` are not subject to this filter. [2:12:30 PM]
+❌ CONSOLE ERROR: Fallo el modulo del dashboard: Error: [ Federation Runtime ]: remoteEntryExports is undefined 
+ {
+  "entryGlobalName": "modulo-nomina",
+  "name": "modulo-nomina",
+  "type": "module",
+  "entry": "https://storage.googleapis.com/bucket-componentes-8479e849/modulo-nomina/dist/remoteEntry.js?v=1796856942670",
+  "shareScope": "default"
+}
+    at error (https://act-compass-stage-proj.firebaseapp.com/assets/compass_mf_2_client__mf_v__runtimeInit__mf_v__-BDL66C7T.js:933:11)
+    at assert (https://act-compass-stage-proj.firebaseapp.com/assets/compass_mf_2_client__mf_v__runtimeInit__mf_v__-BDL66C7T.js:922:9)
+    at Module.getEntry (https://act-compass-stage-proj.firebaseapp.com/assets/compass_mf_2_client__mf_v__runtimeInit__mf_v__-BDL66C7T.js:2357:9)
+    at async Module.get (https://act-compass-stage-proj.firebaseapp.com/assets/compass_mf_2_client__mf_v__runtimeInit__mf_v__-BDL66C7T.js:2367:36)
+    at async RemoteHandler.loadRemote (https://act-compass-stage-proj.firebaseapp.com/assets/compass_mf_2_client__mf_v__runtimeInit__mf_v__-BDL66C7T.js:3539:37)
+    at async https://act-compass-stage-proj.firebaseapp.com/assets/compass_mf_2_client__loadRemote__modulo_mf_2_nomina_mf_1_GestionNomina__loadRemote__-HteEz6-f.js:25:26
+❌ CONSOLE ERROR: Fallo el modulo del dashboard: Error: [ Federation Runtime ]: remoteEntryExports is undefined 
+ {
+  "entryGlobalName": "modulo-nomina",
+  "name": "modulo-nomina",
+  "type": "module",
+  "entry": "https://storage.googleapis.com/bucket-componentes-8479e849/modulo-nomina/dist/remoteEntry.js?v=1796856942670",
+  "shareScope": "default"
+}
+    at error (https://act-compass-stage-proj.firebaseapp.com/assets/compass_mf_2_client__mf_v__runtimeInit__mf_v__-BDL66C7T.js:933:11)
+    at assert (https://act-compass-stage-proj.firebaseapp.com/assets/compass_mf_2_client__mf_v__runtimeInit__mf_v__-BDL66C7T.js:922:9)
+    at Module.getEntry (https://act-compass-stage-proj.firebaseapp.com/assets/compass_mf_2_client__mf_v__runtimeInit__mf_v__-BDL66C7T.js:2357:9)
+    at async Module.get (https://act-compass-stage-proj.firebaseapp.com/assets/compass_mf_2_client__mf_v__runtimeInit__mf_v__-BDL66C7T.js:2367:36)
+    at async RemoteHandler.loadRemote (https://act-compass-stage-proj.firebaseapp.com/assets/compass_mf_2_client__mf_v__runtimeInit__mf_v__-BDL66C7T.js:3539:37)
+    at async https://act-compass-stage-proj.firebaseapp.com/assets/compass_mf_2_client__loadRemote__modulo_mf_2_nomina_mf_1_GestionNomina__loadRemote__-HteEz6-f.js:25:26
+❌ CONSOLE ERROR: Fallo el modulo del dashboard: Error: [ Federation Runtime ]: remoteEntryExports is undefined 
+ {
+  "entryGlobalName": "modulo-nomina",
+  "name": "modulo-nomina",
+  "type": "module",
+  "entry": "https://storage.googleapis.com/bucket-componentes-8479e849/modulo-nomina/dist/remoteEntry.js?v=1796856942670",
+  "shareScope": "default"
+}
+    at error (https://act-compass-stage-proj.firebaseapp.com/assets/compass_mf_2_client__mf_v__runtimeInit__mf_v__-BDL66C7T.js:933:11)
+    at assert (https://act-compass-stage-proj.firebaseapp.com/assets/compass_mf_2_client__mf_v__runtimeInit__mf_v__-BDL66C7T.js:922:9)
+    at Module.getEntry (https://act-compass-stage-proj.firebaseapp.com/assets/compass_mf_2_client__mf_v__runtimeInit__mf_v__-BDL66C7T.js:2357:9)
+    at async Module.get (https://act-compass-stage-proj.firebaseapp.com/assets/compass_mf_2_client__mf_v__runtimeInit__mf_v__-BDL66C7T.js:2367:36)
+    at async RemoteHandler.loadRemote (https://act-compass-stage-proj.firebaseapp.com/assets/compass_mf_2_client__mf_v__runtimeInit__mf_v__-BDL66C7T.js:3539:37)
+    at async https://act-compass-stage-proj.firebaseapp.com/assets/compass_mf_2_client__loadRemote__modulo_mf_2_nomina_mf_1_GestionNomina__loadRemote__-HteEz6-f.js:25:26
+❌ CONSOLE ERROR: Fallo el modulo del dashboard: Error: [ Federation Runtime ]: remoteEntryExports is undefined 
+ {
+  "entryGlobalName": "modulo-nomina",
+  "name": "modulo-nomina",
+  "type": "module",
+  "entry": "https://storage.googleapis.com/bucket-componentes-8479e849/modulo-nomina/dist/remoteEntry.js?v=1796856942670",
+  "shareScope": "default"
+}
+    at error (https://act-compass-stage-proj.firebaseapp.com/assets/compass_mf_2_client__mf_v__runtimeInit__mf_v__-BDL66C7T.js:933:11)
+    at assert (https://act-compass-stage-proj.firebaseapp.com/assets/compass_mf_2_client__mf_v__runtimeInit__mf_v__-BDL66C7T.js:922:9)
+    at Module.getEntry (https://act-compass-stage-proj.firebaseapp.com/assets/compass_mf_2_client__mf_v__runtimeInit__mf_v__-BDL66C7T.js:2357:9)
+    at async Module.get (https://act-compass-stage-proj.firebaseapp.com/assets/compass_mf_2_client__mf_v__runtimeInit__mf_v__-BDL66C7T.js:2367:36)
+    at async RemoteHandler.loadRemote (https://act-compass-stage-proj.firebaseapp.com/assets/compass_mf_2_client__mf_v__runtimeInit__mf_v__-BDL66C7T.js:3539:37)
+    at async https://act-compass-stage-proj.firebaseapp.com/assets/compass_mf_2_client__loadRemote__modulo_mf_2_nomina_mf_1_GestionNomina__loadRemote__-HteEz6-f.js:25:26
+❌ CONSOLE ERROR: Error: [ Federation Runtime ]: remoteEntryExports is undefined 
+ {
+  "entryGlobalName": "modulo-nomina",
+  "name": "modulo-nomina",
+  "type": "module",
+  "entry": "https://storage.googleapis.com/bucket-componentes-8479e849/modulo-nomina/dist/remoteEntry.js?v=1796856942670",
+  "shareScope": "default"
+}
+    at error (https://act-compass-stage-proj.firebaseapp.com/assets/compass_mf_2_client__mf_v__runtimeInit__mf_v__-BDL66C7T.js:933:11)
+    at assert (https://act-compass-stage-proj.firebaseapp.com/assets/compass_mf_2_client__mf_v__runtimeInit__mf_v__-BDL66C7T.js:922:9)
+    at Module.getEntry (https://act-compass-stage-proj.firebaseapp.com/assets/compass_mf_2_client__mf_v__runtimeInit__mf_v__-BDL66C7T.js:2357:9)
+    at async Module.get (https://act-compass-stage-proj.firebaseapp.com/assets/compass_mf_2_client__mf_v__runtimeInit__mf_v__-BDL66C7T.js:2367:36)
+    at async RemoteHandler.loadRemote (https://act-compass-stage-proj.firebaseapp.com/assets/compass_mf_2_client__mf_v__runtimeInit__mf_v__-BDL66C7T.js:3539:37)
+    at async https://act-compass-stage-proj.firebaseapp.com/assets/compass_mf_2_client__loadRemote__modulo_mf_2_nomina_mf_1_GestionNomina__loadRemote__-HteEz6-f.js:25:26
+❌ CONSOLE ERROR: Error: [ Federation Runtime ]: remoteEntryExports is undefined 
+ {
+  "entryGlobalName": "modulo-nomina",
+  "name": "modulo-nomina",
+  "type": "module",
+  "entry": "https://storage.googleapis.com/bucket-componentes-8479e849/modulo-nomina/dist/remoteEntry.js?v=1796856942670",
+  "shareScope": "default"
+}
+    at error (https://act-compass-stage-proj.firebaseapp.com/assets/compass_mf_2_client__mf_v__runtimeInit__mf_v__-BDL66C7T.js:933:11)
+    at assert (https://act-compass-stage-proj.firebaseapp.com/assets/compass_mf_2_client__mf_v__runtimeInit__mf_v__-BDL66C7T.js:922:9)
+    at Module.getEntry (https://act-compass-stage-proj.firebaseapp.com/assets/compass_mf_2_client__mf_v__runtimeInit__mf_v__-BDL66C7T.js:2357:9)
+    at async Module.get (https://act-compass-stage-proj.firebaseapp.com/assets/compass_mf_2_client__mf_v__runtimeInit__mf_v__-BDL66C7T.js:2367:36)
+    at async RemoteHandler.loadRemote (https://act-compass-stage-proj.firebaseapp.com/assets/compass_mf_2_client__mf_v__runtimeInit__mf_v__-BDL66C7T.js:3539:37)
+    at async https://act-compass-stage-proj.firebaseapp.com/assets/compass_mf_2_client__loadRemote__modulo_mf_2_nomina_mf_1_GestionNomina__loadRemote__-HteEz6-f.js:25:26
+❌ CONSOLE ERROR: React Router caught the following error during render Error: [ Federation Runtime ]: remoteEntryExports is undefined 
+ {
+  "entryGlobalName": "modulo-nomina",
+  "name": "modulo-nomina",
+  "type": "module",
+  "entry": "https://storage.googleapis.com/bucket-componentes-8479e849/modulo-nomina/dist/remoteEntry.js?v=1796856942670",
+  "shareScope": "default"
+}
+    at error (https://act-compass-stage-proj.firebaseapp.com/assets/compass_mf_2_client__mf_v__runtimeInit__mf_v__-BDL66C7T.js:933:11)
+    at assert (https://act-compass-stage-proj.firebaseapp.com/assets/compass_mf_2_client__mf_v__runtimeInit__mf_v__-BDL66C7T.js:922:9)
+    at Module.getEntry (https://act-compass-stage-proj.firebaseapp.com/assets/compass_mf_2_client__mf_v__runtimeInit__mf_v__-BDL66C7T.js:2357:9)
+    at async Module.get (https://act-compass-stage-proj.firebaseapp.com/assets/compass_mf_2_client__mf_v__runtimeInit__mf_v__-BDL66C7T.js:2367:36)
+    at async RemoteHandler.loadRemote (https://act-compass-stage-proj.firebaseapp.com/assets/compass_mf_2_client__mf_v__runtimeInit__mf_v__-BDL66C7T.js:3539:37)
+    at async https://act-compass-stage-proj.firebaseapp.com/assets/compass_mf_2_client__loadRemote__modulo_mf_2_nomina_mf_1_GestionNomina__loadRemote__-HteEz6-f.js:25:26 {componentStack: 
+    at Lazy (<anonymous>)
+    at Suspense (<anony…s-diferidos/dist/assets/index-T6sg_8t4.js:286:17)}
+❌ CONSOLE ERROR: React Router caught the following error during render Error: [ Federation Runtime ]: remoteEntryExports is undefined 
+ {
+  "entryGlobalName": "modulo-nomina",
+  "name": "modulo-nomina",
+  "type": "module",
+  "entry": "https://storage.googleapis.com/bucket-componentes-8479e849/modulo-nomina/dist/remoteEntry.js?v=1796856942670",
+  "shareScope": "default"
+}
+    at error (https://act-compass-stage-proj.firebaseapp.com/assets/compass_mf_2_client__mf_v__runtimeInit__mf_v__-BDL66C7T.js:933:11)
+    at assert (https://act-compass-stage-proj.firebaseapp.com/assets/compass_mf_2_client__mf_v__runtimeInit__mf_v__-BDL66C7T.js:922:9)
+    at Module.getEntry (https://act-compass-stage-proj.firebaseapp.com/assets/compass_mf_2_client__mf_v__runtimeInit__mf_v__-BDL66C7T.js:2357:9)
+    at async Module.get (https://act-compass-stage-proj.firebaseapp.com/assets/compass_mf_2_client__mf_v__runtimeInit__mf_v__-BDL66C7T.js:2367:36)
+    at async RemoteHandler.loadRemote (https://act-compass-stage-proj.firebaseapp.com/assets/compass_mf_2_client__mf_v__runtimeInit__mf_v__-BDL66C7T.js:3539:37)
+    at async https://act-compass-stage-proj.firebaseapp.com/assets/compass_mf_2_client__loadRemote__modulo_mf_2_nomina_mf_1_GestionNomina__loadRemote__-HteEz6-f.js:25:26 {componentStack: 
+    at Lazy (<anonymous>)
+    at Suspense (<anony…s-diferidos/dist/assets/index-T6sg_8t4.js:286:17)}
+
+⚠️  4 error(s) detected during test execution:
+  1. Fallo el modulo del dashboard: Error: [ Federation Runtime ]: remoteEntryExports is undefined 
+ {
+  "entryGlobalName": "modulo-nomina",
+  "name": "modulo-nomina",
+  "type": "module",
+  "entry": "https://storage.googleapis.com/bucket-componentes-8479e849/modulo-nomina/dist/remoteEntry.js?v=1796856942670",
+  "shareScope": "default"
+}
+    at error (https://act-compass-stage-proj.firebaseapp.com/assets/compass_mf_2_client__mf_v__runtimeInit__mf_v__-BDL66C7T.js:933:11)
+    at assert (https://act-compass-stage-proj.firebaseapp.com/assets/compass_mf_2_client__mf_v__runtimeInit__mf_v__-BDL66C7T.js:922:9)
+    at Module.getEntry (https://act-compass-stage-proj.firebaseapp.com/assets/compass_mf_2_client__mf_v__runtimeInit__mf_v__-BDL66C7T.js:2357:9)
+    at async Module.get (https://act-compass-stage-proj.firebaseapp.com/assets/compass_mf_2_client__mf_v__runtimeInit__mf_v__-BDL66C7T.js:2367:36)
+    at async RemoteHandler.loadRemote (https://act-compass-stage-proj.firebaseapp.com/assets/compass_mf_2_client__mf_v__runtimeInit__mf_v__-BDL66C7T.js:3539:37)
+    at async https://act-compass-stage-proj.firebaseapp.com/assets/compass_mf_2_client__loadRemote__modulo_mf_2_nomina_mf_1_GestionNomina__loadRemote__-HteEz6-f.js:25:26
+  2. Fallo el modulo del dashboard: Error: [ Federation Runtime ]: remoteEntryExports is undefined 
+ {
+  "entryGlobalName": "modulo-nomina",
+  "name": "modulo-nomina",
+  "type": "module",
+  "entry": "https://storage.googleapis.com/bucket-componentes-8479e849/modulo-nomina/dist/remoteEntry.js?v=1796856942670",
+  "shareScope": "default"
+}
+    at error (https://act-compass-stage-proj.firebaseapp.com/assets/compass_mf_2_client__mf_v__runtimeInit__mf_v__-BDL66C7T.js:933:11)
+    at assert (https://act-compass-stage-proj.firebaseapp.com/assets/compass_mf_2_client__mf_v__runtimeInit__mf_v__-BDL66C7T.js:922:9)
+    at Module.getEntry (https://act-compass-stage-proj.firebaseapp.com/assets/compass_mf_2_client__mf_v__runtimeInit__mf_v__-BDL66C7T.js:2357:9)
+    at async Module.get (https://act-compass-stage-proj.firebaseapp.com/assets/compass_mf_2_client__mf_v__runtimeInit__mf_v__-BDL66C7T.js:2367:36)
+    at async RemoteHandler.loadRemote (https://act-compass-stage-proj.firebaseapp.com/assets/compass_mf_2_client__mf_v__runtimeInit__mf_v__-BDL66C7T.js:3539:37)
+    at async https://act-compass-stage-proj.firebaseapp.com/assets/compass_mf_2_client__loadRemote__modulo_mf_2_nomina_mf_1_GestionNomina__loadRemote__-HteEz6-f.js:25:26
+  3. Error: [ Federation Runtime ]: remoteEntryExports is undefined 
+ {
+  "entryGlobalName": "modulo-nomina",
+  "name": "modulo-nomina",
+  "type": "module",
+  "entry": "https://storage.googleapis.com/bucket-componentes-8479e849/modulo-nomina/dist/remoteEntry.js?v=1796856942670",
+  "shareScope": "default"
+}
+    at error (https://act-compass-stage-proj.firebaseapp.com/assets/compass_mf_2_client__mf_v__runtimeInit__mf_v__-BDL66C7T.js:933:11)
+    at assert (https://act-compass-stage-proj.firebaseapp.com/assets/compass_mf_2_client__mf_v__runtimeInit__mf_v__-BDL66C7T.js:922:9)
+    at Module.getEntry (https://act-compass-stage-proj.firebaseapp.com/assets/compass_mf_2_client__mf_v__runtimeInit__mf_v__-BDL66C7T.js:2357:9)
+    at async Module.get (https://act-compass-stage-proj.firebaseapp.com/assets/compass_mf_2_client__mf_v__runtimeInit__mf_v__-BDL66C7T.js:2367:36)
+    at async RemoteHandler.loadRemote (https://act-compass-stage-proj.firebaseapp.com/assets/compass_mf_2_client__mf_v__runtimeInit__mf_v__-BDL66C7T.js:3539:37)
+    at async https://act-compass-stage-proj.firebaseapp.com/assets/compass_mf_2_client__loadRemote__modulo_mf_2_nomina_mf_1_GestionNomina__loadRemote__-HteEz6-f.js:25:26
+  4. React Router caught the following error during render Error: [ Federation Runtime ]: remoteEntryExports is undefined 
+ {
+  "entryGlobalName": "modulo-nomina",
+  "name": "modulo-nomina",
+  "type": "module",
+  "entry": "https://storage.googleapis.com/bucket-componentes-8479e849/modulo-nomina/dist/remoteEntry.js?v=1796856942670",
+  "shareScope": "default"
+}
+    at error (https://act-compass-stage-proj.firebaseapp.com/assets/compass_mf_2_client__mf_v__runtimeInit__mf_v__-BDL66C7T.js:933:11)
+    at assert (https://act-compass-stage-proj.firebaseapp.com/assets/compass_mf_2_client__mf_v__runtimeInit__mf_v__-BDL66C7T.js:922:9)
+    at Module.getEntry (https://act-compass-stage-proj.firebaseapp.com/assets/compass_mf_2_client__mf_v__runtimeInit__mf_v__-BDL66C7T.js:2357:9)
+    at async Module.get (https://act-compass-stage-proj.firebaseapp.com/assets/compass_mf_2_client__mf_v__runtimeInit__mf_v__-BDL66C7T.js:2367:36)
+    at async RemoteHandler.loadRemote (https://act-compass-stage-proj.firebaseapp.com/assets/compass_mf_2_client__mf_v__runtimeInit__mf_v__-BDL66C7T.js:3539:37)
+    at async https://act-compass-stage-proj.firebaseapp.com/assets/compass_mf_2_client__loadRemote__modulo_mf_2_nomina_mf_1_GestionNomina__loadRemote__-HteEz6-f.js:25:26 {componentStack: 
+    at Lazy (<anonymous>)
+    at Suspense (<anony…s-diferidos/dist/assets/index-T6sg_8t4.js:286:17)}
+
+⚠️  4 error(s) detected during test execution:
+  1. Fallo el modulo del dashboard: Error: [ Federation Runtime ]: remoteEntryExports is undefined 
+ {
+  "entryGlobalName": "modulo-nomina",
+  "name": "modulo-nomina",
+  "type": "module",
+  "entry": "https://storage.googleapis.com/bucket-componentes-8479e849/modulo-nomina/dist/remoteEntry.js?v=1796856942670",
+  "shareScope": "default"
+}
+    at error (https://act-compass-stage-proj.firebaseapp.com/assets/compass_mf_2_client__mf_v__runtimeInit__mf_v__-BDL66C7T.js:933:11)
+    at assert (https://act-compass-stage-proj.firebaseapp.com/assets/compass_mf_2_client__mf_v__runtimeInit__mf_v__-BDL66C7T.js:922:9)
+    at Module.getEntry (https://act-compass-stage-proj.firebaseapp.com/assets/compass_mf_2_client__mf_v__runtimeInit__mf_v__-BDL66C7T.js:2357:9)
+    at async Module.get (https://act-compass-stage-proj.firebaseapp.com/assets/compass_mf_2_client__mf_v__runtimeInit__mf_v__-BDL66C7T.js:2367:36)
+    at async RemoteHandler.loadRemote (https://act-compass-stage-proj.firebaseapp.com/assets/compass_mf_2_client__mf_v__runtimeInit__mf_v__-BDL66C7T.js:3539:37)
+    at async https://act-compass-stage-proj.firebaseapp.com/assets/compass_mf_2_client__loadRemote__modulo_mf_2_nomina_mf_1_GestionNomina__loadRemote__-HteEz6-f.js:25:26
+  2. Fallo el modulo del dashboard: Error: [ Federation Runtime ]: remoteEntryExports is undefined 
+ {
+  "entryGlobalName": "modulo-nomina",
+  "name": "modulo-nomina",
+  "type": "module",
+  "entry": "https://storage.googleapis.com/bucket-componentes-8479e849/modulo-nomina/dist/remoteEntry.js?v=1796856942670",
+  "shareScope": "default"
+}
+    at error (https://act-compass-stage-proj.firebaseapp.com/assets/compass_mf_2_client__mf_v__runtimeInit__mf_v__-BDL66C7T.js:933:11)
+    at assert (https://act-compass-stage-proj.firebaseapp.com/assets/compass_mf_2_client__mf_v__runtimeInit__mf_v__-BDL66C7T.js:922:9)
+    at Module.getEntry (https://act-compass-stage-proj.firebaseapp.com/assets/compass_mf_2_client__mf_v__runtimeInit__mf_v__-BDL66C7T.js:2357:9)
+    at async Module.get (https://act-compass-stage-proj.firebaseapp.com/assets/compass_mf_2_client__mf_v__runtimeInit__mf_v__-BDL66C7T.js:2367:36)
+    at async RemoteHandler.loadRemote (https://act-compass-stage-proj.firebaseapp.com/assets/compass_mf_2_client__mf_v__runtimeInit__mf_v__-BDL66C7T.js:3539:37)
+    at async https://act-compass-stage-proj.firebaseapp.com/assets/compass_mf_2_client__loadRemote__modulo_mf_2_nomina_mf_1_GestionNomina__loadRemote__-HteEz6-f.js:25:26
+  3. Error: [ Federation Runtime ]: remoteEntryExports is undefined 
+ {
+  "entryGlobalName": "modulo-nomina",
+  "name": "modulo-nomina",
+  "type": "module",
+  "entry": "https://storage.googleapis.com/bucket-componentes-8479e849/modulo-nomina/dist/remoteEntry.js?v=1796856942670",
+  "shareScope": "default"
+}
+    at error (https://act-compass-stage-proj.firebaseapp.com/assets/compass_mf_2_client__mf_v__runtimeInit__mf_v__-BDL66C7T.js:933:11)
+    at assert (https://act-compass-stage-proj.firebaseapp.com/assets/compass_mf_2_client__mf_v__runtimeInit__mf_v__-BDL66C7T.js:922:9)
+    at Module.getEntry (https://act-compass-stage-proj.firebaseapp.com/assets/compass_mf_2_client__mf_v__runtimeInit__mf_v__-BDL66C7T.js:2357:9)
+    at async Module.get (https://act-compass-stage-proj.firebaseapp.com/assets/compass_mf_2_client__mf_v__runtimeInit__mf_v__-BDL66C7T.js:2367:36)
+    at async RemoteHandler.loadRemote (https://act-compass-stage-proj.firebaseapp.com/assets/compass_mf_2_client__mf_v__runtimeInit__mf_v__-BDL66C7T.js:3539:37)
+    at async https://act-compass-stage-proj.firebaseapp.com/assets/compass_mf_2_client__loadRemote__modulo_mf_2_nomina_mf_1_GestionNomina__loadRemote__-HteEz6-f.js:25:26
+  4. React Router caught the following error during render Error: [ Federation Runtime ]: remoteEntryExports is undefined 
+ {
+  "entryGlobalName": "modulo-nomina",
+  "name": "modulo-nomina",
+  "type": "module",
+  "entry": "https://storage.googleapis.com/bucket-componentes-8479e849/modulo-nomina/dist/remoteEntry.js?v=1796856942670",
+  "shareScope": "default"
+}
+    at error (https://act-compass-stage-proj.firebaseapp.com/assets/compass_mf_2_client__mf_v__runtimeInit__mf_v__-BDL66C7T.js:933:11)
+    at assert (https://act-compass-stage-proj.firebaseapp.com/assets/compass_mf_2_client__mf_v__runtimeInit__mf_v__-BDL66C7T.js:922:9)
+    at Module.getEntry (https://act-compass-stage-proj.firebaseapp.com/assets/compass_mf_2_client__mf_v__runtimeInit__mf_v__-BDL66C7T.js:2357:9)
+    at async Module.get (https://act-compass-stage-proj.firebaseapp.com/assets/compass_mf_2_client__mf_v__runtimeInit__mf_v__-BDL66C7T.js:2367:36)
+    at async RemoteHandler.loadRemote (https://act-compass-stage-proj.firebaseapp.com/assets/compass_mf_2_client__mf_v__runtimeInit__mf_v__-BDL66C7T.js:3539:37)
+    at async https://act-compass-stage-proj.firebaseapp.com/assets/compass_mf_2_client__loadRemote__modulo_mf_2_nomina_mf_1_GestionNomina__loadRemote__-HteEz6-f.js:25:26 {componentStack: 
+    at Lazy (<anonymous>)
+    at Suspense (<anony…s-diferidos/dist/assets/index-T6sg_8t4.js:286:17)}

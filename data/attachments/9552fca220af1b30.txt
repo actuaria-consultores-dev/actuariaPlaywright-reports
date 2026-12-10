@@ -1,0 +1,19 @@
+🎭️ [Mi Cuenta - Tabs Tests] TC06: Verificar que solo un tab puede estar activo a la vez
+📊 [MiCuentaTabsWorkflows] 🔍 Verificando que solo un tab está activo a la vez
+ℹ️  [MiCuentaTabsPage] Verificando que tab "Mis datos" NO esté activo (aria-selected=false)
+ℹ️  [MiCuentaTabsPage] Verificando que tab "Mis empresas" NO esté activo (aria-selected=false)
+📊 [MiCuentaTabsPage] Verificando que tab "Mis contactos" esté activo (aria-selected=true)
+ℹ️  [MiCuentaTabsPage] Verificando que tab "Gestión de usuarios" NO esté activo (aria-selected=false)
+ℹ️  [MiCuentaTabsWorkflows]   ✓ Solo "Mis contactos" está activo
+ℹ️  [MiCuentaTabsPage] Verificando que tab "Mis datos" NO esté activo (aria-selected=false)
+📊 [MiCuentaTabsPage] Verificando que tab "Mis empresas" esté activo (aria-selected=true)
+ℹ️  [MiCuentaTabsPage] Verificando que tab "Mis contactos" NO esté activo (aria-selected=false)
+ℹ️  [MiCuentaTabsPage] Verificando que tab "Gestión de usuarios" NO esté activo (aria-selected=false)
+ℹ️  [MiCuentaTabsWorkflows]   ✓ Solo "Mis empresas" está activo
+📊 [MiCuentaTabsPage] Verificando que tab "Mis datos" esté activo (aria-selected=true)
+ℹ️  [MiCuentaTabsPage] Verificando que tab "Mis empresas" NO esté activo (aria-selected=false)
+ℹ️  [MiCuentaTabsPage] Verificando que tab "Mis contactos" NO esté activo (aria-selected=false)
+ℹ️  [MiCuentaTabsPage] Verificando que tab "Gestión de usuarios" NO esté activo (aria-selected=false)
+ℹ️  [MiCuentaTabsWorkflows]   ✓ Solo "Mis datos" está activo
+✅ [MiCuentaTabsWorkflows] ✅ Exclusividad de tabs verificada
+✅ [Mi Cuenta - Tabs Tests] ✓ Solo un tab está activo a la vez

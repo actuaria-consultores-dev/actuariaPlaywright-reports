@@ -1,0 +1,19 @@
+🎭️ [Inicio Tests] Empezando pre condición
+🔐 [Inicio Tests] Iniciando sesión (de***@[OCULTO])
+🔐 [LoginPage] Iniciando sesión (de***@[OCULTO])
+✅ [LoginPage] Login completado
+✅ [Inicio Tests] Login exitoso
+🔍 [Inicio Tests] Verificando navegación a página principal
+✅ [Inicio Tests] Navegación exitosa a dashboard
+🎭️ [Inicio Tests] TC05: Verificar contenido y navegación del menú lateral (sin buscador en v2.0.3)
+✅ [Inicio Tests] Menú lateral expandido
+📊 [Inicio Tests] v2.0.3 eliminó el campo "Buscar..." del menú; no hay textbox/searchbox en el panel lateral
+📊 [Inicio Tests] Entradas verificadas: 8 enlaces + 4 acciones
+✅ [Inicio Tests] El menú lista Inicio, Servicios y Gestión con sus entradas reales
+✅ [Inicio Tests] Navegación del menú lateral verificada (Nómina → Inicio)
+🔍 [Inicio Tests] Menú expandido: contrayéndolo con el toggle...
+✅ [Inicio Tests] Menú contraído; el toggle queda en "Expandir menú"
+
+ℹ️  2 non-blocking error(s) ignored by filter.
+
+📋 10 console message(s) logged to stderr

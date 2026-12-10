@@ -1,0 +1,23 @@
+[LOG] Using Firebase Production Services for environment: stage [2:05:44 PM]
+[WARNING] [PostHog.js] Events are being dropped because the user agent looks like a bot. Set `opt_out_useragent_filter: true` to capture them, e.g. in end-to-end tests. Note that logs from `captureLog` are not subject to this filter. [2:05:45 PM]
+[LOG] trackEvent view_login {timestamp: 2026-12-10T14:05:46.317Z} [2:05:46 PM]
+❌ CONSOLE ERROR: FirebaseError: Firebase: Error (auth/network-request-failed).
+    at createErrorInternal (https://act-compass-stage-proj.firebaseapp.com/assets/pagos-CSN3NWO3.js:10879:41)
+    at _fail (https://act-compass-stage-proj.firebaseapp.com/assets/pagos-CSN3NWO3.js:10844:11)
+    at _performFetchWithErrorHandling (https://act-compass-stage-proj.firebaseapp.com/assets/pagos-CSN3NWO3.js:11352:9)
+    at async _performSignInRequest (https://act-compass-stage-proj.firebaseapp.com/assets/pagos-CSN3NWO3.js:11356:28)
+    at async createUserWithEmailAnd[OCULTO]
+    at async establecerCuenta (https://act-compass-stage-proj.firebaseapp.com/assets/PageContainer-D1ji929D.js:14768:30)
+    at async ejecutar.mensajeCargando (https://act-compass-stage-proj.firebaseapp.com/assets/RegisterForm-B8JGPkF0.js:138:13)
+    at async https://act-compass-stage-proj.firebaseapp.com/assets/pagos-CSN3NWO3.js:33967:27
+    at async onSubmit (https://act-compass-stage-proj.firebaseapp.com/assets/RegisterForm-B8JGPkF0.js:135:7)
+❌ CONSOLE ERROR: FirebaseError: Firebase: Error (auth/network-request-failed).
+    at createErrorInternal (https://act-compass-stage-proj.firebaseapp.com/assets/pagos-CSN3NWO3.js:10879:41)
+    at _fail (https://act-compass-stage-proj.firebaseapp.com/assets/pagos-CSN3NWO3.js:10844:11)
+    at _performFetchWithErrorHandling (https://act-compass-stage-proj.firebaseapp.com/assets/pagos-CSN3NWO3.js:11352:9)
+    at async _performSignInRequest (https://act-compass-stage-proj.firebaseapp.com/assets/pagos-CSN3NWO3.js:11356:28)
+    at async createUserWithEmailAndPassword (https://act-compass-stage-proj.firebaseapp.com/assets/pagos-CSN3NWO3.js:15707:22)
+    at async establecerCuenta (https://act-compass-stage-proj.firebaseapp.com/assets/PageContainer-D1ji929D.js:14768:30)
+    at async ejecutar.mensajeCargando (https://act-compass-stage-proj.firebaseapp.com/assets/RegisterForm-B8JGPkF0.js:138:13)
+    at async https://act-compass-stage-proj.firebaseapp.com/assets/pagos-CSN3NWO3.js:33967:27
+    at async onSubmit (https://act-compass-stage-proj.firebaseapp.com/assets/RegisterForm-B8JGPkF0.js:135:7)

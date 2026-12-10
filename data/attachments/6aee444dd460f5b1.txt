@@ -1,0 +1,52 @@
+🎭️ [Mi Cuenta Contactos Vinculados Tests] Iniciando sesión con usuario de prueba ACTUARIA6
+🔐 [Mi Cuenta Contactos Vinculados Tests] Ingresando credenciales
+🔐 [LoginPage] Iniciando sesión (ac***@[OCULTO])
+✅ [LoginPage] Login completado
+✅ [Mi Cuenta Contactos Vinculados Tests] Login exitoso
+🔍 [ContactosVinculadosPage] Navegando a Mi Cuenta / Contactos vinculados
+⚠️  [ContactosVinculadosPage] goto Mi Cuenta / Contactos vinculados interrumpido por el SPA (intento 1/2): page.goto: net::ERR_ABORTED at https://act-compass-stage-proj.firebaseapp.com/dashboard/portal/mi-cuenta/contactos
+Call log:
+  - navigating to "https://act-compass-stage-proj.firebaseapp.com/dashboard/portal/mi-cuenta/contactos", waiting until "domcontentloaded"
+
+🔄 [ContactosVinculadosPage] Modal de propuesta de plan ("Tu propuesta de actuaria+ está lista") detectado - cerrando con "Ver después"
+✅ [ContactosVinculadosPage] Modal de propuesta de plan cerrado
+✅ [ContactosVinculadosPage] Página de Contactos vinculados cargada
+📊 [ContactosVinculadosPage] Verificando pantalla Contactos vinculados
+✅ [ContactosVinculadosPage] Pantalla Contactos vinculados visible
+🎭️ [Mi Cuenta Contactos Vinculados Tests] ========================================
+🎭️ [Mi Cuenta Contactos Vinculados Tests] TC01 - Crear contacto y verificar tarjeta + 3 botones
+🎭️ [Mi Cuenta Contactos Vinculados Tests] ========================================
+
+⚙️  [Mi Cuenta Contactos Vinculados Tests] Datos del contacto a crear:
+   • nombre: QA Auto na2k
+   • apellido: Contacto 1580235na2k
+   • telefono: [OCULTO]
+   • correo: [OCULTO]
+   • cargo: Tesorero
+   • tipo: Técnico
+🎭️ [ContactosVinculadosPage] Creando contacto QA Auto na2k Contacto 1580235na2k
+🔄 [ContactosVinculadosPage] Clic en "Agregar contacto"
+🔄 [ContactosVinculadosPage] Llenando formulario de contacto (qa.contacto.1580235na2k@yopmail.com)
+🔄 [ContactosVinculadosPage] Seleccionando cargo "Tesorero"
+✅ [ContactosVinculadosPage] Cargo "Tesorero" seleccionado
+🔄 [ContactosVinculadosPage] Marcando tipo de contacto "Técnico"
+✅ [ContactosVinculadosPage] Tipo de contacto "Técnico" marcado
+✅ [ContactosVinculadosPage] Formulario de contacto llenado
+🔄 [ContactosVinculadosPage] Clic en "Guardar"
+✅ [ContactosVinculadosPage] Contacto guardado
+✅ [ContactosVinculadosPage] Contacto QA Auto na2k Contacto 1580235na2k creado y visible en la lista
+📊 [ContactosVinculadosPage] Verificando tarjeta de "QA Auto na2k Contacto 1580235na2k"
+✅ [ContactosVinculadosPage] Tarjeta de "QA Auto na2k Contacto 1580235na2k" verificada (3 botones)
+📊 [ContactosVinculadosPage] Verificando detalle de "QA Auto na2k Contacto 1580235na2k"
+✅ [ContactosVinculadosPage] Detalle de "QA Auto na2k Contacto 1580235na2k" verificado: qa.contacto.1580235na2k@yopmail.com | 0925375632 | Tesorero
+
+✅ ✅ ✅ [Mi Cuenta Contactos Vinculados Tests] TC01 completado - contacto creado y verificado
+
+🎭️ [ContactosVinculadosPage] Eliminando contacto "QA Auto na2k Contacto 1580235na2k"
+🔄 [ContactosVinculadosPage] Clic en "Eliminar" para "QA Auto na2k Contacto 1580235na2k"
+🔄 [ContactosVinculadosPage] Confirmando eliminación
+✅ [ContactosVinculadosPage] Contacto eliminado
+
+ℹ️  3 non-blocking error(s) ignored by filter.
+
+📋 8 console message(s) logged to stderr

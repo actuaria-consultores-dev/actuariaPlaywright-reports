@@ -1,0 +1,37 @@
+🎭️ [MiCuenta User Info] Empezando pre condición
+🔐 [LoginPage] Iniciando sesión (ac***@[OCULTO])
+✅ [LoginPage] Login completado
+🔍 [LoginPage] Sin popup de tour/onboarding que cerrar
+🔍 [LoginPage] Sin popup de tour/onboarding que cerrar
+🎭️ [MiCuenta User Info] TC02: Verificar usuario puede editar el nombre, tel, cargo (restablecer)
+📊 [LoginPage] Leyendo los datos actuales del usuario
+🔄 [LoginPage] Seleccionando cargo 'Socio / Accionista' desde el dropdown
+✅ [LoginPage] Cargo 'Socio / Accionista' seleccionado correctamente
+✅ [LoginPage] Datos del usuario rellenados
+✅ [LoginPage] Datos del usuario actualizados
+🔄 [LoginPage] Popup de tour/onboarding detectado - cerrando con "Verlo después"
+✅ [LoginPage] Popup(s) de tour/onboarding cerrado(s)
+🔄 [MiCuenta User Info] Cerrando sesión para verificar la persistencia de los datos...
+🔍 [LoginPage] Cerrando sesión
+✅ [LoginPage] Sesión cerrada
+🔐 [LoginPage] Iniciando sesión (ac***@[OCULTO])
+✅ [LoginPage] Login completado
+⚠️  [MiCuenta User Info] goto Datos de Usuario interrumpido por el SPA (intento 1/3): page.goto: net::ERR_ABORTED at https://act-compass-stage-proj.firebaseapp.com/dashboard/portal/mi-cuenta/datos
+Call log:
+  - navigating to "https://act-compass-stage-proj.firebaseapp.com/dashboard/portal/mi-cuenta/datos", waiting until "domcontentloaded"
+
+📊 [MiCuenta User Info] Verificando que los datos guardados sigan presentes...
+✅ [MiCuenta User Info] Todos los campos fueron verificados después del login
+🔄 [MiCuenta User Info] Restaurando los datos originales del usuario...
+🔍 [LoginPage] Sin popup de tour/onboarding que cerrar
+🔄 [LoginPage] Seleccionando cargo 'Socio / Accionista' desde el dropdown
+✅ [LoginPage] Cargo 'Socio / Accionista' seleccionado correctamente
+✅ [LoginPage] Datos del usuario rellenados
+✅ [LoginPage] Datos del usuario actualizados
+🔄 [LoginPage] Popup de tour/onboarding detectado - cerrando con "Verlo después"
+✅ [LoginPage] Popup(s) de tour/onboarding cerrado(s)
+✅ [MiCuenta User Info] Datos originales restaurados
+
+ℹ️  8 non-blocking error(s) ignored by filter.
+
+📋 19 console message(s) logged to stderr

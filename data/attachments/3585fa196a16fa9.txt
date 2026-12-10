@@ -1,0 +1,18 @@
+🎭️ [Inicio Tests] Empezando pre condición
+🔐 [Inicio Tests] Iniciando sesión (de***@[OCULTO])
+🔐 [LoginPage] Iniciando sesión (de***@[OCULTO])
+✅ [LoginPage] Login completado
+✅ [Inicio Tests] Login exitoso
+🔍 [Inicio Tests] Verificando navegación a página principal
+✅ [Inicio Tests] Navegación exitosa a dashboard
+🎭️ [Inicio Tests] TC07: Verificar estructura y accesibilidad del burger
+📊 [Inicio Tests] Toggle: tag=button | aria-label="Contraer menú" | aria-controls="menu-principal"
+✅ [Inicio Tests] Toggle semántico y accesible verificado
+📊 [Inicio Tests] Menú: 8 enlaces + 4 botones dentro de navigation
+✅ [Inicio Tests] Estructura del menú (navigation + entries) verificada
+🔍 [Inicio Tests] Menú expandido: contrayéndolo con el toggle...
+✅ [Inicio Tests] Menú contraído
+
+ℹ️  2 non-blocking error(s) ignored by filter.
+
+📋 6 console message(s) logged to stderr

@@ -1,0 +1,17 @@
+🎭️ [Inicio Tests] Empezando pre condición
+🔐 [Inicio Tests] Iniciando sesión (de***@[OCULTO])
+🔐 [LoginPage] Iniciando sesión (de***@[OCULTO])
+✅ [LoginPage] Login completado
+✅ [Inicio Tests] Login exitoso
+🔍 [Inicio Tests] Verificando navegación a página principal
+✅ [Inicio Tests] Navegación exitosa a dashboard
+🎭️ [Inicio Tests] TC09: Verificar menú después de la carga del dashboard
+📊 [Inicio Tests] La red no quedó inactiva en 5s; se continúa con el estado actual
+📊 [Inicio Tests] Toggle: aria-label="Contraer menú" | aria-expanded="true"
+🔍 [Inicio Tests] Menú expandido: contrayéndolo con el toggle...
+🔍 [Inicio Tests] Menú contraído: abriéndolo con el toggle...
+✅ [Inicio Tests] El menú se abre correctamente después de la carga del dashboard
+
+ℹ️  2 non-blocking error(s) ignored by filter.
+
+📋 6 console message(s) logged to stderr

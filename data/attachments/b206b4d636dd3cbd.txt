@@ -1,0 +1,12 @@
+🎭️ [Calculadora de escenarios Tests] Empezando precondición
+🔐 [Calculadora de escenarios Tests] Iniciando sesión (ch***@[OCULTO])
+🔐 [LoginPage] Iniciando sesión (ch***@[OCULTO])
+✅ [LoginPage] Login completado
+🔄 [Calculadora de escenarios Tests] Empresa activa "TC Test Company" - cambiando a CALCULLIS S.A. desde el menú del header
+📊 [Calculadora de escenarios Tests] Verificando empresa activa en el header: CALCULLIS S.A.
+✅ [Calculadora de escenarios Tests] Empresa activa verificada en el header
+✅ [Calculadora de escenarios Tests] Empresa activa: CALCULLIS S.A.
+
+ℹ️  14 non-blocking error(s) ignored by filter.
+
+📋 10 console message(s) logged to stderr

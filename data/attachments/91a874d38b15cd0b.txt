@@ -1,0 +1,225 @@
+🎭️ [Crear Usuario Onboarding Delegation Tests] Navegando a formulario de registro
+🔍 [Crear Usuario Onboarding Delegation Tests] Navegando al formulario de creación de cuenta
+🔍 [LoginPage] Navegando a formulario de creación de cuenta
+✅ [LoginPage] Formulario de creación de cuenta abierto
+✅ [Crear Usuario Onboarding Delegation Tests] Formulario de creación de cuenta listo (URL: https://act-compass-stage-proj.firebaseapp.com/auth/registro)
+🔍 [MailTmService] ========================================
+🔍 [MailTmService] CREANDO INBOX EN MAIL.TM
+🔍 [MailTmService] ========================================
+ℹ️  [MailTmService] Config: maxRetries=5, baseUrl=https://api.mail.tm
+🔄 [MailTmService] [STAGGER] Esperando 1000ms para evitar rate limiting en API...
+🔄 [MailTmService] --- Intento 1/5 de creación ---
+📊 [MailTmService] Paso 1: Obteniendo dominios disponibles...
+ℹ️  [MailTmService] GET /domains → Status: 200 OK
+ℹ️  [MailTmService] Dominio obtenido: "euploading.com"
+📊 [MailTmService] Paso 2: Creando cuenta: r1mqozdwmxhmm9rw@euploading.com
+ℹ️  [MailTmService] POST /accounts → Status: 201 Created
+✅ [MailTmService] Cuenta CREADA exitosamente
+📊 [MailTmService] Paso 3: Obteniendo token de autenticación...
+ℹ️  [MailTmService] POST /token → Status: 200 OK
+✅ [MailTmService] Token obtenido: id="6b1ab0ef6a63..."
+✅ [MailTmService] 🎉 INBOX CREADO EXITOSAMENTE
+🔍 [MailTmService] ========================================
+✅ [Crear Usuario Onboarding Delegation Tests] Inbox Mail.tm creado: r1mqozdwmxhmm9rw@euploading.com
+🎭️ [Crear Usuario Onboarding Delegation Tests] TC01-02 - Registro y onboarding con delegación (Mail.tm)
+🎭️ [CrearUsuarioWorkflows] Iniciando workflow completo de registro y verificación con Mail.tm
+🔄 [CrearUsuarioWorkflows] Rellenando formulario de creación de usuario
+🔄 [LoginPage] Rellenando formulario de creación de usuario
+✅ [LoginPage] Formulario rellenado correctamente
+✅ [CrearUsuarioWorkflows] Formulario rellenado
+🔄 [CrearUsuarioWorkflows] Enviando formulario de registro
+✅ [CrearUsuarioWorkflows] Botón registrar clickeado
+📊 [CrearUsuarioWorkflows] Verificando que el registro se completó
+🔄 [CrearUsuarioWorkflows] URL actual después del registro verificada
+✅ [CrearUsuarioWorkflows] Usuario redirigido correctamente
+🔄 [CrearUsuarioWorkflows] Esperando 10000ms para que el email se envíe...
+✅ [CrearUsuarioWorkflows] Registro verificado exitosamente
+🔍 [CrearUsuarioWorkflows] Esperando email de bienvenida vía Mail.tm API
+🔍 [MailTmService] ========================================
+🔍 [MailTmService] ESPERANDO MENSAJE EN MAIL.TM
+🔍 [MailTmService] ========================================
+ℹ️  [MailTmService] Esperando mensaje en inbox temporal
+ℹ️  [MailTmService] Config: maxRetries=15, retryDelay=4000ms
+ℹ️  [MailTmService] Tiempo máximo de espera: 60s
+🔄 [MailTmService] --- Intento 1/15 (tiempo transcurrido: 0.0s) ---
+📊 [MailTmService] Consultando GET /messages...
+ℹ️  [MailTmService] GET /messages → Status: 200 OK
+ℹ️  [MailTmService] 📬 Mensajes en inbox: 1
+ℹ️  [MailTmService]   → Mensaje encontrado: "BIENVENIDO A Actuaria+" | De: no-reply-qa@portal.actuaria.com
+📊 [MailTmService] Filtrando por remitente → ✅ COINCIDE
+📊 [MailTmService] Obteniendo contenido completo del mensaje 6b1ab0f59ff6...
+📊 [MailTmService] GET /messages/6b1ab0f59ff6...
+ℹ️  [MailTmService] GET /messages/6b1ab0f59ff6... → Status: 200 OK
+✅ [MailTmService] Contenido obtenido: subject="BIENVENIDO A Actuaria+", html.length=4709
+✅ [MailTmService] 🎉 MENSAJE ENCONTRADO después de 0.8s!
+ℹ️  [MailTmService]   Asunto: "BIENVENIDO A Actuaria+"
+ℹ️  [MailTmService]   Creado: 2026-12-10T14:02:27+00:00
+🔍 [MailTmService] ========================================
+✅ [MailTmService] Enlace extraído exitosamente (texto: "Ver mis empresas")
+ℹ️  [MailTmService] Enlace obtenido: https://u29999903.ct.sendgrid.net/ls/click?upn=u001.MDjcH71av7TUniE2TH2i-2BQ81DsGKtxXhW5eVCPB3gqV13jkoqanDctsDoZPHpZFd40k8u8v3xEhrmMXkNJ2Rdc7SWM8ovossOyRmgxtYCqptLHMOj0vVmmRCFCLmnEJbKaJP_SGHpk9S2npW1NRX68Br1MpzmlLVQZbbcEzAMzBBcj4rmxNzyx4BIFObAkG-2FHTZMayX1QyRfSOZMUvLupbvVdkGw5N077AiYyypkpFCuFsJhZQLA579DCA6fLFhvGypN3z4eFRWECzQWdHv4AvjdnMqoutVa9oh5v57AIejlJOZqNIluzVcEeHnaFqOam4Pxi4QgbXirfgLDkKqvLGdsmiW5mQOzNEXLFsC-2Fe57CN1DBz-2BodFPqXCj8Y0XM-2Fb-2Fvsi4P3QTYOSo0cahSk0Z39XNrpGQM8kfvUpxw1eUb9XsHk-3D
+✅ [CrearUsuarioWorkflows] Email de bienvenida recibido y contenido extraído
+
+✅ ✅ ✅ [CrearUsuarioWorkflows] Workflow de registro y verificación de email (Mail.tm) completado
+
+ℹ️  [Crear Usuario Onboarding Delegation Tests] Registro completado → email de bienvenida recibido, enlace extraído: SÍ
+🔍 [MailTmService] ========================================
+🔍 [MailTmService] CREANDO INBOX EN MAIL.TM
+🔍 [MailTmService] ========================================
+ℹ️  [MailTmService] Config: maxRetries=5, baseUrl=https://api.mail.tm
+🔄 [MailTmService] [STAGGER] Esperando 1095ms para evitar rate limiting en API...
+🔄 [MailTmService] --- Intento 1/5 de creación ---
+📊 [MailTmService] Paso 1: Obteniendo dominios disponibles...
+ℹ️  [MailTmService] GET /domains → Status: 200 OK
+ℹ️  [MailTmService] Dominio obtenido: "euploading.com"
+📊 [MailTmService] Paso 2: Creando cuenta: 57rr8sdbmxhmmo0o@euploading.com
+ℹ️  [MailTmService] POST /accounts → Status: 201 Created
+✅ [MailTmService] Cuenta CREADA exitosamente
+📊 [MailTmService] Paso 3: Obteniendo token de autenticación...
+ℹ️  [MailTmService] POST /token → Status: 200 OK
+✅ [MailTmService] Token obtenido: id="6b1ab1016b0b..."
+✅ [MailTmService] 🎉 INBOX CREADO EXITOSAMENTE
+🔍 [MailTmService] ========================================
+✅ [Crear Usuario Onboarding Delegation Tests] Inbox admin para delegación: 57rr8sdbmxhmmo0o@euploading.com
+ℹ️  [Crear Usuario Onboarding Delegation Tests] Este inbox recibirá la invitación de delegación (se verificará en el paso final)
+
+📍 Paso 3: Onboarding delegación: Nueva empresa → Rol (Delegar) → Acceso → Invitación → Revisión
+ℹ️  [Crear Usuario Onboarding Delegation Tests] Contexto → RUC generado: 2492815627001 | razón social: Test Company 74 | administrador delegado: 57rr8sdbmxhmmo0o@euploading.com | URL inicio: https://act-compass-stage-proj.firebaseapp.com/onboarding/jerarquia
+🎭️ [OnboardingWorkflows] Iniciando flujo de onboarding con NUEVA empresa + delegación (Mail.tm)
+
+📍 Paso 1: Esperando página de onboarding /jerarquia
+🔍 [OnboardingPage] Esperando página de onboarding /jerarquia
+✅ [OnboardingPage] Página de onboarding cargada
+✅ [OnboardingWorkflows] Página de onboarding cargada
+
+📍 Paso 2: Ingresando RUC generado: 2492815627001
+🔄 [OnboardingPage] Ingresando RUC para nueva empresa
+📊 [OnboardingPage] Verificando que es la primera vez que vemos este RUC
+✅ [OnboardingPage] Primera vez que se ve, se requiere crear empresa
+✅ [OnboardingWorkflows] RUC identificado como primera vez
+
+📍 Paso 3: Rellenando formulario de creación de empresa
+🔄 [OnboardingPage] Rellenando datos de la empresa
+✅ [OnboardingPage] Razón Social ingresada
+✅ [OnboardingPage] Nombre Comercial ingresado
+✅ [OnboardingPage] Provincia seleccionada
+✅ [OnboardingPage] Ciudad seleccionada
+✅ [OnboardingPage] Dirección ingresada
+✅ [OnboardingPage] Teléfono ingresado
+✅ [OnboardingPage] Datos de empresa rellenados correctamente
+✅ [OnboardingWorkflows] Datos de empresa rellenados
+
+📍 Paso 4: Haciendo clic en Crear empresa y continuar →
+🔄 [OnboardingPage] Haciendo clic en Crear empresa y continuar →
+✅ [OnboardingPage] Botón Crear empresa clickeado
+✅ [OnboardingWorkflows] Empresa creada
+
+📍 Paso 5: Verificando: La empresa se creó
+📊 [OnboardingPage] Verificando mensaje: La empresa se creó
+✅ [OnboardingPage] Empresa creada correctamente
+✅ [OnboardingWorkflows] Mensaje de creación verificado
+
+📍 Paso 6: Verificando opciones de rol disponibles
+📊 [OnboardingPage] Verificando opciones de rol
+✅ [OnboardingPage] Opciones de rol visibles
+✅ [OnboardingWorkflows] Opciones de rol visibles
+
+📍 Paso 7: Seleccionando: Delegar la administración a
+🔄 [OnboardingPage] Seleccionando opción: Delegar la administración a otra persona
+✅ [OnboardingPage] Opción de delegación seleccionada
+✅ [OnboardingWorkflows] Opción de delegación seleccionada
+
+📍 Paso 8: Haciendo clic en Delegar la administración →
+🔄 [OnboardingPage] Haciendo clic en Delegar la administración →
+✅ [OnboardingPage] Delegación iniciada
+✅ [OnboardingWorkflows] Delegación iniciada
+
+📍 Paso 9: Verificando: Tu acceso lo define tu administrador
+📊 [OnboardingPage] Verificando pantalla: Tu acceso lo define tu administrador
+✅ [OnboardingPage] Pantalla de acceso por administrador verificada
+✅ [OnboardingWorkflows] Pantalla de acceso verificada
+
+📍 Paso 10: Haciendo clic en Configurar mi acceso →
+🔄 [OnboardingPage] Haciendo clic en Configurar mi acceso →
+✅ [OnboardingPage] Iniciando configuración de acceso
+✅ [OnboardingWorkflows] Avanzando a pantalla de administrador
+
+📍 Paso 11: Ingresando email de administrador
+🔐 [OnboardingPage] Ingresando email del administrador (57***@[OCULTO])
+✅ [OnboardingPage] Email del administrador ingresado
+✅ [OnboardingWorkflows] Email del administrador ingresado
+
+📍 Paso 12: Enviando invitación (puede tomar ~10 segundos)
+🔄 [OnboardingPage] Haciendo clic en Enviar →
+✅ [OnboardingPage] Invitación enviada al administrador
+✅ [OnboardingWorkflows] Invitación enviada
+
+📍 Paso 13: Verificando: Tu solicitud está en revisión
+📊 [OnboardingPage] Verificando: Tu solicitud está en revisión
+✅ [OnboardingPage] Solicitud en revisión verificada
+✅ [OnboardingWorkflows] Solicitud de delegación en revisión
+
+✅ ✅ ✅ [OnboardingWorkflows] Flujo de onboarding con nueva empresa + delegación finalizado
+
+📊 [Crear Usuario Onboarding Delegation Tests] Admin email para delegación: 57rr8sdbmxhmmo0o@euploading.com
+
+======================================================================
+🎯 Checklist onboarding delegación
+======================================================================
+   • 1_empresa_creada: OK
+   • 2_rol_delegar_seleccionado: OK
+   • 3_acceso_definido_por_admin: OK
+   • 4_invitacion_enviada: OK
+   • 5_solicitud_en_revision: OK
+======================================================================
+
+✅ [Crear Usuario Onboarding Delegation Tests] Flujo de delegación completado exitosamente
+🎭️ [Crear Usuario Onboarding Delegation Tests] Paso 4 - Verificando email de invitación del administrador delegado
+🎭️ [OnboardingWorkflows] Verificando email de invitación de delegación (Mail.tm)
+📊 [OnboardingWorkflows] Esperando email de invitación en Mail.tm
+🔍 [MailTmService] ========================================
+🔍 [MailTmService] ESPERANDO MENSAJE EN MAIL.TM
+🔍 [MailTmService] ========================================
+ℹ️  [MailTmService] Esperando mensaje en inbox temporal
+ℹ️  [MailTmService] Config: maxRetries=12, retryDelay=3000ms
+ℹ️  [MailTmService] Tiempo máximo de espera: 36s
+🔄 [MailTmService] --- Intento 1/12 (tiempo transcurrido: 0.0s) ---
+📊 [MailTmService] Consultando GET /messages...
+ℹ️  [MailTmService] GET /messages → Status: 200 OK
+ℹ️  [MailTmService] 📬 Mensajes en inbox: 1
+ℹ️  [MailTmService]   → Mensaje encontrado: "TestUser Automation te invitó a Test Company 74 en Actuaria+" | De: soporte-portal@actuaria.com
+📊 [MailTmService] Filtrando por remitente → ✅ COINCIDE
+📊 [MailTmService] Obteniendo contenido completo del mensaje 6b1ab1107717...
+📊 [MailTmService] GET /messages/6b1ab1107717...
+ℹ️  [MailTmService] GET /messages/6b1ab1107717... → Status: 200 OK
+✅ [MailTmService] Contenido obtenido: subject="TestUser Automation te invitó a Test Company 74 en Actuaria+", html.length=4772
+✅ [MailTmService] 🎉 MENSAJE ENCONTRADO después de 0.8s!
+ℹ️  [MailTmService]   Asunto: "TestUser Automation te invitó a Test Company 74 en Actuaria+"
+ℹ️  [MailTmService]   Creado: 2026-12-10T14:02:53+00:00
+🔍 [MailTmService] ========================================
+✅ [OnboardingWorkflows] Email de invitación recibido en 57rr8sdbmxhmmo0o@euploading.com
+
+📍 Paso 1: Verificando contenido del email
+ℹ️  [MailTmService] Buscando texto "Hola," en HTML (4772 chars) → ✅ ENCONTRADO
+✅ [OnboardingWorkflows] Saludo encontrado
+ℹ️  [MailTmService] Buscando texto "r1mqozdwmxhmm9rw@euploading.com" en HTML (4772 chars) → ✅ ENCONTRADO
+✅ [OnboardingWorkflows] Email de usuario encontrado
+ℹ️  [MailTmService] Buscando texto "Actuaria+" en HTML (4772 chars) → ✅ ENCONTRADO
+✅ [OnboardingWorkflows] Nombre de producto encontrado
+ℹ️  [MailTmService] Buscando texto "Establecer contraseña" en HTML (4772 chars) → ✅ ENCONTRADO
+✅ [OnboardingWorkflows] CTA text encontrado
+
+📍 Paso 2: Verificando enlace de invitación
+✅ [MailTmService] Enlace extraído exitosamente (texto: "Establecer contraseña")
+ℹ️  [MailTmService] Enlace obtenido: https://u29999903.ct.sendgrid.net/ls/click?upn=u001.MDjcH71av7TUniE2TH2i-2BQ81DsGKtxXhW5eVCPB3gqV13jkoqanDctsDoZPHpZFdVMocP7dx9lsbGwzkmgNc7tIeZ-2Bz-2FokWCBmzLYNVQaLLcZFwuJXf7b5YXm91b-2FPi6qOG-2B-2B9xN1bK14YLp7N6ia0RDK6URJu6hbr7k9Qz615EL-2FavdobPlnYKVghk4OZfiRe2rU74mj-2BiN8NhvB3p3ytBteZ6qsHGSbqiLD5ShJvo-3D6SU3_H0otHa4VYyJtkqoAB7E3lgyiziZvhgGyNLPL2bbmHXJ54WcdUBwndrVTPSQbL6gVAMGSdTZg94WDm8-2FwqQILAV2alflE169Zla-2FQn3EcmTC1auDyTAZdwynyZqi38uHYjFzom-2Ffu4HtHBzwVw2hgk7IGk1whZeoUZPOixUznodCiArKKkQCkZIxpu9mQFKnmMO59UC34ilvPymituv4Eydr9B2QuwySnUD4JuBa4GRcANHJXn0AfF3yoQ8VAcweHHehLzjrSh-2FkenXEVmFc3Z4g7ULuE6LMXTBCH2vWiR-2FY-3D
+✅ [OnboardingWorkflows] Enlace de invitación válido
+✅ [OnboardingWorkflows] Email de invitación del administrador completamente verificado
+
+✅ ✅ ✅ [OnboardingWorkflows] Verificación de email de delegación (Mail.tm) completada
+
+
+✅ ✅ ✅ [Crear Usuario Onboarding Delegation Tests] TC01-02 completado - Usuario registrado y delegación completada (Mail.tm)
+
+
+ℹ️  2 non-blocking error(s) ignored by filter.
+
+📋 3 console message(s) logged to stderr

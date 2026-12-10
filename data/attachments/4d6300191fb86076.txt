@@ -1,0 +1,5 @@
+⚠️  [MailTmService] No se encontró enlace con texto "Restablecer contraseña"
+ℹ️  [MailTmService] Enlaces disponibles en HTML: 3
+ℹ️  [MailTmService]   → href="https://click.example.com/logo...", texto: "..."
+ℹ️  [MailTmService]   → href="https://click.example.com/invite?upn=abc-3D-3D...", texto: "establecer contraseña..."
+ℹ️  [MailTmService]   → href="https://click.example.com/footer...", texto: "www.actuaria.com..."

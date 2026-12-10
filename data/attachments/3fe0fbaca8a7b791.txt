@@ -1,0 +1,28 @@
+🎭️ [Inicio Tests] Empezando pre condición
+🔐 [Inicio Tests] Iniciando sesión (de***@[OCULTO])
+🔐 [LoginPage] Iniciando sesión (de***@[OCULTO])
+✅ [LoginPage] Login completado
+✅ [Inicio Tests] Login exitoso
+🔍 [Inicio Tests] Verificando navegación a página principal
+✅ [Inicio Tests] Navegación exitosa a dashboard
+🎭️ [Inicio Tests] TC02: Verificar datos en pagina principal
+❌ [Inicio Tests] Error de consola: Failed to load resource: the server responded with a status of 404 ()
+📊 [Inicio Tests] Resumen ejecutivo visible en https://act-compass-stage-proj.firebaseapp.com/dashboard/portal/home
+✅ [Inicio Tests] Resumen ejecutivo y contexto del estudio verificados
+📊 [Inicio Tests] KPI "Masa salarial anual": Masa salarial anual $7.46M $622K al mes
+📊 [Inicio Tests] KPI "Provisión total": Provisión total $6.79M Jubilación $5.36M · Desahucio $1.43M
+📊 [Inicio Tests] KPI "Remuneración promedio": Remuneración promedio $1,114 Hombres $1,099 · Mujeres $1,215
+📊 [Inicio Tests] KPI "Trabajadores activos": Trabajadores activos 558 483 hombres · 75 mujeres
+✅ [Inicio Tests] Las 4 tarjetas KPI tienen título, valor y detalle verificados
+📊 [Inicio Tests] Gráfico de provisión: leyendas "Jubilación patronal"/"Desahucio" y 6 series verificadas
+✅ [Inicio Tests] Gráfico de provisión verificado
+✅ [Inicio Tests] Gráfico de trabajadores verificado (título, subtítulo y 6 series)
+✅ [Inicio Tests] CTA "Abrir/Ver" y resumen de contratación verificados
+📊 [Inicio Tests] La red no quedó inactiva en 5s; se revisa lo registrado hasta ahora
+📊 [Inicio Tests] Errores de consola detectados: 1
+✅ [Inicio Tests] Verificación de consola completada
+✅ [Inicio Tests] TC02 - Verificación de datos en página principal completada exitosamente
+
+ℹ️  2 non-blocking error(s) ignored by filter.
+
+📋 6 console message(s) logged to stderr

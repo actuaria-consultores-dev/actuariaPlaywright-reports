@@ -1,0 +1,57 @@
+🎭️ [Mi Cuenta Contactos Vinculados Tests] Iniciando sesión con usuario de prueba ACTUARIA6
+🔐 [Mi Cuenta Contactos Vinculados Tests] Ingresando credenciales
+🔐 [LoginPage] Iniciando sesión (ac***@[OCULTO])
+✅ [LoginPage] Login completado
+✅ [Mi Cuenta Contactos Vinculados Tests] Login exitoso
+🔍 [ContactosVinculadosPage] Navegando a Mi Cuenta / Contactos vinculados
+⚠️  [ContactosVinculadosPage] goto Mi Cuenta / Contactos vinculados interrumpido por el SPA (intento 1/2): page.goto: net::ERR_ABORTED at https://act-compass-stage-proj.firebaseapp.com/dashboard/portal/mi-cuenta/contactos
+Call log:
+  - navigating to "https://act-compass-stage-proj.firebaseapp.com/dashboard/portal/mi-cuenta/contactos", waiting until "domcontentloaded"
+
+🔄 [ContactosVinculadosPage] Modal de propuesta de plan ("Tu propuesta de actuaria+ está lista") detectado - cerrando con "Ver después"
+✅ [ContactosVinculadosPage] Modal de propuesta de plan cerrado
+✅ [ContactosVinculadosPage] Página de Contactos vinculados cargada
+📊 [ContactosVinculadosPage] Verificando pantalla Contactos vinculados
+✅ [ContactosVinculadosPage] Pantalla Contactos vinculados visible
+🎭️ [Mi Cuenta Contactos Vinculados Tests] ========================================
+🎭️ [Mi Cuenta Contactos Vinculados Tests] TC03 - Editar contacto (nombre + cargo)
+🎭️ [Mi Cuenta Contactos Vinculados Tests] ========================================
+
+⚙️  [Mi Cuenta Contactos Vinculados Tests] Cambios a aplicar:
+   • nombre: QA Editado 22867
+   • cargo: Gerente General
+🎭️ [ContactosVinculadosPage] Creando contacto QA Auto jm3n Contacto 1622867jm3n
+🔄 [ContactosVinculadosPage] Clic en "Agregar contacto"
+🔄 [ContactosVinculadosPage] Llenando formulario de contacto (qa.contacto.1622867jm3n@yopmail.com)
+🔄 [ContactosVinculadosPage] Seleccionando cargo "Contador"
+✅ [ContactosVinculadosPage] Cargo "Contador" seleccionado
+🔄 [ContactosVinculadosPage] Marcando tipo de contacto "Técnico"
+✅ [ContactosVinculadosPage] Tipo de contacto "Técnico" marcado
+✅ [ContactosVinculadosPage] Formulario de contacto llenado
+🔄 [ContactosVinculadosPage] Clic en "Guardar"
+✅ [ContactosVinculadosPage] Contacto guardado
+✅ [ContactosVinculadosPage] Contacto QA Auto jm3n Contacto 1622867jm3n creado y visible en la lista
+📊 [ContactosVinculadosPage] Verificando tarjeta de "QA Auto jm3n Contacto 1622867jm3n"
+✅ [ContactosVinculadosPage] Tarjeta de "QA Auto jm3n Contacto 1622867jm3n" verificada (3 botones)
+🎭️ [ContactosVinculadosPage] Editando contacto "QA Auto jm3n Contacto 1622867jm3n"
+🔄 [ContactosVinculadosPage] Clic en "Editar" para "QA Auto jm3n Contacto 1622867jm3n"
+🔄 [ContactosVinculadosPage] Cambiando cargo a "Gerente General"
+✅ [ContactosVinculadosPage] Cargo cambiado a "Gerente General"
+🔄 [ContactosVinculadosPage] Clic en "Guardar cambios"
+✅ [ContactosVinculadosPage] Cambios guardados
+✅ [ContactosVinculadosPage] Cambios guardados en "QA Auto jm3n Contacto 1622867jm3n"
+📊 [ContactosVinculadosPage] Verificando detalle de "QA Editado 22867 Contacto 1622867jm3n"
+✅ [ContactosVinculadosPage] Detalle de "QA Editado 22867 Contacto 1622867jm3n" verificado: QA Editado 22867 | qa.contacto.1622867jm3n@yopmail.com | Gerente General
+📊 [ContactosVinculadosPage] Verificando detalle de "QA Editado 22867 Contacto 1622867jm3n"
+✅ [ContactosVinculadosPage] Detalle de "QA Editado 22867 Contacto 1622867jm3n" verificado: Gerente General
+
+✅ ✅ ✅ [Mi Cuenta Contactos Vinculados Tests] TC03 completado - cambios de nombre y cargo persistidos
+
+🎭️ [ContactosVinculadosPage] Eliminando contacto "QA Editado 22867 Contacto 1622867jm3n"
+🔄 [ContactosVinculadosPage] Clic en "Eliminar" para "QA Editado 22867 Contacto 1622867jm3n"
+🔄 [ContactosVinculadosPage] Confirmando eliminación
+✅ [ContactosVinculadosPage] Contacto eliminado
+
+ℹ️  4 non-blocking error(s) ignored by filter.
+
+📋 11 console message(s) logged to stderr

@@ -1,0 +1,20 @@
+🎭️ [Inicio Tests] Empezando pre condición
+🔐 [Inicio Tests] Iniciando sesión (de***@[OCULTO])
+🔐 [LoginPage] Iniciando sesión (de***@[OCULTO])
+✅ [LoginPage] Login completado
+✅ [Inicio Tests] Login exitoso
+🔍 [Inicio Tests] Verificando navegación a página principal
+✅ [Inicio Tests] Navegación exitosa a dashboard
+🎭️ [Inicio Tests] TC06: Verificar toggle rápido del burger
+📊 [Inicio Tests] Estado inicial del menú: EXPANDIDO
+📊 [Inicio Tests] Click #1 realizado
+📊 [Inicio Tests] Click #2 realizado
+📊 [Inicio Tests] Click #3 realizado
+📊 [Inicio Tests] Click #4 realizado
+📊 [Inicio Tests] Click #5 realizado
+✅ [Inicio Tests] 5 clicks completados; estado final CONTRAÍDO (opuesto al inicial)
+✅ [Inicio Tests] El menú queda en un estado válido después de los toggles rápidos
+
+ℹ️  2 non-blocking error(s) ignored by filter.
+
+📋 6 console message(s) logged to stderr

@@ -1,0 +1,12 @@
+🎭️ [Proyección de reservas Tests] Empezando precondición
+🔐 [Proyección de reservas Tests] Iniciando sesión (ch***@[OCULTO])
+🔐 [LoginPage] Iniciando sesión (ch***@[OCULTO])
+✅ [LoginPage] Login completado
+🔄 [Proyección de reservas Tests] Empresa activa "TC Test Company" - cambiando a CALCULLIS S.A. desde el menú del header
+📊 [Proyección de reservas Tests] Verificando empresa activa en el header: CALCULLIS S.A.
+✅ [Proyección de reservas Tests] Empresa activa verificada en el header
+✅ [Proyección de reservas Tests] Empresa activa: CALCULLIS S.A.
+
+ℹ️  19 non-blocking error(s) ignored by filter.
+
+📋 14 console message(s) logged to stderr

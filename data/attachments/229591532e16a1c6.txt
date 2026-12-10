@@ -1,0 +1,12 @@
+🎭️ [Proyección nominal de beneficios Tests] Empezando precondición
+🔐 [Proyección nominal de beneficios Tests] Iniciando sesión (ch***@[OCULTO])
+🔐 [LoginPage] Iniciando sesión (ch***@[OCULTO])
+✅ [LoginPage] Login completado
+🔄 [Proyección nominal de beneficios Tests] Empresa activa "TC Test Company" - cambiando a CALCULLIS S.A. desde el menú del header
+📊 [Proyección nominal de beneficios Tests] Verificando empresa activa en el header: CALCULLIS S.A.
+✅ [Proyección nominal de beneficios Tests] Empresa activa verificada en el header
+✅ [Proyección nominal de beneficios Tests] Empresa activa: CALCULLIS S.A.
+
+ℹ️  14 non-blocking error(s) ignored by filter.
+
+📋 11 console message(s) logged to stderr

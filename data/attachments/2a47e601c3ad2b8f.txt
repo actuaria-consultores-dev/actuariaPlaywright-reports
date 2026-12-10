@@ -1,0 +1,15 @@
+🎭️ [Crear Usuario Tests] Empezando pre condición
+🔍 [Crear Usuario Tests] Navegando a formulario de creación de cuenta
+🔍 [LoginPage] Navegando a formulario de creación de cuenta
+✅ [LoginPage] Formulario de creación de cuenta abierto
+✅ [Crear Usuario Tests] Formulario de creación de cuenta abierto
+🎭️ [Crear Usuario Tests] TC01
+ℹ️  [Crear Usuario Tests] Caso: email ya registrado → ch***@[OCULTO]
+🔄 [Crear Usuario Tests] Ingresando correo ya registrado y desenfocando el campo
+✅ [Crear Usuario Tests] Correo ingresado
+📊 [Crear Usuario Tests] Verificando mensaje de correo electrónico duplicado
+✅ [Crear Usuario Tests] Mensaje de correo duplicado verificado
+
+ℹ️  1 non-blocking error(s) ignored by filter.
+
+📋 3 console message(s) logged to stderr

@@ -1,0 +1,85 @@
+🎭️ [Crear Usuario Onboarding New Company Tests] Navegando a formulario de registro y generando datos dinámicos
+🔍 [LoginPage] Navegando a formulario de creación de cuenta
+✅ [LoginPage] Formulario de creación de cuenta abierto
+✅ [Crear Usuario Onboarding New Company Tests] Formulario de creación de cuenta listo (URL: https://act-compass-stage-proj.firebaseapp.com/auth/registro)
+🔍 [MailTmService] ========================================
+🔍 [MailTmService] CREANDO INBOX EN MAIL.TM
+🔍 [MailTmService] ========================================
+ℹ️  [MailTmService] Config: maxRetries=5, baseUrl=https://api.mail.tm
+🔄 [MailTmService] [STAGGER] Esperando 1461ms para evitar rate limiting en API...
+🔄 [MailTmService] --- Intento 1/5 de creación ---
+📊 [MailTmService] Paso 1: Obteniendo dominios disponibles...
+ℹ️  [MailTmService] GET /domains → Status: 200 OK
+ℹ️  [MailTmService] Dominio obtenido: "euploading.com"
+📊 [MailTmService] Paso 2: Creando cuenta: 543uf6yrmxhmlbxe@euploading.com
+ℹ️  [MailTmService] POST /accounts → Status: 201 Created
+✅ [MailTmService] Cuenta CREADA exitosamente
+📊 [MailTmService] Paso 3: Obteniendo token de autenticación...
+ℹ️  [MailTmService] POST /token → Status: 200 OK
+✅ [MailTmService] Token obtenido: id="6b1ab0c3779c..."
+✅ [MailTmService] 🎉 INBOX CREADO EXITOSAMENTE
+🔍 [MailTmService] ========================================
+✅ [Crear Usuario Onboarding New Company Tests] Inbox Mail.tm creado: 543uf6yrmxhmlbxe@euploading.com
+
+⚙️  [Crear Usuario Onboarding New Company Tests] Datos del test:
+   • ruc: [OCULTO]
+   • razonSocial: Test Company 87
+   • nombreComercial: Comercial Actuaria Plus
+ℹ️  [Crear Usuario Onboarding New Company Tests] Contexto del test → RUC generado: 8522525325001 | razón social: Test Company 87 | email: 543uf6yrmxhmlbxe@euploading.com
+🎭️ [Crear Usuario Onboarding New Company Tests] TC01-03 - Registro y onboarding con nueva empresa (Mail.tm)
+🎭️ [CrearUsuarioWorkflows] Iniciando workflow completo de registro y verificación con Mail.tm
+🔄 [CrearUsuarioWorkflows] Rellenando formulario de creación de usuario
+🔄 [LoginPage] Rellenando formulario de creación de usuario
+✅ [LoginPage] Formulario rellenado correctamente
+✅ [CrearUsuarioWorkflows] Formulario rellenado
+🔄 [CrearUsuarioWorkflows] Enviando formulario de registro
+✅ [CrearUsuarioWorkflows] Botón registrar clickeado
+📊 [CrearUsuarioWorkflows] Verificando que el registro se completó
+🔄 [CrearUsuarioWorkflows] URL actual después del registro verificada
+🔄 [CrearUsuarioWorkflows] Aún en página de registro, verificando mensaje de éxito o error
+🔄 [CrearUsuarioWorkflows] No se encontraron mensajes de error - registro probablemente exitoso
+🔄 [CrearUsuarioWorkflows] Esperando 10000ms para que el email se envíe...
+✅ [CrearUsuarioWorkflows] Registro verificado exitosamente
+🔍 [CrearUsuarioWorkflows] Esperando email de bienvenida vía Mail.tm API
+🔍 [MailTmService] ========================================
+🔍 [MailTmService] ESPERANDO MENSAJE EN MAIL.TM
+🔍 [MailTmService] ========================================
+ℹ️  [MailTmService] Esperando mensaje en inbox temporal
+ℹ️  [MailTmService] Config: maxRetries=15, retryDelay=4000ms
+ℹ️  [MailTmService] Tiempo máximo de espera: 60s
+🔄 [MailTmService] --- Intento 1/15 (tiempo transcurrido: 0.0s) ---
+📊 [MailTmService] Consultando GET /messages...
+ℹ️  [MailTmService] GET /messages → Status: 200 OK
+ℹ️  [MailTmService] 📬 Mensajes en inbox: 1
+ℹ️  [MailTmService]   → Mensaje encontrado: "BIENVENIDO A Actuaria+" | De: no-reply-qa@portal.actuaria.com
+📊 [MailTmService] Filtrando por remitente → ✅ COINCIDE
+📊 [MailTmService] Obteniendo contenido completo del mensaje 6b1ab0d18561...
+📊 [MailTmService] GET /messages/6b1ab0d18561...
+ℹ️  [MailTmService] GET /messages/6b1ab0d18561... → Status: 200 OK
+✅ [MailTmService] Contenido obtenido: subject="BIENVENIDO A Actuaria+", html.length=4709
+✅ [MailTmService] 🎉 MENSAJE ENCONTRADO después de 0.8s!
+ℹ️  [MailTmService]   Asunto: "BIENVENIDO A Actuaria+"
+ℹ️  [MailTmService]   Creado: 2026-12-10T14:01:51+00:00
+🔍 [MailTmService] ========================================
+✅ [MailTmService] Enlace extraído exitosamente (texto: "Ver mis empresas")
+ℹ️  [MailTmService] Enlace obtenido: https://u29999903.ct.sendgrid.net/ls/click?upn=u001.MDjcH71av7TUniE2TH2i-2BQ81DsGKtxXhW5eVCPB3gqV13jkoqanDctsDoZPHpZFd40k8u8v3xEhrmMXkNJ2Rdc7SWM8ovossOyRmgxtYCqptLHMOj0vVmmRCFCLmnEJbfFB__KOiWInucfibAEsm7R6dIs5D6f0AenLWXnkhMeZIbzoZLMrwVzy54zCWiTVxrPa0oWNlGxWmogUFHCS5n9rqtIKSGALyKsqoxCUHJckyYN9FDL9YGjTDbDAUgSfEn-2BfELMxnkjD49RoKHVvuNGhNPOkPBK1UZl8Q6kD6mplxYUAOLVgpBQe5Mczn-2Ba-2F9muMcK2vJWXF1G9k3Hue-2FH1n265EqjFSMZSj5kYKIlF1bMezfJFfewQzQcOFdDS3SwN18jrLUQqH-2FJC-2FK-2Bjh1t91fiKRLTeL3jELaqMEEcn8YwPOg-3D
+✅ [CrearUsuarioWorkflows] Email de bienvenida recibido y contenido extraído
+
+✅ ✅ ✅ [CrearUsuarioWorkflows] Workflow de registro y verificación de email (Mail.tm) completado
+
+🎭️ [Crear Usuario Onboarding New Company Tests] Esperando redirección a /onboarding/jerarquia
+🔍 [OnboardingPage] Esperando página de onboarding /jerarquia
+✅ [OnboardingPage] Página de onboarding cargada
+✅ [Crear Usuario Onboarding New Company Tests] Redirigido a página de onboarding/jerarquia (URL: https://act-compass-stage-proj.firebaseapp.com/onboarding/jerarquia)
+
+📍 Paso 3: Onboarding nueva empresa: RUC → Datos → Crear empresa → Rol → Configurar accesos → Final
+ℹ️  [Crear Usuario Onboarding New Company Tests] Contexto → RUC: 8522525325001 | empresa: Test Company 87 (Comercial Actuaria Plus)
+🎭️ [OnboardingWorkflows] Iniciando flujo completo de onboarding con nueva empresa
+
+📍 Paso 1: Ingresando RUC: 8522525325001
+🔄 [OnboardingPage] Ingresando RUC para nueva empresa
+📊 [OnboardingPage] Verificando que es la primera vez que vemos este RUC
+
+ℹ️  1 non-blocking error(s) ignored by filter.
+
+📋 3 console message(s) logged to stderr

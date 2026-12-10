@@ -1,0 +1,30 @@
+🎭️ [MiCuenta User Info] Empezando pre condición
+🔐 [LoginPage] Iniciando sesión (ac***@[OCULTO])
+✅ [LoginPage] Login completado
+🔍 [LoginPage] Sin popup de tour/onboarding que cerrar
+🔍 [LoginPage] Sin popup de tour/onboarding que cerrar
+🎭️ [MiCuenta User Info] TC04: Verificar correo no editable y persistencia tras recargar la página
+📊 [LoginPage] Leyendo los datos actuales del usuario
+📊 [MiCuenta User Info] Verificando que el correo sea de sólo lectura...
+✅ [MiCuenta User Info] Correo 'actuariatest4@gmail.com' verificado como no editable
+✅ [LoginPage] Datos del usuario rellenados
+✅ [LoginPage] Datos del usuario actualizados
+🔄 [LoginPage] Popup de tour/onboarding detectado - cerrando con "Verlo después"
+✅ [LoginPage] Popup(s) de tour/onboarding cerrado(s)
+🔄 [MiCuenta User Info] Recargando la página (sin cerrar sesión)...
+🔍 [LoginPage] Sin popup de tour/onboarding que cerrar
+📊 [MiCuenta User Info] Verificando que nombre y teléfono sigan presentes tras el reload...
+✅ [MiCuenta User Info] Datos verificados después del reload
+🔄 [MiCuenta User Info] Restaurando los datos originales del usuario...
+🔍 [LoginPage] Sin popup de tour/onboarding que cerrar
+🔄 [LoginPage] Seleccionando cargo 'Socio / Accionista' desde el dropdown
+✅ [LoginPage] Cargo 'Socio / Accionista' seleccionado correctamente
+✅ [LoginPage] Datos del usuario rellenados
+✅ [LoginPage] Datos del usuario actualizados
+🔄 [LoginPage] Popup de tour/onboarding detectado - cerrando con "Verlo después"
+✅ [LoginPage] Popup(s) de tour/onboarding cerrado(s)
+✅ [MiCuenta User Info] Datos originales restaurados
+
+ℹ️  5 non-blocking error(s) ignored by filter.
+
+📋 14 console message(s) logged to stderr

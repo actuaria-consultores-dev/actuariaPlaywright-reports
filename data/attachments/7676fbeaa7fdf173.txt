@@ -1,0 +1,85 @@
+🎭️ [Inicio Tests] Empezando pre condición
+🔐 [Inicio Tests] Iniciando sesión (de***@[OCULTO])
+🔐 [LoginPage] Iniciando sesión (de***@[OCULTO])
+✅ [LoginPage] Login completado
+✅ [Inicio Tests] Login exitoso
+🔍 [Inicio Tests] Verificando navegación a página principal
+✅ [Inicio Tests] Navegación exitosa a dashboard
+🎭️ [Inicio Tests] TC01: Verificar servicios sean mostrados
+📊 [Inicio Tests] Se encontraron 7 tarjetas de servicio
+📊 [Inicio Tests] Tarjeta de servicio 1 es visible
+📊 [Inicio Tests] Tarjeta de servicio 2 es visible
+📊 [Inicio Tests] Tarjeta de servicio 3 es visible
+📊 [Inicio Tests] Tarjeta de servicio 4 es visible
+📊 [Inicio Tests] Tarjeta de servicio 5 es visible
+📊 [Inicio Tests] Tarjeta de servicio 6 es visible
+📊 [Inicio Tests] Tarjeta de servicio 7 es visible
+📊 [Inicio Tests] Nombres de servicios encontrados: ["Estudios actuariales","Impuestos diferidos","Control tributario","Simulador de beneficios","Benchmark salarial","Análisis del mercado","Actas de jubilación patronal"]
+📊 [Inicio Tests] Servicio 1: "Estudios actuariales" contiene "Estudios actuariales"
+📊 [Inicio Tests] Servicio 2: "Impuestos diferidos" contiene "Impuestos diferidos"
+📊 [Inicio Tests] Servicio 3: "Control tributario" contiene "Control tributario"
+📊 [Inicio Tests] Servicio 4: "Simulador de beneficios" contiene "Simulador de beneficios"
+📊 [Inicio Tests] Servicio 5: "Benchmark salarial" contiene "Benchmark salarial"
+📊 [Inicio Tests] Servicio 6: "Análisis del mercado" contiene "Análisis del mercado"
+📊 [Inicio Tests] Servicio 7: "Actas de jubilación patronal" contiene "Actas de jubilación patronal"
+✅ [Inicio Tests] Todos los nombres de servicios contienen los valores esperados
+⚠️  [InicioPage] No se encontró botón de detalle de la tarjeta 1 por su nombre; se usa el fallback estructural de la tarjeta
+⚠️  [InicioPage] No se encontró botón de detalle de la tarjeta 2 por su nombre; se usa el fallback estructural de la tarjeta
+⚠️  [InicioPage] No se encontró botón de detalle de la tarjeta 3 por su nombre; se usa el fallback estructural de la tarjeta
+⚠️  [InicioPage] No se encontró botón de detalle de la tarjeta 4 por su nombre; se usa el fallback estructural de la tarjeta
+⚠️  [InicioPage] No se encontró botón de detalle de la tarjeta 5 por su nombre; se usa el fallback estructural de la tarjeta
+⚠️  [InicioPage] No se encontró acción principal de la tarjeta 5 por su nombre; se usa el fallback estructural de la tarjeta
+⚠️  [InicioPage] No se encontró botón de detalle de la tarjeta 6 por su nombre; se usa el fallback estructural de la tarjeta
+⚠️  [InicioPage] No se encontró acción principal de la tarjeta 6 por su nombre; se usa el fallback estructural de la tarjeta
+⚠️  [InicioPage] No se encontró botón de detalle de la tarjeta 7 por su nombre; se usa el fallback estructural de la tarjeta
+📊 [Inicio Tests] Servicio 1: {"heading":"Estudios actuariales","firstParagraph":"Abrir","secondParagraph":"Provisiones de jubilación patronal y desahucio conforme a NIC 19, con informe auditable.","button":"Abrir","status":"Contratado"}
+📊 [Inicio Tests] Servicio 2: {"heading":"Impuestos diferidos","firstParagraph":"Abrir","secondParagraph":"Activo por impuesto diferido (NIC 12) para aprovechar el beneficio tributario.","button":"Abrir","status":"Contratado"}
+📊 [Inicio Tests] Servicio 3: {"heading":"Control tributario","firstParagraph":"Abrir","secondParagraph":"Composición histórica de tus provisiones: deducible, no deducible y salidas del periodo.","button":"Abrir","status":"Contratado"}
+📊 [Inicio Tests] Servicio 4: {"heading":"Simulador de beneficios","firstParagraph":"Abrir","secondParagraph":"Proyección de reservas y pagos con escenarios comparables para decidir a tiempo.","button":"Abrir","status":"Contratado"}
+📊 [Inicio Tests] Servicio 5: {"heading":"Benchmark salarial","firstParagraph":"Ver","secondParagraph":"Tus sueldos y beneficios frente a tu industria, con percentiles claros por posición.","button":"Ver","status":"Próximamente"}
+📊 [Inicio Tests] Servicio 6: {"heading":"Análisis del mercado","firstParagraph":"Ver","secondParagraph":"Revisa cualquier empresa con sus balances públicos y compárala con la tuya.","button":"Ver","status":"Próximamente"}
+📊 [Inicio Tests] Servicio 7: {"heading":"Actas de jubilación patronal","firstParagraph":"Abrir","secondParagraph":"Documento técnico con la pensión mensual y el fondo global de cada jubilado.","button":"Abrir","status":"Incluido en todos los planes"}
+✅ [Inicio Tests] Se extrajeron exitosamente los datos de los 7 servicios
+⚠️  [InicioPage] No se encontró botón de detalle de la tarjeta 1 por su nombre; se usa el fallback estructural de la tarjeta
+⚠️  [InicioPage] No se encontró botón de detalle de la tarjeta 2 por su nombre; se usa el fallback estructural de la tarjeta
+⚠️  [InicioPage] No se encontró botón de detalle de la tarjeta 3 por su nombre; se usa el fallback estructural de la tarjeta
+⚠️  [InicioPage] No se encontró botón de detalle de la tarjeta 4 por su nombre; se usa el fallback estructural de la tarjeta
+⚠️  [InicioPage] No se encontró botón de detalle de la tarjeta 5 por su nombre; se usa el fallback estructural de la tarjeta
+⚠️  [InicioPage] No se encontró acción principal de la tarjeta 5 por su nombre; se usa el fallback estructural de la tarjeta
+⚠️  [InicioPage] No se encontró botón de detalle de la tarjeta 6 por su nombre; se usa el fallback estructural de la tarjeta
+⚠️  [InicioPage] No se encontró acción principal de la tarjeta 6 por su nombre; se usa el fallback estructural de la tarjeta
+⚠️  [InicioPage] No se encontró botón de detalle de la tarjeta 7 por su nombre; se usa el fallback estructural de la tarjeta
+📊 [Inicio Tests] Comparando servicio 1 | Actual: {"heading":"Estudios actuariales","firstParagraph":"Abrir","secondParagraph":"Provisiones de jubilación patronal y desahucio conforme a NIC 19, con informe auditable.","button":"Abrir","status":"Contratado"} | Esperado: {"heading":"Estudios actuariales","firstParagraph":"Abrir","secondParagraph":"Provisiones de jubilación patronal y desahucio conforme a NIC 19, con informe auditable.","button":"Abrir","status":"Contratado"}
+✅ [Inicio Tests] Los datos del servicio 1 coinciden con lo esperado
+📊 [Inicio Tests] Comparando servicio 2 | Actual: {"heading":"Impuestos diferidos","firstParagraph":"Abrir","secondParagraph":"Activo por impuesto diferido (NIC 12) para aprovechar el beneficio tributario.","button":"Abrir","status":"Contratado"} | Esperado: {"heading":"Impuestos diferidos","firstParagraph":"Abrir","secondParagraph":"Activo por impuesto diferido (NIC 12) para aprovechar el beneficio tributario.","button":"Abrir","status":"Contratado"}
+✅ [Inicio Tests] Los datos del servicio 2 coinciden con lo esperado
+📊 [Inicio Tests] Comparando servicio 3 | Actual: {"heading":"Control tributario","firstParagraph":"Abrir","secondParagraph":"Composición histórica de tus provisiones: deducible, no deducible y salidas del periodo.","button":"Abrir","status":"Contratado"} | Esperado: {"heading":"Control tributario","firstParagraph":"Abrir","secondParagraph":"Composición histórica de tus provisiones: deducible, no deducible y salidas del periodo.","button":"Abrir","status":"Contratado"}
+✅ [Inicio Tests] Los datos del servicio 3 coinciden con lo esperado
+📊 [Inicio Tests] Comparando servicio 4 | Actual: {"heading":"Simulador de beneficios","firstParagraph":"Abrir","secondParagraph":"Proyección de reservas y pagos con escenarios comparables para decidir a tiempo.","button":"Abrir","status":"Contratado"} | Esperado: {"heading":"Simulador de beneficios","firstParagraph":"Abrir","secondParagraph":"Proyección de reservas y pagos con escenarios comparables para decidir a tiempo.","button":"Abrir","status":"Contratado"}
+✅ [Inicio Tests] Los datos del servicio 4 coinciden con lo esperado
+📊 [Inicio Tests] Comparando servicio 5 | Actual: {"heading":"Benchmark salarial","firstParagraph":"Ver","secondParagraph":"Tus sueldos y beneficios frente a tu industria, con percentiles claros por posición.","button":"Ver","status":"Próximamente"} | Esperado: {"heading":"Benchmark salarial","firstParagraph":"Ver","secondParagraph":"Tus sueldos y beneficios frente a tu industria, con percentiles claros por posición.","button":"Ver","status":"Próximamente"}
+✅ [Inicio Tests] Los datos del servicio 5 coinciden con lo esperado
+📊 [Inicio Tests] Comparando servicio 6 | Actual: {"heading":"Análisis del mercado","firstParagraph":"Ver","secondParagraph":"Revisa cualquier empresa con sus balances públicos y compárala con la tuya.","button":"Ver","status":"Próximamente"} | Esperado: {"heading":"Análisis del mercado","firstParagraph":"Ver","secondParagraph":"Revisa cualquier empresa con sus balances públicos y compárala con la tuya.","button":"Ver","status":"Próximamente"}
+✅ [Inicio Tests] Los datos del servicio 6 coinciden con lo esperado
+📊 [Inicio Tests] Comparando servicio 7 | Actual: {"heading":"Actas de jubilación patronal","firstParagraph":"Abrir","secondParagraph":"Documento técnico con la pensión mensual y el fondo global de cada jubilado.","button":"Abrir","status":"Incluido en todos los planes"} | Esperado: {"heading":"Actas de jubilación patronal","firstParagraph":"Abrir","secondParagraph":"Documento técnico con la pensión mensual y el fondo global de cada jubilado.","button":"Abrir","status":"Incluido en todos los planes"}
+✅ [Inicio Tests] Los datos del servicio 7 coinciden con lo esperado
+⚠️  [InicioPage] No se encontró botón de detalle de la tarjeta 1 por su nombre; se usa el fallback estructural de la tarjeta
+✅ [Inicio Tests] La estructura del servicio 1 es válida
+⚠️  [InicioPage] No se encontró botón de detalle de la tarjeta 2 por su nombre; se usa el fallback estructural de la tarjeta
+✅ [Inicio Tests] La estructura del servicio 2 es válida
+⚠️  [InicioPage] No se encontró botón de detalle de la tarjeta 3 por su nombre; se usa el fallback estructural de la tarjeta
+✅ [Inicio Tests] La estructura del servicio 3 es válida
+⚠️  [InicioPage] No se encontró botón de detalle de la tarjeta 4 por su nombre; se usa el fallback estructural de la tarjeta
+✅ [Inicio Tests] La estructura del servicio 4 es válida
+⚠️  [InicioPage] No se encontró botón de detalle de la tarjeta 5 por su nombre; se usa el fallback estructural de la tarjeta
+⚠️  [InicioPage] No se encontró acción principal de la tarjeta 5 por su nombre; se usa el fallback estructural de la tarjeta
+✅ [Inicio Tests] La estructura del servicio 5 es válida
+⚠️  [InicioPage] No se encontró botón de detalle de la tarjeta 6 por su nombre; se usa el fallback estructural de la tarjeta
+⚠️  [InicioPage] No se encontró acción principal de la tarjeta 6 por su nombre; se usa el fallback estructural de la tarjeta
+✅ [Inicio Tests] La estructura del servicio 6 es válida
+⚠️  [InicioPage] No se encontró botón de detalle de la tarjeta 7 por su nombre; se usa el fallback estructural de la tarjeta
+✅ [Inicio Tests] La estructura del servicio 7 es válida
+
+ℹ️  2 non-blocking error(s) ignored by filter.
+
+📋 6 console message(s) logged to stderr

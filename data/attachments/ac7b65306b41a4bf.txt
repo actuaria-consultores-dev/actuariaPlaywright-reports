@@ -1,0 +1,60 @@
+🎭️ [Recuperar Passwords] Empezando configuración inicial
+✅ [Recuperar Passwords] Archivo de contraseña temporal limpiado
+🎭️ [Recuperar Passwords] Empezando pre condición individual
+✅ [Recuperar Passwords] Navegación a página inicial completada
+🎭️ [Recuperar Passwords] ========================================
+🎭️ [Recuperar Passwords] TC01: RECUPERAR CONTRASEÑA CON EMAIL
+🎭️ [Recuperar Passwords] ========================================
+📊 [Recuperar Passwords] Timeout del test configurado: 180 segundos
+🎭️ [PasswordRecoveryWorkflows] ========================================
+🎭️ [PasswordRecoveryWorkflows] WORKFLOW: RECUPERACIÓN DE CONTRASEÑA COMPLETA
+🎭️ [PasswordRecoveryWorkflows] ========================================
+🎭️ [GmailService] Inicializando Gmail Service
+✅ [GmailService] Gmail Service inicializado correctamente
+🔍 [PasswordRecoveryWorkflows] 🗑️ Eliminando emails antiguos para evitar datos obsoletos...
+🔍 [GmailService] 🗑️ Eliminando emails antiguos de: no-reply-qa@portal.actuaria.com
+🔍 [GmailService] ⚠️ No se pudieron eliminar emails antiguos: Insufficient Permission
+📊 [PasswordRecoveryWorkflows] ⏰ Timestamp de solicitud: 2:10:19 PM (1796911819315)
+🔍 [PasswordRecoveryWorkflows] Haciendo clic en "¿Olvidaste tu contraseña?"...
+🔍 [PasswordRecoveryWorkflows] Ingresando email...
+🔍 [PasswordRecoveryWorkflows] Haciendo clic en "Enviar"...
+✅ [PasswordRecoveryWorkflows] ✅ Solicitud de recuperación enviada exitosamente
+🎭️ [GmailService] === INICIANDO BÚSQUEDA DE EMAIL DE RECUPERACIÓN ===
+📊 [GmailService] Buscando emails de: no-reply-qa@portal.actuaria.com
+📊 [GmailService] Timestamp de referencia: 2:10:19 PM (1796911819315)
+📊 [GmailService] Timeout de polling: 90s | Espera inicial: 20s
+⏳ [GmailService] ⏳ Esperando 20s para que llegue el email...
+⏳ [GmailService] 🔄 Iniciando polling de Gmail...
+🔍 [GmailService] 📧 Emails encontrados en búsqueda: 10
+🔍 [GmailService] 📨 Procesando email ID: 1a2604a7a9fdd72c
+📊 [GmailService] 📅 Email recibido: 2:10:22 PM (1796911822000)
+📊 [GmailService] 📅 Solicitud hecha: 2:10:19 PM (1796911819315)
+📊 [GmailService] ⏱️ Diferencia: 2.685s
+✅ [GmailService] ✅ Email VÁLIDO: Recibido 2.685s DESPUÉS de la solicitud
+📊 [GmailService] 📄 Cuerpo del email extraído, longitud: 5184 caracteres
+✅ [GmailService] 🔗 ¡LINK ENCONTRADO!
+✅ [GmailService] 📧 Email recibido a las: 2:10:22 PM
+✅ [GmailService] 🔗 Link de restablecimiento extraído correctamente
+📊 [PasswordRecoveryWorkflows] 🔗 Link de recuperación extraído correctamente
+🔍 [PasswordRecoveryWorkflows] Navegando a la página de reset...
+✅ [PasswordRecoveryWorkflows] Página de reset cargada correctamente
+📊 [PasswordHelper] 🔐 Nueva contraseña generada
+📊 [PasswordHelper]    - Longitud total: 18 caracteres
+✅ [PasswordHelper] 💾 Contraseña guardada en archivo temporal
+🔍 [PasswordRecoveryWorkflows] Ingresando nueva contraseña...
+🔍 [PasswordRecoveryWorkflows] Haciendo clic en "Guardar"...
+⏳ [PasswordRecoveryWorkflows] Esperando confirmación de cambio de contraseña...
+⚠️  [PasswordRecoveryWorkflows] La app pasó por /auth/login tras el reset; se espera (acotado) a que el guard resuelva la sesión
+✅ [PasswordRecoveryWorkflows] ✅ Redirección a dashboard exitosa (la nueva contraseña es válida)
+✅ [PasswordRecoveryWorkflows] ========================================
+✅ [PasswordRecoveryWorkflows] ✅ WORKFLOW DE RECUPERACIÓN COMPLETADO
+✅ [PasswordRecoveryWorkflows] ========================================
+✅ [Recuperar Passwords] ========================================
+✅ [Recuperar Passwords] ✅ TC01 COMPLETADO EXITOSAMENTE
+✅ [Recuperar Passwords]    - Contraseña cambiada
+✅ [Recuperar Passwords]    - Contraseña guardada para TC02
+✅ [Recuperar Passwords] ========================================
+
+ℹ️  3 non-blocking error(s) ignored by filter.
+
+📋 6 console message(s) logged to stderr

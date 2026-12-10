@@ -1,0 +1,30 @@
+🎭️ [Mi Cuenta - Tabs Tests] TC05: Verificar navegación secuencial completa entre tabs
+🔄 [Mi Cuenta - Tabs Tests] Navegando en orden secuencial
+🔍 [MiCuentaTabsWorkflows] 🔄 Navegando a tab: Mis datos
+📊 [MiCuentaTabsPage] Verificando que tab "Mis datos" esté activo (aria-selected=true)
+✅ [MiCuentaTabsWorkflows] ✅ Tab "Mis datos" está activo y en la URL correcta
+🔍 [MiCuentaTabsWorkflows] 🔄 Navegando a tab: Mis contactos
+📊 [MiCuentaTabsPage] Verificando que tab "Mis contactos" esté activo (aria-selected=true)
+ℹ️  [MiCuentaTabsPage] Verificando que tab "Mis datos" NO esté activo (aria-selected=false)
+✅ [MiCuentaTabsWorkflows] ✅ Tab "Mis contactos" está activo y en la URL correcta
+🔍 [MiCuentaTabsWorkflows] 🔄 Navegando a tab: Mis empresas
+📊 [MiCuentaTabsPage] Verificando que tab "Mis empresas" esté activo (aria-selected=true)
+ℹ️  [MiCuentaTabsPage] Verificando que tab "Mis contactos" NO esté activo (aria-selected=false)
+✅ [MiCuentaTabsWorkflows] ✅ Tab "Mis empresas" está activo y en la URL correcta
+🔍 [MiCuentaTabsWorkflows] 🔄 Navegando a tab: Mis datos
+📊 [MiCuentaTabsPage] Verificando que tab "Mis datos" esté activo (aria-selected=true)
+ℹ️  [MiCuentaTabsPage] Verificando que tab "Mis empresas" NO esté activo (aria-selected=false)
+✅ [MiCuentaTabsWorkflows] ✅ Tab "Mis datos" está activo y en la URL correcta
+🔄 [Mi Cuenta - Tabs Tests] Navegando en orden inverso
+🔍 [MiCuentaTabsWorkflows] 🔄 Navegando a tab: Mis empresas
+📊 [MiCuentaTabsPage] Verificando que tab "Mis empresas" esté activo (aria-selected=true)
+✅ [MiCuentaTabsWorkflows] ✅ Tab "Mis empresas" está activo y en la URL correcta
+🔍 [MiCuentaTabsWorkflows] 🔄 Navegando a tab: Mis contactos
+📊 [MiCuentaTabsPage] Verificando que tab "Mis contactos" esté activo (aria-selected=true)
+ℹ️  [MiCuentaTabsPage] Verificando que tab "Mis empresas" NO esté activo (aria-selected=false)
+✅ [MiCuentaTabsWorkflows] ✅ Tab "Mis contactos" está activo y en la URL correcta
+🔍 [MiCuentaTabsWorkflows] 🔄 Navegando a tab: Mis datos
+📊 [MiCuentaTabsPage] Verificando que tab "Mis datos" esté activo (aria-selected=true)
+ℹ️  [MiCuentaTabsPage] Verificando que tab "Mis contactos" NO esté activo (aria-selected=false)
+✅ [MiCuentaTabsWorkflows] ✅ Tab "Mis datos" está activo y en la URL correcta
+✅ [Mi Cuenta - Tabs Tests] ✓ Navegación secuencial funciona correctamente en ambas direcciones

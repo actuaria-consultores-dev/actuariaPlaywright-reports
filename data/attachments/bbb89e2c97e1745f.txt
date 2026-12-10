@@ -1,0 +1,20 @@
+🎭️ [Inicio Tests] Empezando pre condición
+🔐 [Inicio Tests] Iniciando sesión (de***@[OCULTO])
+🔐 [LoginPage] Iniciando sesión (de***@[OCULTO])
+✅ [LoginPage] Login completado
+✅ [Inicio Tests] Login exitoso
+🔍 [Inicio Tests] Verificando navegación a página principal
+✅ [Inicio Tests] Navegación exitosa a dashboard
+🎭️ [Inicio Tests] TCxx: Verificar highlight de secciones
+📊 [Inicio Tests] Verificando el estado seleccionado en el menú lateral.
+📊 [Inicio Tests] Color de fondo - Inicio (SELECCIONADO): rgb(239, 241, 246)
+📊 [Inicio Tests] Color de fondo - Estudios actuariales (NO seleccionado): rgba(0, 0, 0, 0)
+📊 [Inicio Tests] Color de fondo - Impuestos diferidos (NO seleccionado): rgba(0, 0, 0, 0)
+✅ [Inicio Tests] ✅ Solo la sección Inicio está seleccionada (fondo resaltado). Las demás no están seleccionadas.
+🔍 [Inicio Tests] Abriendo la tarjeta de servicio "Estudios actuariales" del home.
+🔍 [Inicio Tests] ✅ Navegación completada a la página de Estudios actuariales.
+✅ [Inicio Tests] ✅ La sección Estudios actuariales ahora está activa (navegación realizada exitosamente).
+
+ℹ️  2 non-blocking error(s) ignored by filter.
+
+📋 7 console message(s) logged to stderr

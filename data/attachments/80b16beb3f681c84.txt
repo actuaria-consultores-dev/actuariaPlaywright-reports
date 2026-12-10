@@ -1,0 +1,24 @@
+🎭️ [Inicio Tests] Empezando pre condición
+🔐 [Inicio Tests] Iniciando sesión (de***@[OCULTO])
+🔐 [LoginPage] Iniciando sesión (de***@[OCULTO])
+✅ [LoginPage] Login completado
+✅ [Inicio Tests] Login exitoso
+🔍 [Inicio Tests] Verificando navegación a página principal
+✅ [Inicio Tests] Navegación exitosa a dashboard
+🎭️ [Inicio Tests] TC04: Verificar elementos del menú en estado EXPANDIDO y CONTRAÍDO
+📊 [Inicio Tests] Enlaces del menú: Inicio, Estudios actuariales, Impuestos diferidos, Control tributario, Simulador de beneficios, Análisis del mercado, Actas de jubilación, Nómina
+✅ [Inicio Tests] Menú expandido: 8 enlaces con su href verificado
+📊 [Inicio Tests] Acción "Benchmark salarial" visible | deshabilitada=true
+📊 [Inicio Tests] Acción "Mi cuenta" visible | deshabilitada=false
+📊 [Inicio Tests] Acción "Pagos y cobros" visible | deshabilitada=false
+📊 [Inicio Tests] Acción "Recursos" visible | deshabilitada=false
+✅ [Inicio Tests] Menú expandido: "Mi cuenta", "Pagos y cobros", "Recursos" y módulos no contratados verificados
+🔍 [Inicio Tests] Menú expandido: contrayéndolo con el toggle...
+📊 [Inicio Tests] Ancho del panel: expandido=256px | contraído=85.34375px
+✅ [Inicio Tests] Menú contraído a iconos; las entradas conservan su nombre accesible
+🔍 [Inicio Tests] Menú contraído: abriéndolo con el toggle...
+✅ [Inicio Tests] Menú expandido nuevamente con los locators por rol funcionando
+
+ℹ️  2 non-blocking error(s) ignored by filter.
+
+📋 6 console message(s) logged to stderr

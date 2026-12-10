@@ -1,0 +1,31 @@
+🎭️ [MiCuenta User Info] Empezando pre condición
+🔐 [LoginPage] Iniciando sesión (ac***@[OCULTO])
+✅ [LoginPage] Login completado
+🔍 [LoginPage] Sin popup de tour/onboarding que cerrar
+🔍 [LoginPage] Sin popup de tour/onboarding que cerrar
+🎭️ [MiCuenta User Info] TC03: Verificar edición y persistencia de la fecha de nacimiento
+📊 [LoginPage] Leyendo los datos actuales del usuario
+🔍 [LoginPage] Sin popup de tour/onboarding que cerrar
+✅ [LoginPage] Datos del usuario rellenados
+✅ [LoginPage] Datos del usuario actualizados
+🔄 [LoginPage] Popup de tour/onboarding detectado - cerrando con "Verlo después"
+✅ [LoginPage] Popup(s) de tour/onboarding cerrado(s)
+📊 [LoginPage] Leyendo los datos actuales del usuario
+🔍 [LoginPage] Cerrando sesión
+✅ [LoginPage] Sesión cerrada
+🔐 [LoginPage] Iniciando sesión (ac***@[OCULTO])
+✅ [LoginPage] Login completado
+🔍 [LoginPage] Sin popup de tour/onboarding que cerrar
+🔍 [LoginPage] Sin popup de tour/onboarding que cerrar
+📊 [LoginPage] Leyendo los datos actuales del usuario
+🔍 [LoginPage] Sin popup de tour/onboarding que cerrar
+✅ [LoginPage] Datos del usuario rellenados
+✅ [LoginPage] Datos del usuario actualizados
+🔄 [LoginPage] Popup de tour/onboarding detectado - cerrando con "Verlo después"
+✅ [LoginPage] Popup(s) de tour/onboarding cerrado(s)
+📊 [LoginPage] Leyendo los datos actuales del usuario
+✅ [MiCuenta User Info] Fecha de nacimiento original restaurada
+
+ℹ️  9 non-blocking error(s) ignored by filter.
+
+📋 22 console message(s) logged to stderr

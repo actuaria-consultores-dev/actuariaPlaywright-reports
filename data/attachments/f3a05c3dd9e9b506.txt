@@ -1,0 +1,20 @@
+🎭️ [Inicio Tests] Empezando pre condición
+🔐 [Inicio Tests] Iniciando sesión (de***@[OCULTO])
+🔐 [LoginPage] Iniciando sesión (de***@[OCULTO])
+✅ [LoginPage] Login completado
+✅ [Inicio Tests] Login exitoso
+🔍 [Inicio Tests] Verificando navegación a página principal
+✅ [Inicio Tests] Navegación exitosa a dashboard
+🎭️ [Inicio Tests] TC03: Verificar funcionamiento del menú burger
+📊 [Inicio Tests] Toggle encontrado: aria-label="Contraer menú" | aria-expanded="true"
+📊 [Inicio Tests] Botones con el menú expandido: 16
+✅ [Inicio Tests] Menú expandido: 8 enlaces y 4 acciones verificadas
+🔍 [Inicio Tests] Menú expandido: contrayéndolo con el toggle...
+📊 [Inicio Tests] Ancho del panel: expandido=256px | contraído=130.1875px
+✅ [Inicio Tests] El toggle contrae el menú a la barra de iconos
+🔍 [Inicio Tests] Menú contraído: abriéndolo con el toggle...
+✅ [Inicio Tests] El toggle vuelve a expandir el menú
+
+ℹ️  2 non-blocking error(s) ignored by filter.
+
+📋 6 console message(s) logged to stderr

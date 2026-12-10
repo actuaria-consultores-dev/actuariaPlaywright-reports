@@ -1,0 +1,4 @@
+[LOG] Using Firebase Production Services for environment: stage [2:06:00 PM]
+[WARNING] [PostHog.js] Events are being dropped because the user agent looks like a bot. Set `opt_out_useragent_filter: true` to capture them, e.g. in end-to-end tests. Note that logs from `captureLog` are not subject to this filter. [2:06:00 PM]
+[LOG] trackEvent view_login {timestamp: 2026-12-10T14:06:01.799Z} [2:06:01 PM]
+[LOG] trackEvent view_login {timestamp: 2026-12-10T14:06:03.716Z} [2:06:03 PM]
