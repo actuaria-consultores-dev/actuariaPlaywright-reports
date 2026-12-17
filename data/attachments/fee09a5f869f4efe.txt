@@ -1,0 +1,53 @@
+🎭️ [MisActas-Story] Preparando entorno de Mis Actas
+🔐 [MisActas-Story] Iniciando sesion con usuario demo (de***@[OCULTO])
+🔐 [LoginPage] Iniciando sesión (de***@[OCULTO])
+✅ [LoginPage] Login completado
+✅ [MisActas-Story] Login exitoso
+✅ [MisActas-Story] Navegación exitosa a dashboard
+🔍 [MisActas-Story] Navegación exitosa → /dashboard/actas/mis-actas
+🎭️ [MisActas-TC01] Empezando TC01: continuar con primera acta pendiente
+🎭️ [MisActas-TC01-Workflow] Iniciando flujo: Continuar con acta pendiente desde Mis Actas
+🔍 [MisActas-TC01-Workflow] Verificando que estamos en /dashboard/actas/mis-actas
+✅ [MisActas-TC01-Workflow] URL de Mis Actas verificada
+⏳ [MisActasPage] Esperando que el listado de actas cargue
+✅ [MisActasPage] Listado de actas cargado (encabezado + conteo + tabla visibles)
+✅ [MisActas-TC01-Workflow] Listado de actas cargado (encabezado + tabla)
+ℹ️  [MisActasPage] Verificando si existen actas en el listado
+⏳ [MisActasPage] Esperando que el listado de actas cargue
+✅ [MisActasPage] Listado de actas cargado (encabezado + conteo + tabla visibles)
+ℹ️  [MisActasPage] Extrayendo conteo de actas del contador del listado
+⏳ [MisActasPage] Esperando que el listado de actas cargue
+✅ [MisActasPage] Listado de actas cargado (encabezado + conteo + tabla visibles)
+✅ [MisActasPage] Conteo extraído: 172 actas
+✅ [MisActasPage] Hay actas disponibles (172)
+ℹ️  [MisActasPage] Extrayendo conteo de actas del contador del listado
+⏳ [MisActasPage] Esperando que el listado de actas cargue
+✅ [MisActasPage] Listado de actas cargado (encabezado + conteo + tabla visibles)
+✅ [MisActasPage] Conteo extraído: 172 actas
+✅ [MisActas-TC01-Workflow] El conteo de actas es mayor a 0 (172)
+📊 [MisActasPage] Verificando encabezados de la tabla
+✅ [MisActasPage] Encabezados de tabla verificados: TRABAJADOR | FECHA | PROCESO | ESTADO | AVANCE | ACCIÓN
+ℹ️  [MisActasPage] Extrayendo datos de la tabla
+ℹ️  [MisActasPage] Se encontraron 10 filas en la tabla
+✅ [MisActasPage] Se encontraron 10 actas para probar
+✅ [MisActas-TC01-Workflow] Tabla cargada con 10 actas
+👆 [MisActas-TC01-Workflow] Click en primera fila: Botón Continuar con el acta
+ℹ️  [MisActasPage] 🔍 Intento 1 (a[href*="/nueva-acta/"] en celda de acción)...
+✅ [MisActasPage] ✅ "Continuar con el acta" navegó a: https://act-compass-stage-proj.firebaseapp.com/dashboard/actas/nueva-acta/WSn4Kpa8IwxNN7ItePV7
+✅ [MisActas-TC01-Workflow] Navegación iniciada hacia nueva acta
+📊 [MisActasPage] Verificando URL de nueva acta
+✅ [MisActasPage] URL de continuación verificada: https://act-compass-stage-proj.firebaseapp.com/dashboard/actas/nueva-acta/WSn4Kpa8IwxNN7ItePV7
+✅ [MisActas-TC01-Workflow] Redireccionado a: https://act-compass-stage-proj.firebaseapp.com/dashboard/actas/nueva-acta/WSn4Kpa8IwxNN7ItePV7
+📊 [MisActasPage] Verificando indicador de paso ("Paso X de Y")
+✅ [MisActasPage] Indicador de paso visible: "Paso 6 de 7"
+✅ [MisActas-TC01-Workflow] Indicador de paso verificado: "Paso 6 de 7"
+
+✅ ✅ ✅ [MisActas-TC01-Workflow] Flujo de continuar con acta pendiente completado
+
+
+✅ ✅ ✅ [MisActas-TC01] TC01 finalizado
+
+
+ℹ️  2 non-blocking error(s) ignored by filter.
+
+📋 7 console message(s) logged to stderr

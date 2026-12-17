@@ -1,0 +1,28 @@
+[LOG] Using Firebase Production Services for environment: stage [2:52:01 PM]
+[WARNING] [PostHog.js] Events are being dropped because the user agent looks like a bot. Set `opt_out_useragent_filter: true` to capture them, e.g. in end-to-end tests. Note that logs from `captureLog` are not subject to this filter. [2:52:01 PM]
+[LOG] trackEvent view_login {timestamp: 2026-12-17T14:52:03.346Z} [2:52:03 PM]
+[LOG] Using Firebase Production Services for environment: stage [2:52:04 PM]
+[INFO] Versión del cliente {modulo: host, version: 2.1.0, build: 2026-12-17T02:33:51.099Z} [2:52:05 PM]
+[WARNING] [PostHog.js] Events are being dropped because the user agent looks like a bot. Set `opt_out_useragent_filter: true` to capture them, e.g. in end-to-end tests. Note that logs from `captureLog` are not subject to this filter. [2:52:06 PM]
+[INFO] Versión del cliente {modulo: actas, version: 1.5.0, build: 2026-12-16T21:24:11.623Z} [2:52:07 PM]
+❌ CONSOLE ERROR: AxiosError$1
+❌ CONSOLE ERROR: AxiosError$1
+[LOG] trackEvent navia_ofrecimiento {accion: ofrecido, motivo: errorRepetido} [2:52:31 PM]
+❌ CONSOLE ERROR: TypeError: Cannot dest[OCULTO] property 'Id' of 'response[0]' as it is undefined.
+    at getPoliticaCalculo (https://storage.googleapis.com/bucket-componentes-8479e849/modulo-actas/dist/assets/NuevaActa-2xxTTCMI.js:143:13)
+    at async fetchPoliticaCalculo (https://storage.googleapis.com/bucket-componentes-8479e849/modulo-actas/dist/assets/NuevaActa-2xxTTCMI.js:30141:26)
+❌ CONSOLE ERROR: TypeError: Cannot destructure property 'Id' of 'response[0]' as it is undefined.
+    at getPoliticaCalculo (https://storage.googleapis.com/bucket-componentes-8479e849/modulo-actas/dist/assets/NuevaActa-2xxTTCMI.js:143:13)
+    at async fetchPoliticaCalculo (https://storage.googleapis.com/bucket-componentes-8479e849/modulo-actas/dist/assets/NuevaActa-2xxTTCMI.js:30141:26)
+
+⚠️  2 error(s) detected during test execution:
+  1. AxiosError$1
+  2. TypeError: Cannot destructure property 'Id' of 'response[0]' as it is undefined.
+    at getPoliticaCalculo (https://storage.googleapis.com/bucket-componentes-8479e849/modulo-actas/dist/assets/NuevaActa-2xxTTCMI.js:143:13)
+    at async fetchPoliticaCalculo (https://storage.googleapis.com/bucket-componentes-8479e849/modulo-actas/dist/assets/NuevaActa-2xxTTCMI.js:30141:26)
+
+⚠️  2 error(s) detected during test execution:
+  1. AxiosError$1
+  2. TypeError: Cannot destructure property 'Id' of 'response[0]' as it is undefined.
+    at getPoliticaCalculo (https://storage.googleapis.com/bucket-componentes-8479e849/modulo-actas/dist/assets/NuevaActa-2xxTTCMI.js:143:13)
+    at async fetchPoliticaCalculo (https://storage.googleapis.com/bucket-componentes-8479e849/modulo-actas/dist/assets/NuevaActa-2xxTTCMI.js:30141:26)
