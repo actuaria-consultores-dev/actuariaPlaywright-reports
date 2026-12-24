@@ -1,0 +1,41 @@
+🎭️ [EstudioActuarial-Pendientes] Preparando entorno → /dashboard/estudios/mis-estudios
+🔐 [EstudioActuarial-Pendientes] Iniciando sesión (ac***@[OCULTO])
+🔐 [LoginPage] Iniciando sesión (ac***@[OCULTO])
+✅ [LoginPage] Login completado
+✅ [EstudioActuarial-Pendientes] Sesión iniciada correctamente
+🔍 [EstudioActuarial-Pendientes] Dashboard cargado correctamente
+🔍 [EstudioActuarial-Pendientes] Navegación exitosa → /dashboard/estudios/mis-estudios
+🎭️ [TC03-01] Eliminación de estudio pendiente desde Mis Estudios
+ℹ️  [TC03-01] Localizando un estudio pendiente en el listado unificado (pagina a pagina si es necesario)
+ℹ️  🔍 Iniciando flujo de verificación de eliminación de estudio pendiente...
+ℹ️  [EstudioActuarialPage] Abriendo el listado unificado de Mis Estudios
+✅ [EstudioActuarialPage] Listado de Mis Estudios cargado
+ℹ️  [EstudioActuarialPage] Total de estudios (paginación "1–5 de 245"): 245
+ℹ️  📊 Total de estudios antes de eliminar: 245
+ℹ️  [EstudioActuarialPage] El listado no ofrece "Filas por página" (paginación fija de 5 fila(s)); no hay nada que ajustar
+ℹ️  [EstudioActuarialPage] Listado posicionado en la página 1
+ℹ️  [EstudioActuarialPage] Buscando estudios "Pendiente" en el listado (tope 1000 página(s), 5 fila(s)/página)
+ℹ️  [EstudioActuarialPage] Revisando página 1 del listado (5 fila(s))
+✅ [EstudioActuarialPage] Estudio "Pendiente" encontrado (página 1, fila 4): id=oZIGi4F4lT4UNTW7EOOI, paso=1
+ℹ️  [EstudioActuarialPage] Datos de la fila: — | 04/12/2026 | — | Pendiente | Fecha de valoración | Continuar
+ℹ️  🎯 Estudio pendiente seleccionado: id=oZIGi4F4lT4UNTW7EOOI (página 1, fila 4, paso 1)
+ℹ️  [EstudioActuarialPage] Eliminando el estudio pendiente oZIGi4F4lT4UNTW7EOOI (página 1, fila 4)
+ℹ️  [EstudioActuarialPage] Datos de la fila: — | 04/12/2026 | — | Pendiente | Fecha de valoración | Continuar
+ℹ️  [EstudioActuarialPage] Intento de eliminación 1 (getByRole("button", /^Eliminar/))...
+✅ [EstudioActuarialPage] Botón "Eliminar" presionado (getByRole("button", /^Eliminar/))
+✅ [EstudioActuarialPage] Eliminación confirmada con "Aceptar"
+ℹ️  [EstudioActuarialPage] Validando eliminación del estudio oZIGi4F4lT4UNTW7EOOI (total antes: 245)
+ℹ️  [EstudioActuarialPage] Total de estudios (paginación "1–5 de 244"): 244
+
+✅ ✅ ✅ [EstudioActuarialPage] Total de estudios actualizado: 245 → 244
+
+✅ [EstudioActuarialPage] El estudio oZIGi4F4lT4UNTW7EOOI no aparece en la página visible del listado
+
+✅ ✅ ✅ Flujo de verificación de eliminación de estudio pendiente completado exitosamente
+
+✅ [TC03-01] Eliminación verificada - el estudio desapareció del listado y el total bajó en 1
+
+✅ ✅ ✅ [TC03-01] TC03-01 finalizado exitosamente
+
+
+📋 9 console message(s) logged to stderr

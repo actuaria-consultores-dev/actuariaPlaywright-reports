@@ -1,0 +1,52 @@
+🎭️ ---- Empezando pre condición
+🔐 Iniciando sesión con usuario demo...
+🔐 [LoginPage] Iniciando sesión (de***@[OCULTO])
+✅ [LoginPage] Login completado
+✅ Login exitoso
+🏠 Verificando navegación a página principal...
+✅ Navegación exitosa a dashboard
+🎭️ ---- Empezando TC05
+🎭️ [JubilacionPatronal-TC04-TC05-EdgeCase20Years] Iniciando flujo edge-case 20 años (offset -1) con secuencia actualizada
+
+📍 Paso 1: TC04/TC05 Edge-case 20 años: Creando ex trabajador y cargando documentos obligatorios
+✅ Step indicator "Paso 1 de 7" visible
+📊 [JubilacionPatronal-TC04-TC05-EdgeCase20Years] Paso 1 visible
+✅ [JubilacionPatronal-TC04-TC05-EdgeCase20Years] Ex trabajador creado
+📁 [JubilacionPatronal-TC04-TC05-EdgeCase20Years] Cargando archivo: ./tests/data/documents/cedula_template.pdf
+📁 [JubilacionPatronal-TC04-TC05-EdgeCase20Years] Cargando archivo: ./tests/data/documents/sri_template.pdf
+👆 [JubilacionPatronal-TC04-TC05-EdgeCase20Years] Click automatico luego de segunda carga PDF en Paso 1: Boton Continuar
+✅ Step indicator "Paso 2 de 7" visible
+📊 [JubilacionPatronal-TC04-TC05-EdgeCase20Years] Paso 2 visible
+👆 [JubilacionPatronal-TC04-TC05-EdgeCase20Years] Seleccion masculino: Genero
+📋 [JubilacionPatronal-TC04-TC05-EdgeCase20Years] Fechas dinamicas calculadas
+{
+  "birthDate": "12/24/1978",
+  "entryDate": "12/24/2000",
+  "exitDate": "12/23/2006",
+  "dayOffset": -1
+}
+   📅 Buscando grupo de fecha: "Fecha de nacimiento *"
+   📅 ✅ Encontrados campos DD/MM/YYYY con getByLabel
+   ✅ Fecha completada: 24/12/1978
+👆 [JubilacionPatronal-TC04-TC05-EdgeCase20Years] Ingreso anio 1978: Fecha de nacimiento
+   📅 Buscando grupo de fecha: "Fecha de primer ingreso *"
+   📅 ✅ Encontrados campos DD/MM/YYYY con getByLabel
+   ✅ Fecha completada: 24/12/2000
+👆 [JubilacionPatronal-TC04-TC05-EdgeCase20Years] Ingreso anio 2000: Fecha de primer ingreso
+✓ [JubilacionPatronal-TC04-TC05-EdgeCase20Years] Alerta validacion de edad: esperado "No visible" → actual "No visible"
+👆 [JubilacionPatronal-TC04-TC05-EdgeCase20Years] Seleccion No: Radio Reingreso
+   📅 Buscando grupo de fecha: "Fecha de última salida"
+   📅 ✅ Encontrados campos DD/MM/YYYY con getByLabel
+   ✅ Fecha completada: 23/12/2006
+👆 [JubilacionPatronal-TC04-TC05-EdgeCase20Years] Ingreso anio 2006: Fecha de ultima salida
+👆 [JubilacionPatronal-TC04-TC05-EdgeCase20Years] Commit de cambios de fecha: Formulario Paso 2
+✅ Step indicator "Paso 2 de 7" visible
+✓ [JubilacionPatronal-TC04-TC05-EdgeCase20Years] Estado boton Continuar: esperado "Bloqueado funcionalmente" → actual "Bloqueado funcionalmente"
+✓ [JubilacionPatronal-TC04-TC05-EdgeCase20Years] Mensaje no cumple requisitos: esperado "El ex colaborador no cumple con los requisitos legales para acceder al pago de la jubilación patronal." → actual "El ex colaborador no cumple con los requisitos legales para acceder al pago de la jubilación patronal."
+
+✅ ✅ ✅ [JubilacionPatronal-TC04-TC05-EdgeCase20Years] Flujo edge-case 20 años validado correctamente
+
+
+ℹ️  1 non-blocking error(s) ignored by filter.
+
+📋 8 console message(s) logged to stderr

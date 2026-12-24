@@ -1,0 +1,417 @@
+# Instructions
+
+- Following Playwright test failed.
+- Explain why, be concise, respect Playwright best practices.
+- Provide a snippet of code with the fix, if possible.
+
+# Test info
+
+- Name: specs/Inicio/inicio.test.ts >> Verificar página de Inicio muestre contenido esperado >> Inicio | [HP] | TC02: Verificar datos se muestran en pagina principal @daily
+- Location: tests/specs/Inicio/inicio.test.ts:391:5
+
+# Error details
+
+```
+Error: expect(locator).toHaveCount(expected) failed
+
+Locator:  locator('.MuiPaper-root').filter({ has: getByRole('heading', { name: 'Tus trabajadores por años de servicio', exact: true }) }).getByRole('img', { name: /trabajadores activos$/ })
+Expected: 5
+Received: 4
+Timeout:  10000ms
+
+Call log:
+  - Expect "toHaveCount" with timeout 10000ms
+  - waiting for locator('.MuiPaper-root').filter({ has: getByRole('heading', { name: 'Tus trabajadores por años de servicio', exact: true }) }).getByRole('img', { name: /trabajadores activos$/ })
+    23 × locator resolved to 4 elements
+       - unexpected value "4"
+
+```
+
+# Page snapshot
+
+```yaml
+- generic [ref=f1e2]:
+  - generic [ref=f1e3]:
+    - button "Contraer menú" [expanded] [ref=f1e4] [cursor=pointer]
+    - complementary [ref=f1e6]:
+      - generic [ref=f1e7]:
+        - link "actuaria+, ir al inicio" [ref=f1e8] [cursor=pointer]:
+          - /url: /dashboard/portal/home
+          - img "actuaria+" [ref=f1e10]
+        - navigation "Menú principal" [ref=f1e11]:
+          - link "Inicio" [ref=f1e12] [cursor=pointer]:
+            - /url: /dashboard/portal/home
+          - generic [ref=f1e17]: Servicios
+          - link "Estudios actuariales" [ref=f1e19] [cursor=pointer]:
+            - /url: /dashboard/estudios/mis-estudios
+          - link "Impuestos diferidos" [ref=f1e24] [cursor=pointer]:
+            - /url: /dashboard/impuestos-diferidos/mis-informes-nic12
+          - link "Control tributario" [ref=f1e28] [cursor=pointer]:
+            - /url: /dashboard/control-tributario/resumen
+          - link "Simulador de beneficios" [ref=f1e33] [cursor=pointer]:
+            - /url: /dashboard/pasivo-laboral/simulador
+          - link "Benchmark salarial Beta" [ref=f1e38] [cursor=pointer]:
+            - /url: /dashboard/benchmark-salarial
+          - link "Análisis de competencia Beta" [ref=f1e41] [cursor=pointer]:
+            - /url: /dashboard/analisis-mercado
+          - link "Actas de jubilación" [ref=f1e46] [cursor=pointer]:
+            - /url: /dashboard/actas/mis-actas
+          - generic [ref=f1e52]: Gestión
+          - link "Nómina" [ref=f1e54] [cursor=pointer]:
+            - /url: /dashboard/nomina
+          - button "Mi cuenta" [ref=f1e59] [cursor=pointer]
+          - button "Pagos y cobros" [ref=f1e69] [cursor=pointer]
+          - button "Recursos" [ref=f1e76] [cursor=pointer]
+        - generic [ref=f1e84]:
+          - generic [ref=f1e85]:
+            - generic [ref=f1e86]: actuaria+ Stage · v 2.1.0
+            - generic [ref=f1e87]: soporteplus@actuaria.com
+          - link "WhatsApp" [ref=f1e88] [cursor=pointer]:
+            - /url: https://wa.me/593979133351/?text=Hola+Actuaria,+tengo+novedades+sobre+el+Portal+de+Clientes
+    - generic [ref=f1e92]:
+      - banner [ref=f1e93]:
+        - generic [ref=f1e94]:
+          - form "NavIA" [ref=f1e95]:
+            - button "Abrir el panel de NavIA" [ref=f1e96] [cursor=pointer]: NavIA
+            - textbox "Pregunta para NavIA" [ref=f1e103]:
+              - /placeholder: Pregunta a NavIA sobre tus provisiones, tus pedidos o tu plan…
+            - button "Preguntar a NavIA" [ref=f1e104] [cursor=pointer]
+          - button "Notificaciones, 2 sin leer" [ref=f1e108] [cursor=pointer]:
+            - generic [ref=f1e109]: "2"
+          - button "AA ACME ANALYTICS S.A. Plan Enterprise" [ref=f1e114] [cursor=pointer]:
+            - generic [ref=f1e115]: AA
+            - generic [ref=f1e116]:
+              - paragraph [ref=f1e117]: ACME ANALYTICS S.A.
+              - generic [ref=f1e118]: Plan Enterprise
+      - main [ref=f1e122]:
+        - generic [ref=f1e125]:
+          - heading "Inicio" [level=1] [ref=f1e126]
+          - region [ref=f1e127]:
+            - generic [ref=f1e128]:
+              - heading "Resumen ejecutivo" [level=2] [ref=f1e129]
+              - generic [ref=f1e130]:
+                - paragraph [ref=f1e131]: ACME ANALYTICS S.A.
+                - paragraph [ref=f1e132]: · Estudio actuarial al 31 de diciembre de 2026
+            - generic [ref=f1e133]:
+              - generic [ref=f1e134]:
+                - heading "Masa salarial anual" [level=3] [ref=f1e135]
+                - paragraph [ref=f1e137]: $885K
+                - generic [ref=f1e138]: $74K al mes
+              - generic [ref=f1e139]:
+                - heading "Provisión total" [level=3] [ref=f1e140]
+                - paragraph [ref=f1e142]: $131K
+                - generic [ref=f1e143]: Jubilación $72K · Desahucio $59K
+              - generic [ref=f1e144]:
+                - heading "Remuneración promedio" [level=3] [ref=f1e145]
+                - paragraph [ref=f1e147]: $3,208
+                - generic [ref=f1e148]: Hombres $2,584 · Mujeres $3,780
+              - generic [ref=f1e149]:
+                - heading "Trabajadores activos" [level=3] [ref=f1e150]
+                - paragraph [ref=f1e152]: "23"
+                - generic [ref=f1e153]: 11 hombres · 12 mujeres
+            - generic [ref=f1e154]:
+              - generic [ref=f1e155]:
+                - generic [ref=f1e156]:
+                  - heading "Tu provisión por años de servicio" [level=3] [ref=f1e157]
+                  - paragraph [ref=f1e158]: Estudio 2026, en USD
+                - generic [ref=f1e159]:
+                  - generic [ref=f1e160]: Jubilación patronal
+                  - generic [ref=f1e162]: Desahucio
+                - generic [ref=f1e169]:
+                  - 'img "Menos de 10 años: provisión $43K" [ref=f1e170]':
+                    - generic [ref=f1e171]: $43K
+                    - generic [ref=f1e175]: < 10
+                  - 'img "Entre 10 y 15 años: provisión $32K" [ref=f1e176]':
+                    - generic [ref=f1e177]: $32K
+                    - generic [ref=f1e181]: 10–15
+                  - 'img "Entre 15 y 20 años: provisión $57K" [ref=f1e182]':
+                    - generic [ref=f1e183]: $57K
+                    - generic [ref=f1e187]: 15–20
+                  - 'img "Entre 20 y 25 años: provisión $0" [ref=f1e188]':
+                    - generic [ref=f1e189]: $0
+                    - generic [ref=f1e190]: 20–25
+                  - 'img "25 años o más: provisión $0" [ref=f1e191]':
+                    - generic [ref=f1e192]: $0
+                    - generic [ref=f1e193]: ≥ 25
+                  - 'img "Jubilados: provisión $0" [ref=f1e194]':
+                    - generic [ref=f1e195]: $0
+                    - generic [ref=f1e196]: Jubilados
+              - generic [ref=f1e197]:
+                - generic [ref=f1e198]:
+                  - heading "Tus trabajadores por años de servicio" [level=3] [ref=f1e199]
+                  - paragraph [ref=f1e200]: Activos y jubilados · estudio 2026
+                - generic [ref=f1e207]:
+                  - 'img "Menos de 10 años de servicio: 18 trabajadores activos" [ref=f1e208]':
+                    - generic [ref=f1e209]: "18"
+                    - generic [ref=f1e212]: < 10
+                  - 'img "Entre 10 y 15 años de servicio: 1 trabajador activo" [ref=f1e213]':
+                    - generic [ref=f1e214]: "1"
+                    - generic [ref=f1e217]: 10–15
+                  - 'img "Entre 15 y 20 años de servicio: 4 trabajadores activos" [ref=f1e218]':
+                    - generic [ref=f1e219]: "4"
+                    - generic [ref=f1e222]: 15–20
+                  - 'img "Entre 20 y 25 años de servicio: 0 trabajadores activos" [ref=f1e223]':
+                    - generic [ref=f1e224]: "0"
+                    - generic [ref=f1e225]: 20–25
+                  - 'img "25 años o más de servicio: 0 trabajadores activos" [ref=f1e226]':
+                    - generic [ref=f1e227]: "0"
+                    - generic [ref=f1e228]: ≥ 25
+                  - 'img "Jubilados: 0 jubilados" [ref=f1e229]':
+                    - generic [ref=f1e230]: "0"
+                    - generic [ref=f1e231]: Jubilados
+          - region [ref=f1e232]:
+            - generic [ref=f1e233]:
+              - heading "Tus servicios" [level=2] [ref=f1e234]
+              - paragraph [ref=f1e236]: 6 de 6 contratados
+            - generic [ref=f1e237]:
+              - generic [ref=f1e238]:
+                - heading "Estudios actuariales" [level=3] [ref=f1e243]
+                - generic [ref=f1e244]: Contratado
+                - paragraph [ref=f1e246]: Provisiones de jubilación patronal y desahucio conforme a NIC 19, con informe auditable.
+                - button "Abrir Estudios actuariales" [ref=f1e247] [cursor=pointer]:
+                  - generic [ref=f1e248]: Abrir
+              - generic [ref=f1e252]:
+                - heading "Impuestos diferidos" [level=3] [ref=f1e256]
+                - generic [ref=f1e257]: Contratado
+                - paragraph [ref=f1e259]: Activo por impuesto diferido (NIC 12) para aprovechar el beneficio tributario.
+                - button "Abrir Impuestos diferidos" [ref=f1e260] [cursor=pointer]:
+                  - generic [ref=f1e261]: Abrir
+              - generic [ref=f1e265]:
+                - heading "Control tributario" [level=3] [ref=f1e270]
+                - generic [ref=f1e271]: Contratado
+                - paragraph [ref=f1e273]: "Composición histórica de tus provisiones: deducible, no deducible y salidas del periodo."
+                - button "Abrir Control tributario" [ref=f1e274] [cursor=pointer]:
+                  - generic [ref=f1e275]: Abrir
+              - generic [ref=f1e279]:
+                - heading "Simulador de beneficios" [level=3] [ref=f1e284]
+                - generic [ref=f1e285]: Contratado
+                - paragraph [ref=f1e287]: Proyección de reservas y pagos con escenarios comparables para decidir a tiempo.
+                - button "Abrir Simulador de beneficios" [ref=f1e288] [cursor=pointer]:
+                  - generic [ref=f1e289]: Abrir
+              - generic [ref=f1e293]:
+                - heading "Benchmark salarial Beta" [level=3] [ref=f1e296]
+                - generic [ref=f1e297]: Contratado
+                - paragraph [ref=f1e299]: Tus sueldos y beneficios frente a tu industria, con percentiles claros por posición.
+                - button "Abrir Benchmark salarial" [ref=f1e300] [cursor=pointer]:
+                  - generic [ref=f1e301]: Abrir
+              - generic [ref=f1e305]:
+                - heading "Análisis de competencia Beta" [level=3] [ref=f1e310]
+                - generic [ref=f1e311]: Contratado
+                - paragraph [ref=f1e313]: Revisa cualquier empresa con sus balances públicos y compárala con la tuya.
+                - button "Abrir Análisis de competencia" [ref=f1e314] [cursor=pointer]:
+                  - generic [ref=f1e315]: Abrir
+              - generic [ref=f1e320]:
+                - heading "Actas de jubilación patronal" [level=3] [ref=f1e326]
+                - generic [ref=f1e327]: Incluido en todos los planes
+                - paragraph [ref=f1e329]: Documento técnico con la pensión mensual y el fondo global de cada jubilado.
+                - button "Abrir Actas de jubilación patronal" [ref=f1e330] [cursor=pointer]:
+                  - generic [ref=f1e331]: Abrir
+  - status [ref=f1e335]
+```
+
+# Test source
+
+```ts
+  368 |                 }
+  369 | 
+  370 |                 logger.exito(`Los datos del servicio ${i + 1} coinciden con lo esperado`);
+  371 |             }
+  372 |         });
+  373 | 
+  374 |         await test.step('Verificar estructura de cada tarjeta de servicio', async () => {
+  375 |             for (let i = 0; i < 7; i++) {
+  376 |                 const serviceData = await inicioPage.extractServiceCardData(i);
+  377 |                 
+  378 |                 expect(serviceData.heading).toBeTruthy();
+  379 |                 // La copia del CTA cambia con el rediseño ("Conocer más" →
+  380 |                 // "Ver detalle"/"Ingresar"): basta con que exista una etiqueta.
+  381 |                 expect(serviceData.firstParagraph).toMatch(/conocer|detalle|ver|ingresar|comenzar|acceder|abrir|informaci|saber/i);
+  382 |                 expect(serviceData.secondParagraph).toBeTruthy();
+  383 |                 expect(serviceData.button).toBeTruthy();
+  384 |                 
+  385 |                 logger.exito(`La estructura del servicio ${i + 1} es válida`);
+  386 |             }
+  387 |         });
+  388 | 
+  389 |     });
+  390 | 
+  391 |     test('Inicio | [HP] | TC02: Verificar datos se muestran en pagina principal @daily', async ({ page }) => {
+  392 |         logger.inicio('TC02: Verificar datos en pagina principal');
+  393 | 
+  394 |         // v2.0.3 reemplazó "Datos correspondientes al…" por "Resumen ejecutivo":
+  395 |         // 4 tarjetas KPI y 2 gráficos de barras. Se adjunta el listener de
+  396 |         // consola al inicio para registrar errores durante todo el caso.
+  397 |         const consoleErrors: string[] = [];
+  398 |         page.on('console', msg => {
+  399 |             if (msg.type() === 'error') {
+  400 |                 consoleErrors.push(msg.text());
+  401 |                 logger.error(`Error de consola: ${msg.text()}`);
+  402 |             }
+  403 |         });
+  404 | 
+  405 |         await test.step('Verificar el resumen ejecutivo y el contexto del estudio', async () => {
+  406 |             const resumen = page.getByRole('heading', { name: 'Resumen ejecutivo', exact: true });
+  407 |             await esperarSeccionVisible(page, resumen, 'sección "Resumen ejecutivo"');
+  408 | 
+  409 |             const resumenSeccion = page.locator('section').filter({ has: resumen });
+  410 |             await expect(
+  411 |                 resumenSeccion.getByText(/Estudio actuarial al/i).first(),
+  412 |                 'El resumen ejecutivo debe indicar el estudio actuarial de referencia'
+  413 |             ).toBeVisible();
+  414 | 
+  415 |             logger.verificacion(`Resumen ejecutivo visible en ${page.url()}`);
+  416 |             logger.exito('Resumen ejecutivo y contexto del estudio verificados');
+  417 |         });
+  418 | 
+  419 |         await test.step('Verificar las 4 tarjetas KPI del resumen', async () => {
+  420 |             // Los importes dependen de la empresa/estudio de la cuenta demo, por
+  421 |             // eso se valida el formato y las etiquetas, no un valor numérico fijo.
+  422 |             const kpis = [
+  423 |                 { etiqueta: 'Masa salarial anual', valor: /^\$[\d.,]+[KMB]?$/, detalle: /al mes/i },
+  424 |                 { etiqueta: 'Provisión total', valor: /^\$[\d.,]+[KMB]?$/, detalle: /Jubilación\s+.+Desahucio/i },
+  425 |                 { etiqueta: 'Remuneración promedio', valor: /^\$[\d.,]+[KMB]?$/, detalle: /Hombres\s+.+Mujeres/i },
+  426 |                 { etiqueta: 'Trabajadores activos', valor: /^[\d.,]+$/, detalle: /hombres\s*·.*mujeres/i },
+  427 |             ] as const;
+  428 | 
+  429 |             for (const { etiqueta, valor, detalle } of kpis) {
+  430 |                 const heading = page.getByRole('heading', { name: etiqueta, exact: true });
+  431 |                 await expect(heading, `KPI "${etiqueta}"`).toBeVisible({ timeout: TIMEOUT_SECCION_MS });
+  432 | 
+  433 |                 const card = page.locator('.MuiPaper-root').filter({ has: heading });
+  434 |                 await expect(card.locator('p').first(), `Valor del KPI "${etiqueta}"`).toHaveText(valor);
+  435 |                 await expect(card, `Detalle del KPI "${etiqueta}"`).toContainText(detalle);
+  436 | 
+  437 |                 logger.verificacion(`KPI "${etiqueta}": ${(await card.innerText()).replace(/\s+/g, ' ').trim()}`);
+  438 |             }
+  439 | 
+  440 |             logger.exito('Las 4 tarjetas KPI tienen título, valor y detalle verificados');
+  441 |         });
+  442 | 
+  443 |         await test.step('Verificar el gráfico "Tu provisión por años de servicio"', async () => {
+  444 |             const titulo = page.getByRole('heading', { name: 'Tu provisión por años de servicio', exact: true });
+  445 |             await esperarSeccionVisible(page, titulo, 'gráfico "Tu provisión por años de servicio"');
+  446 | 
+  447 |             const grafico = page.locator('.MuiPaper-root').filter({ has: titulo });
+  448 |             await expect(grafico.getByText('Estudio 2026, en USD', { exact: true })).toBeVisible();
+  449 |             await expect(grafico.getByText('Jubilación patronal', { exact: true })).toBeVisible();
+  450 |             await expect(grafico.getByText('Desahucio', { exact: true })).toBeVisible();
+  451 | 
+  452 |             const barras = grafico.getByRole('img', { name: /provisión \$/ });
+  453 |             await expect(barras).toHaveCount(6);
+  454 |             await expect(barras.first()).toHaveAccessibleName(/^Menos de 10 años: provisión \$/);
+  455 |             await expect(barras.last()).toHaveAccessibleName(/^Jubilados: provisión \$/);
+  456 | 
+  457 |             logger.verificacion('Gráfico de provisión: leyendas "Jubilación patronal"/"Desahucio" y 6 series verificadas');
+  458 |             logger.exito('Gráfico de provisión verificado');
+  459 |         });
+  460 | 
+  461 |         await test.step('Verificar el gráfico "Tus trabajadores por años de servicio"', async () => {
+  462 |             const titulo = page.getByRole('heading', { name: 'Tus trabajadores por años de servicio', exact: true });
+  463 |             await esperarSeccionVisible(page, titulo, 'gráfico "Tus trabajadores por años de servicio"');
+  464 | 
+  465 |             const grafico = page.locator('.MuiPaper-root').filter({ has: titulo });
+  466 |             await expect(grafico.getByText('Activos y jubilados · estudio 2026', { exact: true })).toBeVisible();
+  467 | 
+> 468 |             await expect(grafico.getByRole('img', { name: /trabajadores activos$/ })).toHaveCount(5);
+      |                                                                                       ^ Error: expect(locator).toHaveCount(expected) failed
+  469 |             await expect(grafico.getByRole('img', { name: /jubilados$/ })).toHaveCount(1);
+  470 | 
+  471 |             const barras = grafico.getByRole('img');
+  472 |             await expect(barras).toHaveCount(6);
+  473 |             await expect(barras.first()).toHaveAccessibleName(/^Menos de 10 años de servicio: .+ trabajadores activos$/);
+  474 |             await expect(barras.last()).toHaveAccessibleName(/^Jubilados: .+ jubilados$/);
+  475 | 
+  476 |             logger.exito('Gráfico de trabajadores verificado (título, subtítulo y 6 series)');
+  477 |         });
+  478 | 
+  479 |         await test.step('Verificar las acciones disponibles de los servicios', async () => {
+  480 |             // En v2.0.3 los gráficos no tienen filtros/botones; el control
+  481 |             // interactivo del home son los CTA "Abrir/Ver" de las tarjetas.
+  482 |             const servicios = page.locator('section').filter({
+  483 |                 has: page.getByRole('heading', { name: 'Tus servicios', exact: true }),
+  484 |             });
+  485 |             await expect(servicios, 'Sección "Tus servicios"').toBeVisible({ timeout: TIMEOUT_SECCION_MS });
+  486 | 
+  487 |             // Build 2.1.0: las 7 tarjetas de servicio tienen CTA (las dos Beta incluidas).
+  488 |             await expect(servicios.getByRole('button', { name: /^(Abrir|Ver)\b/ })).toHaveCount(7);
+  489 |             await expect(servicios.getByText(/de \d+ contratados/)).toHaveText(/^\d+ de \d+ contratados$/);
+  490 | 
+  491 |             logger.exito('CTA "Abrir/Ver" y resumen de contratación verificados');
+  492 |         });
+  493 | 
+  494 |         await test.step('Verificar ausencia de errores de consola', async () => {
+  495 |             // Espera acotada a que la red se estabilice; el home puede mantener
+  496 |             // sondeos, por eso un timeout se registra y no rompe el caso.
+  497 |             await page.waitForLoadState('networkidle', { timeout: 5000 }).catch(() => {
+  498 |                 logger.verificacion('La red no quedó inactiva en 5s; se revisa lo registrado hasta ahora');
+  499 |             });
+  500 | 
+  501 |             logger.verificacion(`Errores de consola detectados: ${consoleErrors.length}`);
+  502 |             // Igual que antes: se registran pero no fallan el caso, porque stage
+  503 |             // puede devolver 404 de recursos no críticos (logos del tenant).
+  504 |             logger.exito('Verificación de consola completada');
+  505 |         });
+  506 | 
+  507 |         logger.exito('TC02 - Verificación de datos en página principal completada exitosamente');
+  508 |     });
+  509 | 
+  510 |     test('Inicio | [AP] | TC03: Verificar funcionamiento del menú burger (abrir/cerrar)', async ({ page }) => {
+  511 |         logger.inicio('TC03: Verificar funcionamiento del menú burger');
+  512 | 
+  513 |         await test.step('Localizar el toggle y registrar su estado inicial', async () => {
+  514 |             const burger = getBurgerButton(page);
+  515 |             await expect(burger, 'Toggle del menú lateral').toBeVisible({ timeout: TIMEOUT_MENU_MS });
+  516 | 
+  517 |             const etiqueta = await burger.getAttribute('aria-label');
+  518 |             const expandido = await burger.getAttribute('aria-expanded');
+  519 |             logger.verificacion(`Toggle encontrado: aria-label="${etiqueta}" | aria-expanded="${expandido}"`);
+  520 |             // v2.0.3 monta el menú expandido en desktop; no se asume un estado inicial.
+  521 |         });
+  522 | 
+  523 |         await test.step('Abrir el menú y verificar sus entradas', async () => {
+  524 |             await abrirMenu(page);
+  525 | 
+  526 |             const totalBotones = await page.getByRole('button').count();
+  527 |             logger.verificacion(`Botones con el menú expandido: ${totalBotones}`);
+  528 | 
+  529 |             const aside = page.getByRole('complementary');
+  530 |             await expect(aside.getByText('Servicios', { exact: true })).toBeVisible();
+  531 |             await expect(aside.getByText('Gestión', { exact: true })).toBeVisible();
+  532 | 
+  533 |             for (const nombre of BOTONES_MENU_PRINCIPAL) {
+  534 |                 const boton = aside.getByRole('button', { name: nombre, exact: true });
+  535 |                 await expect(boton, `Acción "${nombre}" del menú`).toBeVisible({ timeout: TIMEOUT_MENU_MS });
+  536 |             }
+  537 | 
+  538 |             logger.exito(`Menú expandido: ${ENLACES_MENU_PRINCIPAL.length} enlaces y ${BOTONES_MENU_PRINCIPAL.length} acciones verificadas`);
+  539 |         });
+  540 | 
+  541 |         await test.step('Contraer el menú con el toggle', async () => {
+  542 |             const anchoExpandido = await anchoMenu(page);
+  543 |             await contraerMenu(page);
+  544 |             const anchoContraido = await anchoMenu(page);
+  545 | 
+  546 |             logger.verificacion(`Ancho del panel: expandido=${anchoExpandido}px | contraído=${anchoContraido}px`);
+  547 |             expect(anchoContraido).toBeLessThan(anchoExpandido);
+  548 |             logger.exito('El toggle contrae el menú a la barra de iconos');
+  549 |         });
+  550 | 
+  551 |         await test.step('Restaurar el menú expandido', async () => {
+  552 |             await abrirMenu(page);
+  553 |             logger.exito('El toggle vuelve a expandir el menú');
+  554 |         });
+  555 |     });
+  556 | 
+  557 |     test('Inicio | [AP] | TC04: Verificar navegación al hacer click en items del menú', async ({ page }) => {
+  558 |         logger.inicio('TC04: Verificar elementos del menú en estado EXPANDIDO y CONTRAÍDO');
+  559 | 
+  560 |         await test.step('ESTADO EXPANDIDO: verificar enlaces del menú principal', async () => {
+  561 |             await abrirMenu(page);
+  562 | 
+  563 |             const nav = page.getByRole('navigation', { name: 'Menú principal' });
+  564 |             const inicio = nav.getByRole('link', { name: 'Inicio', exact: true });
+  565 |             await expect(inicio, 'Enlace "Inicio"').toBeVisible({ timeout: TIMEOUT_MENU_MS });
+  566 | 
+  567 |             // En v2.0.3 "Inicio" es un enlace (no un button) y el menú tiene 8 entradas.
+  568 |             logger.verificacion(`Enlaces del menú: ${ENLACES_MENU_PRINCIPAL.map((enlace) => enlace.nombre).join(', ')}`);
+```

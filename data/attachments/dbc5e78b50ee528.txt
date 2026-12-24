@@ -1,0 +1,57 @@
+🎭️ [MisActas-Story] Preparando entorno de Mis Actas
+🔐 [MisActas-Story] Iniciando sesion con usuario demo (de***@[OCULTO])
+🔐 [LoginPage] Iniciando sesión (de***@[OCULTO])
+✅ [LoginPage] Login completado
+✅ [MisActas-Story] Login exitoso
+✅ [MisActas-Story] Navegación exitosa a dashboard
+🔍 [MisActas-Story] Navegación exitosa → /dashboard/actas/mis-actas
+🎭️ [MisActas-TC02] Empezando TC02: eliminar primera acta pendiente
+🎭️ [MisActas-TC02-Workflow] Iniciando flujo: Eliminar acta pendiente desde Mis Actas
+🔍 [MisActas-TC02-Workflow] Verificando que estamos en /dashboard/actas/mis-actas
+✅ [MisActas-TC02-Workflow] URL de Mis Actas verificada
+⏳ [MisActasPage] Esperando que el listado de actas cargue
+✅ [MisActasPage] Listado de actas cargado (encabezado + conteo + tabla visibles)
+✅ [MisActas-TC02-Workflow] Listado de actas cargado (encabezado + tabla)
+ℹ️  [MisActasPage] Verificando si existen actas en el listado
+⏳ [MisActasPage] Esperando que el listado de actas cargue
+✅ [MisActasPage] Listado de actas cargado (encabezado + conteo + tabla visibles)
+ℹ️  [MisActasPage] Extrayendo conteo de actas del contador del listado
+⏳ [MisActasPage] Esperando que el listado de actas cargue
+✅ [MisActasPage] Listado de actas cargado (encabezado + conteo + tabla visibles)
+✅ [MisActasPage] Conteo extraído: 181 actas
+✅ [MisActasPage] Hay actas disponibles (181)
+ℹ️  [MisActasPage] Extrayendo conteo de actas del contador del listado
+⏳ [MisActasPage] Esperando que el listado de actas cargue
+✅ [MisActasPage] Listado de actas cargado (encabezado + conteo + tabla visibles)
+✅ [MisActasPage] Conteo extraído: 181 actas
+ℹ️  [MisActasPage] Acta identificada para eliminar: hmrlA1OmKLabZNUsVAcU
+✅ [MisActas-TC02-Workflow] Conteo inicial de referencia: 181; acta a eliminar: hmrlA1OmKLabZNUsVAcU
+👆 [MisActas-TC02-Workflow] Click en primera fila: Botón Eliminar
+ℹ️  [MisActasPage] Eliminando primera acta del listado
+ℹ️  [MisActasPage] 🔍 Intento 1 (span[aria-label="Eliminar"] button en celda de acción)...
+✅ [MisActasPage] ✅ Botón eliminar presionado (intento 1: span[aria-label="Eliminar"] button en celda de acción)
+✅ [MisActas-TC02-Workflow] Botón eliminar presionado
+👆 [MisActas-TC02-Workflow] Click en botón Aceptar: Diálogo de confirmación
+📊 [MisActasPage] Confirmando eliminación en diálogo
+✅ [MisActasPage] Diálogo de eliminación visible con mensaje de confirmación
+✅ [MisActasPage] Eliminación confirmada con botón "Aceptar"
+✅ [MisActas-TC02-Workflow] Eliminación confirmada
+⏳ [MisActasPage] Recargando el listado de actas para leer el estado real
+⏳ [MisActasPage] Esperando que el listado de actas cargue
+✅ [MisActasPage] Listado de actas cargado (encabezado + conteo + tabla visibles)
+✅ [MisActasPage] Listado recargado
+📊 [MisActasPage] Verificando que el acta hmrlA1OmKLabZNUsVAcU ya no esté en el listado
+✅ [MisActasPage] Acta hmrlA1OmKLabZNUsVAcU ausente del listado
+ℹ️  [MisActasPage] Extrayendo conteo de actas del contador del listado
+⏳ [MisActasPage] Esperando que el listado de actas cargue
+✅ [MisActasPage] Listado de actas cargado (encabezado + conteo + tabla visibles)
+✅ [MisActasPage] Conteo extraído: 180 actas
+✅ [MisActas-TC02-Workflow] Acta hmrlA1OmKLabZNUsVAcU ausente tras la recarga. Conteo observado: 181 → 180 (no se compara contra un valor absoluto: la cuenta demo es compartida)
+
+✅ ✅ ✅ [MisActas-TC02-Workflow] Flujo de eliminación de acta pendiente completado
+
+
+✅ ✅ ✅ [MisActas-TC02] TC02 finalizado
+
+
+📋 11 console message(s) logged to stderr

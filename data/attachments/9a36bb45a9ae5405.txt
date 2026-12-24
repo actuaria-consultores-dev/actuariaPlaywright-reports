@@ -1,0 +1,24 @@
+🎭️ [Mi Cuenta - Tabs Tests] TC03: Verificar contenido específico en cada tab
+📊 [MiCuentaTabsWorkflows] 📋 Verificando contenido en tab: Mis datos
+ℹ️  [MiCuentaTabsWorkflows]   ✓ Label encontrado: "Primer nombre"
+ℹ️  [MiCuentaTabsWorkflows]   ✓ Label encontrado: "Primer apellido"
+ℹ️  [MiCuentaTabsWorkflows]   ✓ Label encontrado: "Correo"
+ℹ️  [MiCuentaTabsWorkflows]   ✓ Label encontrado: "Teléfono"
+ℹ️  [MiCuentaTabsWorkflows]   ✓ Label encontrado: "Cargo"
+ℹ️  [MiCuentaTabsWorkflows]   ✓ Label encontrado: "Fecha de nacimiento"
+ℹ️  [MiCuentaTabsWorkflows]   ✓ Botón encontrado: "Actualizar Datos"
+ℹ️  [MiCuentaTabsWorkflows]   ✓ Botón encontrado: "Cancelar"
+ℹ️  [MiCuentaTabsWorkflows]   ✓ Descripción encontrada: "Actualiza tus datos personales"
+✅ [MiCuentaTabsWorkflows] ✅ Todo el contenido verificado en "Mis datos"
+📊 [MiCuentaTabsWorkflows] 📋 Verificando contenido en tab: Mis empresas
+ℹ️  [MiCuentaTabsWorkflows]   ✓ Label encontrado: "RUC"
+ℹ️  [MiCuentaTabsWorkflows]   ✓ Label encontrado: "Provincia"
+ℹ️  [MiCuentaTabsWorkflows]   ✓ Label encontrado: "Ciudad"
+ℹ️  [MiCuentaTabsWorkflows]   ✓ Label encontrado: "Teléfono"
+ℹ️  [MiCuentaTabsWorkflows]   ✓ Botón encontrado: "/^\s*agregar\b/i"
+ℹ️  [MiCuentaTabsWorkflows]   ✓ Placeholder encontrado: "Buscar por nombre o RUC"
+✅ [MiCuentaTabsWorkflows] ✅ Todo el contenido verificado en "Mis empresas"
+📊 [MiCuentaTabsWorkflows] 📋 Verificando contenido en tab: Gestión de usuarios
+ℹ️  [MiCuentaTabsWorkflows]   ✓ Botón encontrado: "Invitar usuario"
+✅ [MiCuentaTabsWorkflows] ✅ Todo el contenido verificado en "Gestión de usuarios"
+✅ [Mi Cuenta - Tabs Tests] ✓ Contenido específico verificado en todas las tabs

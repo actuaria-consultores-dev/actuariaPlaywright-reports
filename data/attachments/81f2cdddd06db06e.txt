@@ -1,0 +1,8 @@
+🎭️ [Mi Cuenta - Tabs Tests] TC07: Verificar persistencia de URL al recargar página
+🔍 [MiCuentaTabsWorkflows] 🔄 Navegando a "Mis contactos" y recargando página
+📊 [MiCuentaTabsPage] Verificando que tab "Mis contactos" esté activo (aria-selected=true)
+✅ [MiCuentaTabsWorkflows] ✅ URL persiste correctamente en "Mis contactos"
+🔍 [MiCuentaTabsWorkflows] 🔄 Navegando a "Mis empresas" y recargando página
+📊 [MiCuentaTabsPage] Verificando que tab "Mis empresas" esté activo (aria-selected=true)
+✅ [MiCuentaTabsWorkflows] ✅ URL persiste correctamente en "Mis empresas"
+✅ [Mi Cuenta - Tabs Tests] ✓ URLs persisten correctamente al recargar
