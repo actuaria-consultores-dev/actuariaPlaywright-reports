@@ -1,0 +1,341 @@
+# Instructions
+
+- Following Playwright test failed.
+- Explain why, be concise, respect Playwright best practices.
+- Provide a snippet of code with the fix, if possible.
+
+# Test info
+
+- Name: specs/JubilacionPatronal/jubilacionPatronal.test.ts >> Verificar historias de Usuario para Jubilacion Patronal >> Jubilacion Patronal| [HP] | TC01 : Happy path, usuario sube archivo de remuneraciones, tambien verifica que se descargue el reporte de remu subido @daily
+- Location: tests/specs/JubilacionPatronal/jubilacionPatronal.test.ts:71:2
+
+# Error details
+
+```
+Error: La carga del archivo de remuneración no fue aceptada: el backend rechazó la plantilla y las preguntas de confirmación salarial no se mostraron.
+- El archivo debe traer solo las remuneraciones de enero 2020 a diciembre 2024. Corrige los meses señalados o usa la plantilla descargada para esta fecha de salida. | 12/2019: mes fuera del periodo (valor $500.00)
+```
+
+# Page snapshot
+
+```yaml
+- generic [ref=f1e2]:
+  - generic [ref=f1e3]:
+    - button "Contraer menú" [expanded] [ref=f1e4] [cursor=pointer]
+    - complementary [ref=f1e6]:
+      - generic [ref=f1e7]:
+        - link "actuaria+, ir al inicio" [ref=f1e8] [cursor=pointer]:
+          - /url: /dashboard/portal/home
+          - img "actuaria+" [ref=f1e10]
+        - navigation "Menú principal" [ref=f1e11]:
+          - link "Inicio" [ref=f1e12] [cursor=pointer]:
+            - /url: /dashboard/portal/home
+          - generic [ref=f1e17]: Servicios
+          - link "Estudios actuariales" [ref=f1e19] [cursor=pointer]:
+            - /url: /dashboard/estudios/mis-estudios
+          - link "Impuestos diferidos" [ref=f1e24] [cursor=pointer]:
+            - /url: /dashboard/impuestos-diferidos/mis-informes-nic12
+          - link "Control tributario" [ref=f1e28] [cursor=pointer]:
+            - /url: /dashboard/control-tributario/resumen
+          - link "Simulador de beneficios" [ref=f1e33] [cursor=pointer]:
+            - /url: /dashboard/pasivo-laboral/simulador
+          - link "Benchmark salarial Beta" [ref=f1e38] [cursor=pointer]:
+            - /url: /dashboard/benchmark-salarial
+          - link "Análisis de competencia Beta" [ref=f1e41] [cursor=pointer]:
+            - /url: /dashboard/analisis-mercado
+          - link "Actas de jubilación" [ref=f1e46] [cursor=pointer]:
+            - /url: /dashboard/actas/mis-actas
+          - generic [ref=f1e52]: Gestión
+          - link "Nómina" [ref=f1e54] [cursor=pointer]:
+            - /url: /dashboard/nomina
+          - button "Mi cuenta" [ref=f1e59] [cursor=pointer]
+          - button "Pagos y cobros" [ref=f1e69] [cursor=pointer]
+          - button "Recursos" [ref=f1e76] [cursor=pointer]
+        - generic [ref=f1e84]:
+          - generic [ref=f1e85]:
+            - generic [ref=f1e86]: actuaria+ Stage · v 2.1.0
+            - generic [ref=f1e87]: soporteplus@actuaria.com
+          - link "WhatsApp" [ref=f1e88] [cursor=pointer]:
+            - /url: https://wa.me/593979133351/?text=Hola+Actuaria,+tengo+novedades+sobre+el+Portal+de+Clientes
+    - generic [ref=f1e92]:
+      - banner [ref=f1e93]:
+        - generic [ref=f1e94]:
+          - form "NavIA" [ref=f1e95]:
+            - button "Abrir el panel de NavIA" [ref=f1e96] [cursor=pointer]: NavIA
+            - textbox "Pregunta para NavIA" [ref=f1e103]:
+              - /placeholder: ¿Te ayudo con este error?
+            - button "Preguntar a NavIA" [ref=f1e104] [cursor=pointer]
+          - button "Notificaciones, 1 sin leer" [ref=f1e108] [cursor=pointer]:
+            - generic [ref=f1e109]: "1"
+          - button "AA ACME ANALYTICS S.A. Plan Enterprise" [ref=f1e114] [cursor=pointer]:
+            - generic [ref=f1e115]: AA
+            - generic [ref=f1e116]:
+              - paragraph [ref=f1e117]: ACME ANALYTICS S.A.
+              - generic [ref=f1e118]: Plan Enterprise
+      - main [ref=f1e122]:
+        - generic [ref=f1e125]:
+          - generic [ref=f1e126]:
+            - generic [ref=f1e128]:
+              - heading "Nueva acta de jubilación patronal" [level=1] [ref=f1e129]
+              - paragraph [ref=f1e130]: Completa los pasos para pedir el acta de un ex trabajador.
+            - paragraph [ref=f1e132]: Paso 3 de 7
+          - generic [ref=f1e142]:
+            - heading "Últimas 60 remuneraciones mensuales" [level=2] [ref=f1e144]
+            - table [ref=f1e145]:
+              - rowgroup [ref=f1e146]:
+                - row [ref=f1e147]:
+                  - columnheader [ref=f1e148]
+                  - columnheader "Cédula de identidad" [ref=f1e149]
+                  - columnheader "Nombre completo" [ref=f1e150]
+                  - columnheader "Edad" [ref=f1e151]
+                  - columnheader "Sexo" [ref=f1e152]
+                  - columnheader "Tiempo de servicio" [ref=f1e153]
+              - rowgroup [ref=f1e154]:
+                - row [ref=f1e155]:
+                  - cell [ref=f1e156]
+                  - cell "1721489951" [ref=f1e159]
+                  - cell "Christian Martinez" [ref=f1e160]
+                  - cell "48 años" [ref=f1e162]
+                  - cell "M" [ref=f1e163]
+                  - cell "26 años" [ref=f1e164]
+            - heading "Completa la información de las 60 últimas remuneraciones mensuales *" [level=3] [ref=f1e165]
+            - alert [ref=f1e167]:
+              - generic [ref=f1e171]: Definición de remuneración según el Código de Trabajo
+              - button "Abrir artículo" [ref=f1e173] [cursor=pointer]
+            - group [ref=f1e174]:
+              - radiogroup [ref=f1e175]:
+                - generic [ref=f1e176] [cursor=pointer]:
+                  - radio "Ingresar manualmente" [ref=f1e178]
+                  - generic [ref=f1e182]: Ingresar manualmente
+                - generic [ref=f1e183] [cursor=pointer]:
+                  - radio "Subir archivo" [checked] [ref=f1e185]
+                  - generic [ref=f1e191]: Subir archivo
+            - generic [ref=f1e192]:
+              - generic [ref=f1e193]:
+                - button [ref=f1e195] [cursor=pointer]
+                - group [ref=f1e199]:
+                  - list [ref=f1e203]:
+                    - listitem [ref=f1e204]:
+                      - generic [ref=f1e209]:
+                        - paragraph [ref=f1e210]: jubilacionPatronal-generated.xlsx
+                        - paragraph [ref=f1e211]: 18.05 KB
+                      - generic "Quitar archivo" [ref=f1e215]:
+                        - button [ref=f1e216] [cursor=pointer]
+                  - paragraph
+              - alert [ref=f1e219]:
+                - generic [ref=f1e223]:
+                  - generic [ref=f1e224]: El archivo debe traer solo las remuneraciones de enero 2020 a diciembre 2024. Corrige los meses señalados o usa la plantilla descargada para esta fecha de salida.
+                  - list [ref=f1e225]:
+                    - listitem [ref=f1e226]: "12/2019: mes fuera del periodo (valor $500.00)"
+            - generic [ref=f1e228]:
+              - button "Anterior" [ref=f1e229] [cursor=pointer]
+              - button "Siguiente" [ref=f1e230] [cursor=pointer]
+  - status [ref=f1e231]: NavIA puede ayudarte con este error. Pulsa el botón NavIA de la barra superior.
+```
+
+# Test source
+
+```ts
+  1952 | 	 *
+  1953 | 	 * El Paso 3 sólo se renderiza cuando el SPA terminó de validar el Paso 2; si
+  1954 | 	 * el avance falló, `check()` agotaba su timeout sobre el formulario de fechas
+  1955 | 	 * y el error no decía nada del motivo. Aquí se reintenta el `check` una vez
+  1956 | 	 * (el primer intento absorbe la transición) y, si aun así falla, se reporta
+  1957 | 	 * en qué paso quedó el asistente.
+  1958 | 	 */
+  1959 | 	private async checkSalaryMethodRadio(label: string, timeout: number) {
+  1960 | 		const radio = this.page.getByLabel(label);
+  1961 | 
+  1962 | 		try {
+  1963 | 			await radio.check({ timeout });
+  1964 | 			return;
+  1965 | 		} catch {
+  1966 | 			console.log(`⚠️ [checkSalaryMethodRadio] No se pudo marcar "${label}"; reintentando`);
+  1967 | 		}
+  1968 | 
+  1969 | 		try {
+  1970 | 			await radio.check({ timeout: timeout * 2 });
+  1971 | 		} catch (error) {
+  1972 | 			throw new Error(
+  1973 | 				`No se pudo seleccionar "${label}" en el paso de remuneraciones. ` +
+  1974 | 				`Paso actual del asistente: "${await this.currentStepLabel()}". ` +
+  1975 | 				`Causa original: ${(error as Error).message.split('\n')[0]}`
+  1976 | 			);
+  1977 | 		}
+  1978 | 	}
+  1979 | 
+  1980 | 	/**
+  1981 | 	 * Texto del indicador "Paso N de M" visible, o "sin indicador de paso".
+  1982 | 	 */
+  1983 | 	async currentStepLabel(): Promise<string> {
+  1984 | 		const indicator = this.page.getByText(/Paso\s*\d+\s*de\s*\d+/i).first();
+  1985 | 		if ((await indicator.count()) === 0) return 'sin indicador de paso';
+  1986 | 		return ((await indicator.textContent()) ?? 'sin indicador de paso').trim();
+  1987 | 	}
+  1988 | 
+  1989 | 	/**
+  1990 | 	 * `true` si el asistente muestra el paso indicado. Devuelve `false` también
+  1991 | 	 * cuando no hay indicador de paso, para no generar falsos negativos.
+  1992 | 	 */
+  1993 | 	async isOnStep(step: string, timeout: number = 2000): Promise<boolean> {
+  1994 | 		try {
+  1995 | 			await expect(this.page.getByText(new RegExp(`Paso\\s*${step}\\s*de`, 'i')))
+  1996 | 				.toBeVisible({ timeout });
+  1997 | 			return true;
+  1998 | 		} catch {
+  1999 | 			return false;
+  2000 | 		}
+  2001 | 	}
+  2002 | 
+  2003 | 	// ==================== SECTION VISIBILITY METHODS ====================
+  2004 | 
+  2005 | 	/**
+  2006 | 	 * Verify remuneration upload section is visible
+  2007 | 	 * SOLID: Encapsulates locator for dynamic "Adjunta la base de las 60 últimas remuneraciones" text
+  2008 | 	 */
+  2009 | 	async verifyRemuneracionSectionVisible(timeout: number = 15000) {
+  2010 | 		await expect(
+  2011 | 			this.page.locator('text=Adjunta la base de las 60 últimas remuneraciones del ex trabajador')
+  2012 | 		).toBeVisible({ timeout });
+  2013 | 	}
+  2014 | 
+  2015 | 	/**
+  2016 | 	 * Verify manual remuneration entry section is visible
+  2017 | 	 * SOLID: Encapsulates locator for "Completa la información de las 60 últimas remuneraciones *"
+  2018 | 	 */
+  2019 | 	async verifyManualRemuneracionSectionVisible(timeout: number = 10000) {
+  2020 | 		await expect(
+  2021 | 			this.page.locator('text=Completa la información de las 60 últimas remuneraciones *')
+  2022 | 		).toBeVisible({ timeout });
+  2023 | 	}
+  2024 | 
+  2025 | 	/**
+  2026 | 	 * Verify uploaded file name is displayed on page
+  2027 | 	 * SOLID: Encapsulates locator for file name visibility check
+  2028 | 	 */
+  2029 | 	async verifyUploadedFileName(fileName: string, timeout: number = 60000) {
+  2030 | 		await expect(this.page.getByText(fileName)).toBeVisible({ timeout });
+  2031 | 	}
+  2032 | 
+  2033 | 	/**
+  2034 | 	 * Verify the backend accepted the uploaded salary file.
+  2035 | 	 *
+  2036 | 	 * When `POST /actas/subir_plantilla` rejects the file, the step shows a
+  2037 | 	 * validation alert with the offending months and NEVER renders the
+  2038 | 	 * salary-knowledge questions. Without this guard the following radio click
+  2039 | 	 * waits (with the project `actionTimeout: 0`) until the test times out,
+  2040 | 	 * hiding the real cause.
+  2041 | 	 * SOLID: encapsulates the failure detection and reports the backend message.
+  2042 | 	 */
+  2043 | 	async assertSalaryUploadAccepted(timeout: number = 25000) {
+  2044 | 		const salaryQuestions = this.page
+  2045 | 			.getByRole('radiogroup')
+  2046 | 			.filter({ has: this.page.getByRole('radio', { name: /^(Sí|No)$/ }) });
+  2047 | 
+  2048 | 		try {
+  2049 | 			await expect(salaryQuestions.first()).toBeVisible({ timeout });
+  2050 | 		} catch {
+  2051 | 			const details = await this.collectSalaryUploadErrors();
+> 2052 | 			throw new Error(
+       |          ^ Error: La carga del archivo de remuneración no fue aceptada: el backend rechazó la plantilla y las preguntas de confirmación salarial no se mostraron.
+  2053 | 				'La carga del archivo de remuneración no fue aceptada: el backend rechazó ' +
+  2054 | 				`la plantilla y las preguntas de confirmación salarial no se mostraron.\n${details}`
+  2055 | 			);
+  2056 | 		}
+  2057 | 	}
+  2058 | 
+  2059 | 	/**
+  2060 | 	 * Assert the backend rejected the salary file because its months fall outside
+  2061 | 	 * the window derived from the acta exit date (TC10).
+  2062 | 	 * The failing condition is also that Step 3 never renders the salary
+  2063 | 	 * confirmation questions, so the following radios never appear.
+  2064 | 	 *
+  2065 | 	 * The step renders an informational alert ("Definición de remuneración")
+  2066 | 	 * BEFORE the rejection one, so it must be excluded or the assertion could
+  2067 | 	 * match it and pass without a real rejection message (observed 2026-11-30).
+  2068 | 	 */
+  2069 | 	async assertSalaryFileRejected(timeout: number = 30000): Promise<string> {
+  2070 | 		const alert = this.page
+  2071 | 			.getByRole('alert')
+  2072 | 			.filter({ hasText: /remunera|plantilla|periodo|meses|salida/i })
+  2073 | 			.filter({ hasNotText: /definici[oó]n de remuneraci[oó]n/i })
+  2074 | 			.first();
+  2075 | 
+  2076 | 		try {
+  2077 | 			await expect(alert).toBeVisible({ timeout });
+  2078 | 		} catch {
+  2079 | 			const details = await this.collectSalaryUploadErrors();
+  2080 | 			throw new Error(
+  2081 | 				'Se esperaba un mensaje de rechazo del archivo de remuneración por ventana de meses.\n' +
+  2082 | 				details
+  2083 | 			);
+  2084 | 		}
+  2085 | 
+  2086 | 		await this.assertSalaryQuestionsNotRendered();
+  2087 | 
+  2088 | 		// The business rule is "a rejected file must not let the acta advance".
+  2089 | 		// Continuar stays enabled (MuiButton-containedPrimary, no disabled attr)
+  2090 | 		// but the app re-validates on click and keeps the wizard in step 3.
+  2091 | 		const continueButton = this.continuarButton.first();
+  2092 | 		if (await continueButton.isEnabled().catch(() => false)) {
+  2093 | 			await continueButton.click({ noWaitAfter: true }).catch(() => undefined);
+  2094 | 			await this.waitForDelay(3000);
+  2095 | 		}
+  2096 | 
+  2097 | 		await expect(
+  2098 | 			this.page.getByText('Paso 3 de 7'),
+  2099 | 			'El asistente avanzó con un archivo de remuneración rechazado por periodo'
+  2100 | 		).toBeVisible({ timeout });
+  2101 | 
+  2102 | 		return (await alert.innerText()).replace(/\s+/g, ' ').trim();
+  2103 | 	}
+  2104 | 
+  2105 | 	/**
+  2106 | 	 * Assert the uploaded file was rejected because of its format/content (TC11)
+  2107 | 	 * and that the step cannot be completed: Continuar stays blocked and no
+  2108 | 	 * salary questions are rendered.
+  2109 | 	 */
+  2110 | 	async assertSalaryFileFormatRejected(timeout: number = 30000): Promise<string> {
+  2111 | 		const alert = this.page
+  2112 | 			.getByRole('alert')
+  2113 | 			.filter({ hasText: /formato|archivo|excel|xlsx|extensi|v[aá]lid|plantilla/i })
+  2114 | 			.first();
+  2115 | 
+  2116 | 		let alertText = '';
+  2117 | 		try {
+  2118 | 			await expect(alert).toBeVisible({ timeout: 10000 });
+  2119 | 			alertText = (await alert.innerText()).replace(/\s+/g, ' ').trim();
+  2120 | 		} catch {
+  2121 | 			// Some builds reject client-side without an alert role; the blocked
+  2122 | 			// wizard below is then the authoritative assertion.
+  2123 | 			alertText = await this.collectSalaryUploadErrors();
+  2124 | 		}
+  2125 | 
+  2126 | 		await this.assertSalaryQuestionsNotRendered();
+  2127 | 
+  2128 | 		// The business rule is "an invalid file must not let the acta advance".
+  2129 | 		// The app may either disable Continuar or keep it enabled and re-validate
+  2130 | 		// on click, so the assertion is the wizard staying in step 3.
+  2131 | 		const continueButton = this.continuarButton.first();
+  2132 | 		if (await continueButton.isEnabled().catch(() => false)) {
+  2133 | 			await continueButton.click({ noWaitAfter: true }).catch(() => undefined);
+  2134 | 			await this.waitForDelay(3000);
+  2135 | 		}
+  2136 | 
+  2137 | 		await expect(
+  2138 | 			this.page.getByText('Paso 3 de 7'),
+  2139 | 			'El asistente avanzó con un archivo de formato inválido'
+  2140 | 		).toBeVisible({ timeout });
+  2141 | 		return alertText;
+  2142 | 	}
+  2143 | 
+  2144 | 	/**
+  2145 | 	 * Assert the salary confirmation questions (Sí/No) are not rendered.
+  2146 | 	 * SOLID: single owner of the Step 3 question DOM contract.
+  2147 | 	 */
+  2148 | 	async assertSalaryQuestionsNotRendered() {
+  2149 | 		await expect(this.ultimoCargoQuestion).toHaveCount(0);
+  2150 | 		await expect(this.conoceUltimoCargoRatio).toHaveCount(0);
+  2151 | 		await expect(this.noConoceUltimoCargoRatio).toHaveCount(0);
+  2152 | 	}
+```

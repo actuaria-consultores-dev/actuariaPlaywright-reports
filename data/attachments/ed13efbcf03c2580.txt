@@ -1,0 +1,466 @@
+# Instructions
+
+- Following Playwright test failed.
+- Explain why, be concise, respect Playwright best practices.
+- Provide a snippet of code with the fix, if possible.
+
+# Test info
+
+- Name: specs/Simulador/proyeccionReservas.test.ts >> Proyección de reservas >> Proyección de reservas | [HP] | TC_PRV02: Verificar descarga Excel, filas y totales contra los KPI @daily
+- Location: tests/specs/Simulador/proyeccionReservas.test.ts:33:3
+
+# Error details
+
+```
+Error: Título del Excel de reservas
+
+expect(received).toMatch(expected)
+
+Expected pattern: /^Proyección de reservas · \d{4}$/
+Received string:  "Reserva al 31 de diciembre de 2027"
+```
+
+# Page snapshot
+
+```yaml
+- generic [ref=f2e2]:
+  - generic [ref=f2e3]:
+    - button "Contraer menú" [expanded] [ref=f2e4] [cursor=pointer]
+    - complementary [ref=f2e6]:
+      - generic [ref=f2e7]:
+        - link "actuaria+, ir al inicio" [ref=f2e8] [cursor=pointer]:
+          - /url: /dashboard/portal/home
+          - img "actuaria+" [ref=f2e10]
+        - navigation "Menú principal" [ref=f2e11]:
+          - link "Inicio" [ref=f2e12] [cursor=pointer]:
+            - /url: /dashboard/portal/home
+          - generic [ref=f2e17]: Servicios
+          - link "Estudios actuariales" [ref=f2e19] [cursor=pointer]:
+            - /url: /dashboard/estudios/mis-estudios
+          - link "Impuestos diferidos" [ref=f2e24] [cursor=pointer]:
+            - /url: /dashboard/impuestos-diferidos/mis-informes-nic12
+          - link "Control tributario" [ref=f2e28] [cursor=pointer]:
+            - /url: /dashboard/control-tributario/resumen
+          - link "Simulador de beneficios" [ref=f2e33] [cursor=pointer]:
+            - /url: /dashboard/pasivo-laboral/simulador
+          - link "Benchmark salarial Beta" [ref=f2e38] [cursor=pointer]:
+            - /url: /dashboard/benchmark-salarial
+          - link "Análisis de competencia Beta" [ref=f2e41] [cursor=pointer]:
+            - /url: /dashboard/analisis-mercado
+          - link "Actas de jubilación" [ref=f2e46] [cursor=pointer]:
+            - /url: /dashboard/actas/mis-actas
+          - generic [ref=f2e52]: Gestión
+          - link "Nómina" [ref=f2e54] [cursor=pointer]:
+            - /url: /dashboard/nomina
+          - button "Mi cuenta" [ref=f2e59] [cursor=pointer]
+          - button "Pagos y cobros" [ref=f2e69] [cursor=pointer]
+          - button "Recursos" [ref=f2e76] [cursor=pointer]
+        - generic [ref=f2e84]:
+          - generic [ref=f2e85]:
+            - generic [ref=f2e86]: actuaria+ Stage · v 2.1.0
+            - generic [ref=f2e87]: soporteplus@actuaria.com
+          - link "WhatsApp" [ref=f2e88] [cursor=pointer]:
+            - /url: https://wa.me/593979133351/?text=Hola+Actuaria,+tengo+novedades+sobre+el+Portal+de+Clientes
+    - generic [ref=f2e92]:
+      - banner [ref=f2e93]:
+        - generic [ref=f2e94]:
+          - form "NavIA" [ref=f2e95]:
+            - button "Abrir el panel de NavIA" [ref=f2e96] [cursor=pointer]: NavIA
+            - textbox "Pregunta para NavIA" [ref=f2e103]:
+              - /placeholder: Pregunta a NavIA sobre tus provisiones, tus pedidos o tu plan…
+            - button "Preguntar a NavIA" [ref=f2e104] [cursor=pointer]
+          - button "Notificaciones, 114 sin leer" [ref=f2e108] [cursor=pointer]:
+            - generic [ref=f2e109]: 99+
+          - button "C CALCULLIS S.A. Plan Enterprise" [ref=f2e114] [cursor=pointer]:
+            - generic [ref=f2e115]: C
+            - generic [ref=f2e116]:
+              - paragraph [ref=f2e117]: CALCULLIS S.A.
+              - generic [ref=f2e118]: Plan Enterprise
+      - main [ref=f2e122]:
+        - generic [ref=f2e125]:
+          - generic [ref=f2e127]:
+            - heading "Simulador de beneficios post-empleo" [level=1] [ref=f2e128]
+            - paragraph [ref=f2e129]: Nómina al 31 de diciembre de 2026 · 1230 trabajadores
+          - paragraph [ref=f2e130]: CALCULIS S.A.
+          - tablist [ref=f2e134]:
+            - tab "Proyección nominal" [ref=f2e135] [cursor=pointer]
+            - tab "Calculadora de escenarios" [ref=f2e136] [cursor=pointer]
+            - tab "Proyección de reservas" [selected] [ref=f2e137] [cursor=pointer]
+          - generic [ref=f2e139]:
+            - generic [ref=f2e142]:
+              - generic [ref=f2e143]: Año
+              - generic [ref=f2e144]:
+                - combobox "Año" [ref=f2e145]: "2027"
+                - button "Open" [ref=f2e147] [cursor=pointer]
+                - group
+            - generic [ref=f2e153]:
+              - generic [ref=f2e154]: Beneficio
+              - generic [ref=f2e155]:
+                - combobox "Beneficio" [ref=f2e156]
+                - button "Open" [ref=f2e158] [cursor=pointer]
+                - group
+            - button [ref=f2e161] [cursor=pointer]
+            - button "Limpiar filtros" [disabled]
+            - generic [ref=f2e166]:
+              - generic [ref=f2e167]: La descarga incluye los filtros seleccionados
+              - button [ref=f2e168] [cursor=pointer]
+          - generic [ref=f2e173]:
+            - generic [ref=f2e174]:
+              - generic [ref=f2e175]:
+                - paragraph [ref=f2e176]: Reserva total
+                - 'button "Suma de las provisiones de jubilación patronal y desahucio al 31 de diciembre de 2027. No incluye despido intempestivo: NIC 19 lo reconoce solo cuando la empresa decide terminar la relación laboral." [ref=f2e177]'
+              - paragraph [ref=f2e181]: $19.80M
+              - paragraph [ref=f2e182]: Al 31 de diciembre de 2027
+            - generic [ref=f2e183]:
+              - generic [ref=f2e184]:
+                - paragraph [ref=f2e185]: Jubilación patronal
+                - button "Provisión por jubilación patronal al 31 de diciembre de 2027, calculada a valor presente según NIC 19." [ref=f2e186]
+              - paragraph [ref=f2e190]: $14.98M
+              - paragraph [ref=f2e191]: 75.6% del total
+            - generic [ref=f2e192]:
+              - generic [ref=f2e193]:
+                - paragraph [ref=f2e194]: Desahucio
+                - button "Provisión por bonificación por desahucio al 31 de diciembre de 2027, calculada a valor presente según NIC 19." [ref=f2e195]
+              - paragraph [ref=f2e199]: $4.82M
+              - paragraph [ref=f2e200]: 24.4% del total
+          - generic [ref=f2e201]:
+            - generic [ref=f2e202]:
+              - generic [ref=f2e203]:
+                - generic [ref=f2e204]:
+                  - heading "Evolución de la reserva" [level=2] [ref=f2e205]
+                  - paragraph [ref=f2e206]: Reserva al 31 de diciembre de cada año
+                - group [ref=f2e207]:
+                  - button "Saldo anual" [pressed] [ref=f2e208] [cursor=pointer]
+                  - button "Variación anual" [ref=f2e209] [cursor=pointer]
+              - list [ref=f2e211]:
+                - listitem [ref=f2e212]:
+                  - generic [ref=f2e214]: Jubilación patronal
+                - listitem [ref=f2e215]:
+                  - generic [ref=f2e217]: Desahucio
+                - listitem [ref=f2e218]:
+                  - generic [ref=f2e220]: Reserva total
+            - generic [ref=f2e223]:
+              - generic [ref=f2e225]:
+                - heading "Reserva total por tiempo de servicio" [level=2] [ref=f2e226]
+                - paragraph [ref=f2e227]: 31 de diciembre de 2027
+              - generic [ref=f2e228]:
+                - generic:
+                  - generic: Reserva
+                  - paragraph: $19.8M
+              - list [ref=f2e231]:
+                - listitem [ref=f2e232]:
+                  - generic [ref=f2e234]: Menos de 10 años
+                - listitem [ref=f2e235]:
+                  - generic [ref=f2e237]: De 10 a menos de 15
+                - listitem [ref=f2e238]:
+                  - generic [ref=f2e240]: De 15 a menos de 20
+                - listitem [ref=f2e241]:
+                  - generic [ref=f2e243]: De 20 a menos de 25
+                - listitem [ref=f2e244]:
+                  - generic [ref=f2e246]: 25 años o más
+          - generic [ref=f2e247]:
+            - generic [ref=f2e248]:
+              - generic [ref=f2e249]:
+                - generic [ref=f2e250]:
+                  - heading "¿Tu reserva cubre lo que pagarías?" [level=2] [ref=f2e251]
+                  - paragraph [ref=f2e252]: Reserva frente al valor nominal a pagar en 2027
+                - group [ref=f2e253]:
+                  - button "Jubilación" [pressed] [ref=f2e254] [cursor=pointer]
+                  - button "Desahucio" [ref=f2e255] [cursor=pointer]
+              - list [ref=f2e256]:
+                - listitem [ref=f2e257]:
+                  - generic [ref=f2e259]: Reserva
+                - listitem [ref=f2e260]:
+                  - generic [ref=f2e262]: Valor nominal a pagar
+              - generic [ref=f2e265]:
+                - generic [ref=f2e266]:
+                  - paragraph [ref=f2e267]: $4,745,111
+                  - paragraph [ref=f2e268]: de reserva por encima del valor nominal
+                - paragraph [ref=f2e269]: Cubre el 100%
+                - progressbar "Cubre el 100%" [ref=f2e270]
+            - generic [ref=f2e272]:
+              - generic [ref=f2e273]:
+                - heading "Reserva por trabajador" [level=2] [ref=f2e274]
+                - paragraph [ref=f2e275]: De mayor a menor · 1230 trabajadores
+              - table "Reserva por trabajador" [ref=f2e276]:
+                - rowgroup [ref=f2e277]:
+                  - row [ref=f2e278]:
+                    - columnheader "Trabajador" [ref=f2e279]
+                    - columnheader "Jubilación patronal" [ref=f2e280]
+                    - columnheader "Desahucio" [ref=f2e281]
+                    - columnheader "Total" [ref=f2e282]
+                - rowgroup [ref=f2e283]:
+                  - row [ref=f2e284]:
+                    - cell [ref=f2e285]:
+                      - paragraph [ref=f2e286]: Luilli Manuel Bacilio Valencia
+                    - cell "$38,049" [ref=f2e287]
+                    - cell "$751,946" [ref=f2e288]
+                    - cell "$789,995" [ref=f2e289]
+                  - row [ref=f2e290]:
+                    - cell [ref=f2e291]:
+                      - paragraph [ref=f2e292]: Oswaldo Ernesto Motoche Aguirre
+                    - cell "$52,026" [ref=f2e293]
+                    - cell "$657,965" [ref=f2e294]
+                    - cell "$709,991" [ref=f2e295]
+                  - row [ref=f2e296]:
+                    - cell [ref=f2e297]:
+                      - paragraph [ref=f2e298]: Edgar Ranulfo Lala Perez
+                    - cell "$28,763" [ref=f2e299]
+                    - cell "$355,778" [ref=f2e300]
+                    - cell "$384,541" [ref=f2e301]
+                  - row [ref=f2e302]:
+                    - cell [ref=f2e303]:
+                      - paragraph [ref=f2e304]: Eugenia Antonella Leiva Durango
+                    - cell "$149,019" [ref=f2e305]
+                    - cell "$29,087" [ref=f2e306]
+                    - cell "$178,106" [ref=f2e307]
+                  - row [ref=f2e308]:
+                    - cell [ref=f2e309]:
+                      - paragraph [ref=f2e310]: Patricia Alexandra Moreira Vinces
+                    - cell "$156,212" [ref=f2e311]
+                    - cell "$0" [ref=f2e312]
+                    - cell "$156,212" [ref=f2e313]
+                  - row [ref=f2e314]:
+                    - cell [ref=f2e315]:
+                      - paragraph [ref=f2e316]: Pablo Oswaldo Chuquitarco Aqueta
+                    - cell "$40,993" [ref=f2e317]
+                    - cell "$92,209" [ref=f2e318]
+                    - cell "$133,202" [ref=f2e319]
+                  - row [ref=f2e320]:
+                    - cell [ref=f2e321]:
+                      - paragraph [ref=f2e322]: Luis Alberto Vallejo Santamaria
+                    - cell "$110,166" [ref=f2e323]
+                    - cell "$5,467" [ref=f2e324]
+                    - cell "$115,633" [ref=f2e325]
+                  - row [ref=f2e326]:
+                    - cell [ref=f2e327]:
+                      - paragraph [ref=f2e328]: Diego Mauricio Bravo Cartagenova
+                    - cell "$71,477" [ref=f2e329]
+                    - cell "$31,127" [ref=f2e330]
+                    - cell "$102,604" [ref=f2e331]
+                  - row [ref=f2e332]:
+                    - cell [ref=f2e333]:
+                      - paragraph [ref=f2e334]: Nancy Beatriz Recalde Pozo
+                    - cell "$78,411" [ref=f2e335]
+                    - cell "$6,241" [ref=f2e336]
+                    - cell "$84,652" [ref=f2e337]
+                  - row [ref=f2e338]:
+                    - cell [ref=f2e339]:
+                      - paragraph [ref=f2e340]: Leyber Martin Guaranda Cevallos
+                    - cell "$77,128" [ref=f2e341]
+                    - cell "$6,752" [ref=f2e342]
+                    - cell "$83,880" [ref=f2e343]
+              - generic [ref=f2e344]:
+                - generic [ref=f2e345]: 1–10 de 1230
+                - generic [ref=f2e346]:
+                  - button "Página anterior" [disabled]
+                  - button "Página siguiente" [ref=f2e347] [cursor=pointer]
+  - status [ref=f2e350]
+```
+
+# Test source
+
+```ts
+  100 | 		}),
+  101 | 		{ jubilacionPatronal: 0, desahucio: 0, total: 0 }
+  102 | 	);
+  103 | }
+  104 | 
+  105 | /** TC_PRV01 — vista por defecto, estructura e invariante de la reserva total. */
+  106 | export async function verifyProyeccionReservasDefaultViewWorkflow(pageObject: ProyeccionReservasPage): Promise<void> {
+  107 | 	await test.step('Validar identidad de la pantalla', async () => {
+  108 | 		await expect(pageObject.heading, 'H1 del shell del Simulador').toBeVisible();
+  109 | 		// Las 3 pantallas del simulador se navegan por tabs dentro de un shell
+  110 | 		// único; la tab activa identifica la vista.
+  111 | 		await expect(pageObject.tabs, 'Las 3 pantallas del simulador deben estar en tabs').toHaveCount(3);
+  112 | 		await expect(pageObject.tab, 'La tab Proyección de reservas debe estar seleccionada').toHaveAttribute(
+  113 | 			'aria-selected',
+  114 | 			'true'
+  115 | 		);
+  116 | 		expect(pageObject.page.url(), 'La URL no debe arrastrar estado (? ni #)').toMatch(/\/dashboard\/pasivo-laboral\/reservas\/proyeccion$/);
+  117 | 	});
+  118 | 
+  119 | 	await test.step('Validar la nómina del estudio', async () => {
+  120 | 		const subtitle = await pageObject.getSubtitleText();
+  121 | 		expect(subtitle, 'Subtítulo con corte y nómina').toMatch(/Nómina al \d{1,2} de \w+ de \d{4}/);
+  122 | 		expect(subtitle, 'Subtítulo con corte y nómina').toMatch(/·\s\d+\strabajadores/);
+  123 | 		expect(parseHeadcount(subtitle), 'La nómina debe ser un número positivo').toBeGreaterThan(0);
+  124 | 	});
+  125 | 
+  126 | 	await test.step('Validar la tira de KPI y el invariante de la reserva', async () => {
+  127 | 		const snapshot = await pageObject.readKpiSnapshot();
+  128 | 		expect(snapshot.labels, '3 KPIs con etiquetas exactas en orden').toEqual([...KPI_LABELS]);
+  129 | 		assertUsdFormat(snapshot.amounts, 'Tira de KPI');
+  130 | 		assertKpiInvariant(snapshot.values, 'Tira de KPI');
+  131 | 	});
+  132 | 
+  133 | 	await test.step('Validar secciones y visualizaciones', async () => {
+  134 | 		for (const heading of ['Evolución de la reserva', 'Reserva total por tiempo de servicio', '¿Tu reserva cubre lo que pagarías?', 'Reserva por trabajador']) {
+  135 | 			await expect(pageObject.page.getByRole('heading', { level: 2, name: heading, exact: true }), `La sección "${heading}" debe existir`).toBeVisible();
+  136 | 		}
+  137 | 		await expect(pageObject.canvases, 'La pantalla debe tener 3 visualizaciones').toHaveCount(3);
+  138 | 		for (let index = 0; index < 3; index++) {
+  139 | 			await expect(pageObject.canvases.nth(index), `La visualización ${index + 1} debe ser una imagen accesible`).toHaveAttribute('role', 'img');
+  140 | 		}
+  141 | 	});
+  142 | 
+  143 | 	await test.step('Validar horizonte de años', async () => {
+  144 | 		const years = await pageObject.getYearOptions();
+  145 | 		expect(years.length, 'El filtro Año debe ofrecer al menos dos años').toBeGreaterThanOrEqual(2);
+  146 | 		expect(
+  147 | 			years.every(year => /^\d{4}$/.test(year)),
+  148 | 			'Todas las opciones del filtro Año deben ser años'
+  149 | 		).toBe(true);
+  150 | 		for (let index = 1; index < years.length; index++) {
+  151 | 			expect(Number(years[index]) - Number(years[index - 1]), 'Los años deben ser consecutivos y ascendentes').toBe(1);
+  152 | 		}
+  153 | 		expect(await pageObject.getYearValue(), 'El año por defecto debe ser el primero del horizonte').toBe(years[0]);
+  154 | 	});
+  155 | 
+  156 | 	await test.step('Validar el inventario de filtros y la ausencia de pestañas', async () => {
+  157 | 		await pageObject.ensureMoreFiltersExpanded();
+  158 | 		await expect(pageObject.comboboxes, 'La pantalla de reservas debe tener 4 filtros').toHaveCount(4);
+  159 | 		for (let index = 0; index < FILTER_ACCESSIBLE_NAMES.length; index++) {
+  160 | 			await expect(pageObject.comboboxes.nth(index), `Nombre accesible del filtro ${FILTER_LABELS[index]}`).toHaveAccessibleName(FILTER_ACCESSIBLE_NAMES[index]);
+  161 | 		}
+  162 | 		for (const label of FILTER_LABELS) {
+  163 | 			await expect(pageObject.page.getByText(label).first(), `El filtro ${label} debe ser visible`).toBeVisible();
+  164 | 		}
+  165 | 		await expect(pageObject.tabs, 'Las 3 pantallas del simulador deben estar en tabs').toHaveCount(3);
+  166 | 	});
+  167 | 
+  168 | 	await test.step('Validar la semántica NIC 19 de la reserva', async () => {
+  169 | 		await expect(pageObject.nic19Icons, 'Los 3 íconos de información deben referir NIC 19').toHaveCount(3);
+  170 | 		await expect(pageObject.valuePresentIcons, 'La reserva debe declararse calculada a valor presente').toHaveCount(2);
+  171 | 		await expect(pageObject.despidoExclusionIcons, 'La reserva no debe incluir despido intempestivo').toHaveCount(1);
+  172 | 	});
+  173 | 
+  174 | 	await test.step('Smoke de referencia del importe 2027', async () => {
+  175 | 		const snapshot = await pageObject.readKpiSnapshot();
+  176 | 		const expected = REFERENCE.defaultYear.total;
+  177 | 		const deviation = Math.abs(snapshot.values.reservaTotal - expected) / expected;
+  178 | 		expect(deviation, `Reserva total 2027 fuera de ±0,5 % de la referencia ${REFERENCE.capturedAt}`).toBeLessThanOrEqual(SMOKE_TOLERANCE_PERCENT);
+  179 | 	});
+  180 | }
+  181 | 
+  182 | /** TC_PRV02 — descarga Excel: fidelidad, filas y totales contra los KPI. */
+  183 | export async function verifyProyeccionReservasDownloadWorkflow(pageObject: ProyeccionReservasPage): Promise<void> {
+  184 | 	const baseline = await test.step('Capturar la línea base de la pantalla', async () => {
+  185 | 		const subtitle = await pageObject.getSubtitleText();
+  186 | 		return { kpis: await pageObject.readKpis(), headcount: parseHeadcount(subtitle) };
+  187 | 	});
+  188 | 
+  189 | 	const download = await test.step('Descargar el Excel de reservas', async () => {
+  190 | 		const file = await pageObject.downloadData();
+  191 | 		expect(file.filename, 'Nombre de archivo de reservas').toMatch(/^proyeccion-reservas-.+\.xlsx$/i);
+  192 | 		expect(file.size, 'El Excel no puede estar vacío').toBeGreaterThan(0);
+  193 | 		expect(file.buffer.length, 'El Excel no puede estar vacío').toBeGreaterThan(0);
+  194 | 		return file;
+  195 | 	});
+  196 | 
+  197 | 	const xlsx = await test.step('Validar integridad del archivo', async () => {
+  198 | 		const parsed = parseProyeccionReservasXlsx(download.buffer);
+  199 | 		expect(parsed.sheetName, 'Hoja del Excel de reservas').toBe(XLSX_SHEET_NAME);
+> 200 | 		expect(parsed.title, 'Título del Excel de reservas').toMatch(/^Proyección de reservas · \d{4}$/);
+      |                                                        ^ Error: Título del Excel de reservas
+  201 | 		expect(parsed.headers, 'Las 4 columnas del Excel deben ser exactas').toEqual([...XLSX_HEADERS]);
+  202 | 		expect(parsed.filtersNote, 'Nota de filtros por defecto').toBe(XLSX_FILTERS_NOTE_DEFAULT);
+  203 | 		expect(parsed.totalRow, 'El Excel debe incluir la fila Total').not.toBeNull();
+  204 | 		expect(parsed.rows.length, 'Una fila por colaborador: el Excel debe traer la nómina del subtítulo').toBe(baseline.headcount);
+  205 | 		expect(baseline.headcount, `La nómina del estudio cambió desde la referencia ${REFERENCE.capturedAt}: actualizar la referencia, no debilitar la aserción`).toBe(REFERENCE.headcount);
+  206 | 		return parsed;
+  207 | 	});
+  208 | 
+  209 | 	await test.step('Validar integridad por fila', async () => {
+  210 | 		const withoutName = xlsx.rows.filter(row => !row.hasName).map(row => row.index);
+  211 | 		expect(withoutName, 'Todas las filas deben traer el nombre del colaborador no vacío').toEqual([]);
+  212 | 
+  213 | 		const malformed = xlsx.rows.filter(row => row.fieldCount !== XLSX_HEADERS.length).map(row => row.index);
+  214 | 		expect(malformed, 'Todas las filas deben tener 4 campos').toEqual([]);
+  215 | 
+  216 | 		const badSums = xlsx.rows.filter(row => Math.abs(row.total - (row.jubilacionPatronal + row.desahucio)) > XLSX_ROW_TOLERANCE).map(row => row.index);
+  217 | 		expect(badSums, 'Cada fila debe cumplir Total = Jubilación patronal + Desahucio (±$0.01)').toEqual([]);
+  218 | 
+  219 | 		const invalid = xlsx.rows.filter(row => ![row.jubilacionPatronal, row.desahucio, row.total].every(value => Number.isFinite(value) && value >= 0)).map(row => row.index);
+  220 | 		expect(invalid, 'Los importes del Excel deben ser numéricos y no negativos').toEqual([]);
+  221 | 	});
+  222 | 
+  223 | 	await test.step('Comparar los totales del Excel con los KPI', async () => {
+  224 | 		const sums = sumXlsxColumns(xlsx);
+  225 | 		expect(Math.abs(sums.jubilacionPatronal - baseline.kpis.jubilacionPatronal), 'La suma de Jubilación patronal debe igualar el KPI (±$1)').toBeLessThanOrEqual(XLSX_SUM_TOLERANCE);
+  226 | 		expect(Math.abs(sums.desahucio - baseline.kpis.desahucio), 'La suma de Desahucio debe igualar el KPI (±$1)').toBeLessThanOrEqual(XLSX_SUM_TOLERANCE);
+  227 | 		expect(Math.abs(sums.total - baseline.kpis.reservaTotal), 'La suma de Total debe igualar la reserva total (±$1)').toBeLessThanOrEqual(XLSX_SUM_TOLERANCE);
+  228 | 
+  229 | 		const totalRow = xlsx.totalRow;
+  230 | 		if (!totalRow) throw new Error('El Excel de reservas no incluye la fila Total');
+  231 | 		expect(Math.abs(totalRow.jubilacionPatronal - sums.jubilacionPatronal), 'La fila Total de Jubilación debe igualar la suma de filas (±$0.01)').toBeLessThanOrEqual(XLSX_ROW_TOLERANCE);
+  232 | 		expect(Math.abs(totalRow.desahucio - sums.desahucio), 'La fila Total de Desahucio debe igualar la suma de filas (±$0.01)').toBeLessThanOrEqual(XLSX_ROW_TOLERANCE);
+  233 | 		expect(Math.abs(totalRow.total - sums.total), 'La fila Total debe igualar la suma de filas (±$0.01)').toBeLessThanOrEqual(XLSX_ROW_TOLERANCE);
+  234 | 	});
+  235 | 
+  236 | 	await test.step('Aplicar el filtro Beneficio = Jubilación en pantalla', async () => {
+  237 | 		await pageObject.selectBeneficio(['Jubilación']);
+  238 | 		await pollReservaTotal(pageObject, kpis => kpis.desahucio === 0 && Math.abs(kpis.reservaTotal - kpis.jubilacionPatronal) <= KPI_SUM_TOLERANCE, 'Jubilación debe anular Desahucio en pantalla');
+  239 | 		const filtered = await pageObject.readKpis();
+  240 | 		expect(filtered.desahucio, 'Con sólo Jubilación, Desahucio debe ser $0').toBe(0);
+  241 | 	});
+  242 | 
+  243 | 	await test.step('Validar que el Excel respeta el filtro de Beneficio', async () => {
+  244 | 		const filteredDownload = await pageObject.downloadData();
+  245 | 		expect(filteredDownload.filename, 'Nombre de archivo de reservas filtrado').toMatch(/^proyeccion-reservas-.+\.xlsx$/i);
+  246 | 		const filteredXlsx = parseProyeccionReservasXlsx(filteredDownload.buffer);
+  247 | 		expect(filteredXlsx.sheetName, 'Hoja del Excel filtrado').toBe(XLSX_SHEET_NAME);
+  248 | 		expect(filteredXlsx.filtersNote, 'Nota de filtros del Excel filtrado').toBe(XLSX_FILTERS_NOTE_FILTERED);
+  249 | 		expect(filteredXlsx.rows.length, 'El Excel filtrado debe seguir trayendo una fila por colaborador').toBe(baseline.headcount);
+  250 | 		const sums = sumXlsxColumns(filteredXlsx);
+  251 | 		expect(sums.desahucio, 'La columna Desahucio debe sumar 0 con el filtro Jubilación').toBe(0);
+  252 | 		expect(Math.abs(sums.total - sums.jubilacionPatronal), 'El total del Excel debe igualar la suma de Jubilación (±$0.01)').toBeLessThanOrEqual(XLSX_ROW_TOLERANCE);
+  253 | 	});
+  254 | 
+  255 | 	await test.step('Confirmar que la descarga se mantiene en memoria', async () => {
+  256 | 		expect(Object.keys(download).sort(), 'La descarga no expone una ruta local ni persiste en el repo').toEqual(['buffer', 'filename', 'size']);
+  257 | 	});
+  258 | }
+  259 | 
+  260 | /** TC_PRV03 — filtro Año, reactividad y coherencia de la tarjeta de cobertura. */
+  261 | export async function verifyProyeccionReservasYearAndCoverageWorkflow(pageObject: ProyeccionReservasPage): Promise<void> {
+  262 | 	const baseline = await test.step('Capturar el estado por defecto', async () => {
+  263 | 		return {
+  264 | 			years: await pageObject.getYearOptions(),
+  265 | 			kpis: await pageObject.readKpis(),
+  266 | 			coverage: await pageObject.readCoverage(),
+  267 | 		};
+  268 | 	});
+  269 | 
+  270 | 	await test.step('Confirmar que el año por defecto es el primero', async () => {
+  271 | 		expect(await pageObject.getYearValue(), 'El año por defecto debe ser el primero del horizonte').toBe(baseline.years[0]);
+  272 | 		assertCoverageRange(baseline.coverage, 'Cobertura por defecto');
+  273 | 	});
+  274 | 
+  275 | 	const snapshots = [baseline.coverage];
+  276 | 	const yearTotals: { year: string; total: number }[] = [{ year: baseline.years[0] ?? '', total: baseline.kpis.reservaTotal }];
+  277 | 
+  278 | 	for (const index of [1, 2]) {
+  279 | 		const year = baseline.years[index];
+  280 | 		if (!year) continue;
+  281 | 
+  282 | 		await test.step(`Seleccionar el año ${year}`, async () => {
+  283 | 			const previousTotal = yearTotals[yearTotals.length - 1].total;
+  284 | 			await pageObject.selectYear(year);
+  285 | 			await pollReservaTotal(pageObject, kpis => kpis.reservaTotal !== previousTotal, 'Cambiar el año debe recalcular los KPI');
+  286 | 
+  287 | 			const amounts = await pageObject.getKpiAmountTexts();
+  288 | 			const kpis = await pageObject.readKpis();
+  289 | 			assertUsdFormat(amounts, `Año ${year}`);
+  290 | 			assertKpiInvariant(kpis, `Año ${year}`);
+  291 | 			yearTotals.push({ year, total: kpis.reservaTotal });
+  292 | 
+  293 | 			const serviceTimeSubtitle = await pageObject.getSectionSubtitle('serviceTime');
+  294 | 			const coverageSubtitle = await pageObject.getSectionSubtitle('coverage');
+  295 | 			expect(serviceTimeSubtitle, 'El subtítulo de la distribución debe declarar el año activo').toMatch(new RegExp(`31 de diciembre de ${year}`));
+  296 | 			expect(coverageSubtitle, 'El subtítulo de cobertura debe declarar el año activo').toMatch(new RegExp(`en ${year}`));
+  297 | 			await expect(pageObject.downloadButton, 'La descarga debe seguir disponible al cambiar de año').toBeEnabled();
+  298 | 
+  299 | 			const coverage = await pageObject.readCoverage();
+  300 | 			assertCoverageRange(coverage, `Año ${year}`);
+```

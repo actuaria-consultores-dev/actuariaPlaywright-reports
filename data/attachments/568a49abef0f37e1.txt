@@ -1,0 +1,243 @@
+🎭️ [JubilacionPatronal-Story] Empezando pre condicion de Jubilacion Patronal
+🔐 [JubilacionPatronal-Story] Iniciando sesion con usuario demo (de***@[OCULTO])
+🔐 [LoginPage] Iniciando sesión (de***@[OCULTO])
+✅ [LoginPage] Login completado
+✅ [JubilacionPatronal-Story] Login exitoso
+🔍 [JubilacionPatronal-Story] Verificando navegacion a dashboard
+✅ [JubilacionPatronal-Story] Navegacion exitosa a dashboard
+🎭️ [JubilacionPatronal-TC01] Empezando TC01
+
+======================================================================
+
+🎯 INICIANDO FLUJO JUBILACIÓN PATRONAL
+
+======================================================================
+
+
+======================================================================
+🎯 CONFIGURACIÓN DEL FLUJO
+======================================================================
+   • Tipo de Cálculo: pension-fondo
+   • Tipo de Remuneración: upload-file
+   • Documentos PDF: 2 obligatorios
+   • Saldo Contable: No
+   • Información de Rebates: No
+   • Presenta Reingreso: No
+   • Periodos de Reingreso: 0
+   • Política de Pago: fondo-global
+   • Bonificación Voluntaria: No
+   • Plan: plan-acta
+======================================================================
+
+
+📋 INFORMACIÓN DEL EX TRABAJADOR
+
+📋 [JubilacionPatronalWorkflow] Datos del Empleado
+{
+  "Cédula": "1721489951",
+  "Nombre": "Christian",
+  "Apellido": "Martinez",
+  "Género": "masculino"
+}
+
+📅 FECHAS
+
+📋 [JubilacionPatronalWorkflow] Configuración de Fechas
+{
+  "Año de Nacimiento": "1978",
+  "Año de Primer Ingreso": "1998",
+  "Año de Última Salida": "2024",
+  "Años de Antigüedad": 26
+}
+
+💰 INFORMACIÓN DE REMUNERACIÓN
+
+📋 [JubilacionPatronalWorkflow] Configuración de Remuneración
+{
+  "Método de Entrada": "upload-file",
+  "Valor del Salario": "no-especificado",
+  "Meses a Completar": 61,
+  "Conoce Último Cargo": "No",
+  "Conoce Rebates": "No"
+}
+
+======================================================================
+
+ℹ️  [JubilacionPatronalWorkflow] ══════════ MOCK "Enviar pedido" ══════════
+ℹ️  [JubilacionPatronalWorkflow] Contexto           : Fondo global - inicio del flujo (paso final = "Confirmar pedido")
+ℹ️  [JubilacionPatronalWorkflow] Env                : CONFIRMAR_PEDIDO_MOCK = (no definida)
+ℹ️  [JubilacionPatronalWorkflow] Lectura del env    : variable NO definida → por defecto el mock queda ACTIVADO
+ℹ️  [JubilacionPatronalWorkflow] Config del TC      : confirmarPedidoMock = { enabled: true, debugNetwork: false }
+ℹ️  [JubilacionPatronalWorkflow] Modo efectivo      : 🟢 MOCK ACTIVADO — los endpoints del paso final serán interceptados (el backend real NO se toca)
+✅ [JubilacionPatronalWorkflow] INTERCEPTARÁ: sí
+ℹ️  [JubilacionPatronalWorkflow] ═══════════════════════════════════════════
+
+📍 Paso 1: Creando nuevo ex trabajador
+
+
+📍 Paso 1: Navegando y creando ex trabajador
+✅ Step indicator "Paso 1 de 7" visible
+📊 [JubilacionPatronalWorkflow] Paso 1 visible
+✅ [JubilacionPatronalWorkflow] Ex trabajador creado
+📋 [JubilacionPatronalWorkflow] Empleado Registrado
+{
+  "Cédula": "1721489951",
+  "Nombre": "Christian",
+  "Apellido": "Martinez"
+}
+📁 [JubilacionPatronalWorkflow] Cargando archivo: ./tests/data/documents/cedula_template.pdf
+✅ [JubilacionPatronalWorkflow] Primer PDF cargado: ./tests/data/documents/cedula_template.pdf
+📁 [JubilacionPatronalWorkflow] Cargando archivo: ./tests/data/documents/sri_template.pdf
+✅ [JubilacionPatronalWorkflow] Segundo PDF cargado: ./tests/data/documents/sri_template.pdf
+
+📍 Paso 2: Configurando fechas del ex trabajador
+
+
+📍 Paso 2: Configurando fechas del colaborador
+✅ Step indicator "Paso 2 de 7" visible
+📊 [JubilacionPatronal-Step2] Paso 2 visible
+📋 [JubilacionPatronal-Step2] Fecha base del sistema
+{
+  "currentDay": "31",
+  "currentMonth": "12"
+}
+👆 [JubilacionPatronal-Step2] Seleccion masculino: Genero
+   📅 Buscando grupo de fecha: "Fecha de nacimiento *"
+   📅 ✅ Encontrados campos DD/MM/YYYY con getByLabel
+   ✅ Fecha completada: 31/12/1978
+👆 [JubilacionPatronal-Step2] Ingreso anio 1978: Fecha de nacimiento
+   📅 Buscando grupo de fecha: "Fecha de primer ingreso *"
+   📅 ✅ Encontrados campos DD/MM/YYYY con getByLabel
+   ✅ Fecha completada: 31/12/1998
+👆 [JubilacionPatronal-Step2] Ingreso anio 1998: Fecha de primer ingreso
+📊 [JubilacionPatronal-Step2] Sin errores de edad
+👆 [JubilacionPatronal-Step2] Seleccion No: Radio Reingreso
+   📅 Buscando grupo de fecha: "Fecha de última salida"
+   📅 ✅ Encontrados campos DD/MM/YYYY con getByLabel
+   ✅ Fecha completada: 31/12/2024
+👆 [JubilacionPatronal-Step2] Ingreso anio 2024: Fecha de ultima salida
+👆 [JubilacionPatronal-Step2] Commit de cambios de fecha: Formulario Paso 2
+📋 [JubilacionPatronal-Step2] Calculo de antiguedad
+{
+  "entryYear": "1998",
+  "exitYear": "2024",
+  "yearsEmployed": 26
+}
+👆 [JubilacionPatronal-Step2] Click para avanzar desde Paso 2: Boton Continuar
+✅ [JubilacionPatronal-Step2] Paso 2 avanzado correctamente
+✅ [JubilacionPatronalWorkflow] Paso 2 completado
+
+📍 Paso 3: Configurando remuneraciones
+
+
+📍 Paso 3: Configurando remuneraciones
+✅ Step indicator "Paso 3 de 7" visible
+📊 [JubilacionPatronal-Step3] Paso 3 visible
+👆 [JubilacionPatronal-Step3] Subir archivo: Metodo remuneracion
+ℹ️  [JubilacionPatronal-Step3] ✅ Sección de carga de remuneraciones cargada
+⚠️  [JubilacionPatronal-Step3] ⚠️ Timeout esperando red estable, continuando...
+ℹ️  [JubilacionPatronal-Step3] ⏳ Buffer de tiempo completado, intentando descargar...
+👆 [JubilacionPatronal-Step3] Iniciando descarga: Boton Descargar archivo
+✅ Botón "Descargar archivo" está visible
+🖱️ Haciendo clic en "Descargar archivo"...
+⏳ Esperando inicio de descarga...
+📄 Nombre del archivo descargado: plantilla.xlsx
+💾 Archivo guardado en: ./tests/data/download/plantilla.xlsx
+✅ [JubilacionPatronal-Step3] Archivo descargado exitosamente
+📊 [JubilacionPatronal-Step3] Validando contenido de Excel descargado
+📂 Archivo encontrado: ./tests/data/download/plantilla.xlsx
+🔍 Verificando contenido del archivo Excel...
+📊 Hojas encontradas: Aportaciones
+📝 Filas de datos encontradas: 12
+📋 Columnas encontradas: [ '2020', '2021', '2022', '2023', '2024', 'MES/AÑO' ]
+✅ Todas las columnas esperadas están presentes: MES/AÑO
+✅ Columna MES/AÑO encontrada
+📅 Contexto de validación: Mes actual 12/2026, Ventana de 60 meses desde 12/2021
+✅ Columnas de años encontradas: 2020, 2021, 2022, 2023, 2024
+✅ 12 meses encontrados en el archivo
+✅ Todos los 12 meses están presentes
+  ✅ ENERO/2020: VACÍO (fuera de ventana de datos)
+  ✅ ENERO/2021: VACÍO (fuera de ventana de datos)
+  ✅ ENERO/2022: VACÍO (dentro de ventana de 60 meses)
+  ✅ ENERO/2023: VACÍO (dentro de ventana de 60 meses)
+  ✅ ENERO/2024: VACÍO (dentro de ventana de 60 meses)
+  ✅ FEBRERO/2020: VACÍO (fuera de ventana de datos)
+  ✅ FEBRERO/2021: VACÍO (fuera de ventana de datos)
+  ✅ FEBRERO/2022: VACÍO (dentro de ventana de 60 meses)
+  ✅ FEBRERO/2023: VACÍO (dentro de ventana de 60 meses)
+  ✅ FEBRERO/2024: VACÍO (dentro de ventana de 60 meses)
+  ✅ MARZO/2020: VACÍO (fuera de ventana de datos)
+  ✅ MARZO/2021: VACÍO (fuera de ventana de datos)
+  ✅ MARZO/2022: VACÍO (dentro de ventana de 60 meses)
+  ✅ MARZO/2023: VACÍO (dentro de ventana de 60 meses)
+  ✅ MARZO/2024: VACÍO (dentro de ventana de 60 meses)
+  ✅ ABRIL/2020: VACÍO (fuera de ventana de datos)
+  ✅ ABRIL/2021: VACÍO (fuera de ventana de datos)
+  ✅ ABRIL/2022: VACÍO (dentro de ventana de 60 meses)
+  ✅ ABRIL/2023: VACÍO (dentro de ventana de 60 meses)
+  ✅ ABRIL/2024: VACÍO (dentro de ventana de 60 meses)
+  ✅ MAYO/2020: VACÍO (fuera de ventana de datos)
+  ✅ MAYO/2021: VACÍO (fuera de ventana de datos)
+  ✅ MAYO/2022: VACÍO (dentro de ventana de 60 meses)
+  ✅ MAYO/2023: VACÍO (dentro de ventana de 60 meses)
+  ✅ MAYO/2024: VACÍO (dentro de ventana de 60 meses)
+  ✅ JUNIO/2020: VACÍO (fuera de ventana de datos)
+  ✅ JUNIO/2021: VACÍO (fuera de ventana de datos)
+  ✅ JUNIO/2022: VACÍO (dentro de ventana de 60 meses)
+  ✅ JUNIO/2023: VACÍO (dentro de ventana de 60 meses)
+  ✅ JUNIO/2024: VACÍO (dentro de ventana de 60 meses)
+  ✅ JULIO/2020: VACÍO (fuera de ventana de datos)
+  ✅ JULIO/2021: VACÍO (fuera de ventana de datos)
+  ✅ JULIO/2022: VACÍO (dentro de ventana de 60 meses)
+  ✅ JULIO/2023: VACÍO (dentro de ventana de 60 meses)
+  ✅ JULIO/2024: VACÍO (dentro de ventana de 60 meses)
+  ✅ AGOSTO/2020: VACÍO (fuera de ventana de datos)
+  ✅ AGOSTO/2021: VACÍO (fuera de ventana de datos)
+  ✅ AGOSTO/2022: VACÍO (dentro de ventana de 60 meses)
+  ✅ AGOSTO/2023: VACÍO (dentro de ventana de 60 meses)
+  ✅ AGOSTO/2024: VACÍO (dentro de ventana de 60 meses)
+  ✅ SEPTIEMBRE/2020: VACÍO (fuera de ventana de datos)
+  ✅ SEPTIEMBRE/2021: VACÍO (fuera de ventana de datos)
+  ✅ SEPTIEMBRE/2022: VACÍO (dentro de ventana de 60 meses)
+  ✅ SEPTIEMBRE/2023: VACÍO (dentro de ventana de 60 meses)
+  ✅ SEPTIEMBRE/2024: VACÍO (dentro de ventana de 60 meses)
+  ✅ OCTUBRE/2020: VACÍO (fuera de ventana de datos)
+  ✅ OCTUBRE/2021: VACÍO (fuera de ventana de datos)
+  ✅ OCTUBRE/2022: VACÍO (dentro de ventana de 60 meses)
+  ✅ OCTUBRE/2023: VACÍO (dentro de ventana de 60 meses)
+  ✅ OCTUBRE/2024: VACÍO (dentro de ventana de 60 meses)
+  ✅ NOVIEMBRE/2020: VACÍO (fuera de ventana de datos)
+  ✅ NOVIEMBRE/2021: VACÍO (fuera de ventana de datos)
+  ✅ NOVIEMBRE/2022: VACÍO (dentro de ventana de 60 meses)
+  ✅ NOVIEMBRE/2023: VACÍO (dentro de ventana de 60 meses)
+  ✅ NOVIEMBRE/2024: VACÍO (dentro de ventana de 60 meses)
+  ✅ DICIEMBRE/2020: VACÍO (fuera de ventana de datos)
+  ✅ DICIEMBRE/2021: VACÍO (dentro de ventana de 60 meses)
+  ✅ DICIEMBRE/2022: VACÍO (dentro de ventana de 60 meses)
+  ✅ DICIEMBRE/2023: VACÍO (dentro de ventana de 60 meses)
+  ✅ DICIEMBRE/2024: VACÍO (dentro de ventana de 60 meses)
+✅ Estructura completa del archivo validada (formato tabla pivote de aportaciones)
+✅ Contenido del archivo verificado correctamente
+✅ [JubilacionPatronal-Step3] Contenido de Excel validado correctamente
+✅ [JubilacionPatronal-Step3] 🗑️ Archivo de plantilla eliminado: ./tests/data/download/plantilla.xlsx
+📋 [JubilacionPatronal-SalaryFile] Archivo de remuneración generado
+{
+  "archivo": "tests/data/download/generated/jubilacionPatronal-generated.xlsx",
+  "periodoGenerado": "DICIEMBRE 2019 - DICIEMBRE 2024",
+  "desplazamientoMeses": 0
+}
+📁 [JubilacionPatronal-Step3] Cargando archivo: tests/data/download/generated/jubilacionPatronal-generated.xlsx
+📊 [JubilacionPatronal-Step3] Archivo aceptado: esperando preguntas de confirmacion salarial
+
+===== POSIBLE CAUSA RAÍZ (console/red detectada en la página) =====
+  URL detectada: https://act-compass-stage-proj.firebaseapp.com/dashboard/actas/nueva-acta/AZxz5jCKkAD2KIHpMf9D
+  • CONSOLE ERROR → AxiosError$1 (×2)
+  • RED (4xx/5xx) → POST https://actuaria-plus-gateway-stage-xc998ok.uc.gateway.dev/actuafast/consultar_empleados_by_cedula → 404
+  • RED (4xx/5xx) → POST https://actuaria-plus-gateway-stage-xc998ok.uc.gateway.dev/actas/subir_plantilla → 400
+  • CONSOLE → AxiosError$1 (×2)
+  • CONSOLE → trackEvent navia_ofrecimiento {accion: ofrecido, motivo: errorRepetido}
+===================================================================
+
+ℹ️  2 non-blocking error(s) ignored by filter.
+
+📋 10 console message(s) logged to stderr

@@ -1,0 +1,13 @@
+🎭️ [Proyección nominal de beneficios Tests] Empezando precondición
+🔐 [Proyección nominal de beneficios Tests] Iniciando sesión (ch***@[OCULTO])
+🔐 [LoginPage] Iniciando sesión (ch***@[OCULTO])
+✅ [LoginPage] Login completado
+🔄 [Proyección nominal de beneficios Tests] Empresa activa "TC Test Company" - cambiando a CALCULLIS S.A. desde el menú del header
+📊 [Proyección nominal de beneficios Tests] Verificando empresa activa en el header: CALCULLIS S.A.
+✅ [Proyección nominal de beneficios Tests] Empresa activa verificada en el header
+✅ [Proyección nominal de beneficios Tests] Empresa activa: CALCULLIS S.A.
+tasa del estudio hoy: 5.2555% (montos 2027 atados a esa tasa; 2028 fijado en 5.7555%)
+
+ℹ️  7 non-blocking error(s) ignored by filter.
+
+📋 7 console message(s) logged to stderr

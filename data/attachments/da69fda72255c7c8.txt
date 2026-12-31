@@ -1,0 +1,19 @@
+🎭️ [Calculadora de escenarios Tests] Empezando precondición
+🔐 [Calculadora de escenarios Tests] Iniciando sesión (ch***@[OCULTO])
+🔐 [LoginPage] Iniciando sesión (ch***@[OCULTO])
+✅ [LoginPage] Login completado
+🔄 [Calculadora de escenarios Tests] Empresa activa "TC Test Company Plan Enterprise" - cambiando a CALCULLIS S.A. desde el menú del header
+📊 [Calculadora de escenarios Tests] Verificando empresa activa en el header: CALCULLIS S.A.
+✅ [Calculadora de escenarios Tests] Empresa activa verificada en el header
+✅ [Calculadora de escenarios Tests] Empresa activa: CALCULLIS S.A.
+
+===== POSIBLE CAUSA RAÍZ (console/red detectada en la página) =====
+  URL detectada: https://act-compass-stage-proj.firebaseapp.com/dashboard/pasivo-laboral/pagos/calculadora-escenarios
+  • CONSOLE ERROR → Error al obtener URL de Storage: FirebaseError: Firebase Storage: Object 'companies_logos/UA6nfxdRUdXbuuaXBa4B.png' does not exist. (storage/object-not-found) (×5)
+  • RED (4xx/5xx) → GET https://actuaria-plus-gateway-stage-xc998ok.uc.gateway.dev/empresas/analysis_data/1423456783001 → 404
+  • CONSOLE → Error al obtener URL de Storage: FirebaseError: Firebase Storage: Object 'companies_logos/UA6nfxdRUdXbuuaXBa4B.png' does not exist. (storage/object-not-found) (×5)
+===================================================================
+
+ℹ️  11 non-blocking error(s) ignored by filter.
+
+📋 10 console message(s) logged to stderr

@@ -1,0 +1,443 @@
+# Instructions
+
+- Following Playwright test failed.
+- Explain why, be concise, respect Playwright best practices.
+- Provide a snippet of code with the fix, if possible.
+
+# Test info
+
+- Name: specs/Simulador/calculadoraEscenarios.test.ts >> Calculadora de escenarios >> Calculadora | [HP] | TC_CE02: Verificar invariantes financieros y formato de los importes @daily
+- Location: tests/specs/Simulador/calculadoraEscenarios.test.ts:28:3
+
+# Error details
+
+```
+Error: expect(received).toBe(expected) // Object.is equality
+
+Expected: "5.2980%"
+Received: "5.29%"
+```
+
+# Page snapshot
+
+```yaml
+- generic [ref=f2e1]:
+  - generic [ref=f2e2]:
+    - generic [ref=f2e3]:
+      - button "Contraer menú" [expanded] [ref=f2e4] [cursor=pointer]
+      - complementary [ref=f2e6]:
+        - generic [ref=f2e7]:
+          - link "actuaria+, ir al inicio" [ref=f2e8] [cursor=pointer]:
+            - /url: /dashboard/portal/home
+            - img "actuaria+" [ref=f2e10]
+          - navigation "Menú principal" [ref=f2e11]:
+            - link "Inicio" [ref=f2e12] [cursor=pointer]:
+              - /url: /dashboard/portal/home
+            - generic [ref=f2e17]: Servicios
+            - link "Estudios actuariales" [ref=f2e19] [cursor=pointer]:
+              - /url: /dashboard/estudios/mis-estudios
+            - link "Impuestos diferidos" [ref=f2e24] [cursor=pointer]:
+              - /url: /dashboard/impuestos-diferidos/mis-informes-nic12
+            - link "Control tributario" [ref=f2e28] [cursor=pointer]:
+              - /url: /dashboard/control-tributario/resumen
+            - link "Simulador de beneficios" [ref=f2e33] [cursor=pointer]:
+              - /url: /dashboard/pasivo-laboral/simulador
+            - link "Benchmark salarial Beta" [ref=f2e38] [cursor=pointer]:
+              - /url: /dashboard/benchmark-salarial
+            - link "Análisis de competencia Beta" [ref=f2e41] [cursor=pointer]:
+              - /url: /dashboard/analisis-mercado
+            - link "Actas de jubilación" [ref=f2e46] [cursor=pointer]:
+              - /url: /dashboard/actas/mis-actas
+            - generic [ref=f2e52]: Gestión
+            - link "Nómina" [ref=f2e54] [cursor=pointer]:
+              - /url: /dashboard/nomina
+            - button "Mi cuenta" [ref=f2e59] [cursor=pointer]
+            - button "Pagos y cobros" [ref=f2e69] [cursor=pointer]
+            - button "Recursos" [ref=f2e76] [cursor=pointer]
+          - generic [ref=f2e84]:
+            - generic [ref=f2e85]:
+              - generic [ref=f2e86]: actuaria+ Stage · v 2.1.0
+              - generic [ref=f2e87]: soporteplus@actuaria.com
+            - link "WhatsApp" [ref=f2e88] [cursor=pointer]:
+              - /url: https://wa.me/593979133351/?text=Hola+Actuaria,+tengo+novedades+sobre+el+Portal+de+Clientes
+      - generic [ref=f2e92]:
+        - banner [ref=f2e93]:
+          - generic [ref=f2e94]:
+            - form "NavIA" [ref=f2e95]:
+              - button "Abrir el panel de NavIA" [ref=f2e96] [cursor=pointer]: NavIA
+              - textbox "Pregunta para NavIA" [ref=f2e103]:
+                - /placeholder: Pregunta a NavIA sobre tus provisiones, tus pedidos o tu plan…
+              - button "Preguntar a NavIA" [ref=f2e104] [cursor=pointer]
+            - button "Notificaciones, 114 sin leer" [ref=f2e108] [cursor=pointer]:
+              - generic [ref=f2e109]: 99+
+            - button "C CALCULLIS S.A. Plan Enterprise" [ref=f2e114] [cursor=pointer]:
+              - generic [ref=f2e115]: C
+              - generic [ref=f2e116]:
+                - paragraph [ref=f2e117]: CALCULLIS S.A.
+                - generic [ref=f2e118]: Plan Enterprise
+        - main [ref=f2e122]:
+          - generic [ref=f2e125]:
+            - generic [ref=f2e127]:
+              - heading "Simulador de beneficios post-empleo" [level=1] [ref=f2e128]
+              - paragraph [ref=f2e129]: Nómina activa al 31 de diciembre de 2026 · 1220 trabajadores activos
+            - paragraph [ref=f2e130]: CALCULIS S.A.
+            - tablist [ref=f2e134]:
+              - tab "Proyección nominal" [ref=f2e135] [cursor=pointer]
+              - tab "Calculadora de escenarios" [selected] [ref=f2e136] [cursor=pointer]
+              - tab "Proyección de reservas" [ref=f2e137] [cursor=pointer]
+            - region "Supuestos del escenario" [ref=f2e139]:
+              - generic [ref=f2e140]:
+                - group "A quién quieres simular" [ref=f2e142]:
+                  - button "Un trabajador" [pressed] [ref=f2e143] [cursor=pointer]
+                  - button "Por antigüedad" [ref=f2e144] [cursor=pointer]
+                  - button "Toda la nómina" [ref=f2e145] [cursor=pointer]
+                - button [ref=f2e146] [cursor=pointer]
+              - generic [ref=f2e150]:
+                - generic [ref=f2e152]:
+                  - generic [ref=f2e153]: Trabajador
+                  - generic [ref=f2e154]:
+                    - combobox "Trabajador" [ref=f2e155]: Abdon Genaro Cruz Alvarez, 1206170217
+                    - button "Open" [ref=f2e157] [cursor=pointer]
+                    - group
+                - generic [ref=f2e160]:
+                  - generic [ref=f2e161]: Sale al cumplir estos años de servicio
+                  - generic [ref=f2e162]:
+                    - generic [ref=f2e164]:
+                      - combobox "Cómo defines la salida" [ref=f2e165] [cursor=pointer]:
+                        - option "Por años" [selected]
+                        - option "Por fecha"
+                      - group
+                    - generic [ref=f2e166]:
+                      - button "−" [ref=f2e167] [cursor=pointer]
+                      - generic [ref=f2e169]:
+                        - textbox "Sale al cumplir estos años de servicio" [ref=f2e170]: "25"
+                        - group
+                      - button "+" [ref=f2e171] [cursor=pointer]
+                - generic [ref=f2e172]:
+                  - generic [ref=f2e173]: Remuneración base
+                  - generic [ref=f2e174]:
+                    - generic [ref=f2e176]:
+                      - combobox "Remuneración base" [ref=f2e177] [cursor=pointer]:
+                        - option "Del estudio" [selected]
+                        - option "Otra"
+                      - group
+                    - generic [ref=f2e179]:
+                      - textbox "Remuneración base del estudio" [ref=f2e180]: $875
+                      - group
+                - generic [ref=f2e181]:
+                  - generic [ref=f2e182]: Tasa pasiva
+                  - generic [ref=f2e183]:
+                    - textbox "Tasa pasiva referencial" [ref=f2e184]: "5.29"
+                    - generic [ref=f2e185]:
+                      - text: "%"
+                      - button "Volver a la tasa del estudio" [active] [ref=f2e186] [cursor=pointer]
+                    - group
+              - generic [ref=f2e189]:
+                - paragraph [ref=f2e190]: "Datos de tu estudio: edad 38 años · remuneración $875 · servicio para jubilación 17.52 años · servicio para desahucio 17 años"
+                - paragraph [ref=f2e191]: Si ya tiene más de 25 años de servicio, calculamos su salida al 31 de diciembre de 2026.
+            - generic [ref=f2e192]:
+              - generic [ref=f2e194]:
+                - generic [ref=f2e195]:
+                  - paragraph [ref=f2e197]: Jubilación patronal
+                  - paragraph [ref=f2e199]: $29,931
+                  - paragraph [ref=f2e200]: Fondo global · pensión de $117 al mes
+                - generic [ref=f2e201]:
+                  - paragraph [ref=f2e203]: Desahucio
+                  - paragraph [ref=f2e205]: $6,298
+                  - paragraph [ref=f2e206]: Con 24 años de servicio
+                - generic [ref=f2e207]:
+                  - paragraph [ref=f2e209]: Despido intempestivo
+                  - paragraph [ref=f2e211]: $26,241
+                  - paragraph [ref=f2e212]: Con 25 años de servicio, la fracción cuenta como año
+                - generic [ref=f2e213]:
+                  - paragraph [ref=f2e215]: Si sale por despido
+                  - paragraph [ref=f2e217]: $62,470
+                  - paragraph [ref=f2e218]: Jubilación patronal + desahucio + indemnización
+                - generic [ref=f2e219]:
+                  - paragraph [ref=f2e221]: Si renuncia
+                  - paragraph [ref=f2e223]: $36,229
+                  - paragraph [ref=f2e224]: Jubilación patronal + desahucio
+              - generic [ref=f2e225]:
+                - generic [ref=f2e226]:
+                  - generic [ref=f2e227]:
+                    - generic [ref=f2e228]:
+                      - heading "¿De qué se compone?" [level=2] [ref=f2e229]
+                      - paragraph [ref=f2e230]: Salida con 25 años de servicio
+                    - group [ref=f2e231]:
+                      - button "Despido" [pressed] [ref=f2e232] [cursor=pointer]
+                      - button "Renuncia" [ref=f2e233] [cursor=pointer]
+                  - generic [ref=f2e234]:
+                    - generic [ref=f2e235]:
+                      - generic:
+                        - generic: Despido
+                        - paragraph: $62.5K
+                    - list [ref=f2e237]:
+                      - listitem [ref=f2e238]:
+                        - generic [ref=f2e240]: Jubilación patronal
+                      - listitem [ref=f2e241]:
+                        - generic [ref=f2e243]: Desahucio
+                      - listitem [ref=f2e244]:
+                        - generic [ref=f2e246]: Despido intempestivo
+                - generic [ref=f2e247]:
+                  - heading "Detalle del cálculo" [level=2] [ref=f2e250]
+                  - generic [ref=f2e251]:
+                    - paragraph [ref=f2e253]: Fecha de salida
+                    - generic [ref=f2e254]: 22/06/2034
+                  - generic [ref=f2e255]:
+                    - paragraph [ref=f2e257]: Edad al salir
+                    - generic [ref=f2e258]: 45 años
+                  - generic [ref=f2e259]:
+                    - paragraph [ref=f2e261]: Tiempo de servicio al salir
+                    - generic [ref=f2e262]: 25.00 años
+                  - generic [ref=f2e263]:
+                    - paragraph [ref=f2e265]: Remuneración para jubilación al salir
+                    - generic [ref=f2e266]: $1,050
+                  - generic [ref=f2e267]:
+                    - paragraph [ref=f2e269]: Remuneración para desahucio al salir
+                    - generic [ref=f2e270]: $1,050
+                  - generic [ref=f2e271]:
+                    - paragraph [ref=f2e273]: Expectativa de vida
+                    - generic [ref=f2e274]: 26.44 años
+                  - generic [ref=f2e275]:
+                    - paragraph [ref=f2e277]: Pensiones estimadas de por vida (referencial)
+                    - generic [ref=f2e278]: $56,289
+                  - generic [ref=f2e279]:
+                    - paragraph [ref=f2e281]: Tasa pasiva referencial
+                    - generic [ref=f2e282]: 5.29%
+              - generic [ref=f2e283]:
+                - generic [ref=f2e285]:
+                  - heading "¿Qué pasa si cambia la tasa pasiva referencial?" [level=2] [ref=f2e286]
+                  - paragraph [ref=f2e287]: Tu fondo global con la tasa medio punto y un punto arriba y abajo
+                - generic [ref=f2e288]:
+                  - generic [ref=f2e289]:
+                    - generic "4.29%" [ref=f2e290]
+                    - generic [ref=f2e294]: $33.2K
+                  - generic [ref=f2e295]:
+                    - generic "4.79%" [ref=f2e296]
+                    - generic [ref=f2e300]: $31.5K
+                  - generic [ref=f2e301]:
+                    - generic "5.29% (tu escenario)" [ref=f2e302]
+                    - generic [ref=f2e306]: $29.9K
+                  - generic [ref=f2e307]:
+                    - generic "5.79%" [ref=f2e308]
+                    - generic [ref=f2e312]: $28.5K
+                  - generic [ref=f2e313]:
+                    - generic "6.29%" [ref=f2e314]
+                    - generic [ref=f2e318]: $27.2K
+            - generic [ref=f2e319]:
+              - generic [ref=f2e320]:
+                - heading "Tus escenarios" [level=2] [ref=f2e322]
+                - button "Descargar Excel" [disabled]
+              - paragraph [ref=f2e323]: Aún no agregas escenarios. Configura uno y presiona «Agregar escenario».
+            - alert [ref=f2e324]:
+              - generic [ref=f2e328]: "Estos valores son referenciales y para uso interno de tu empresa. No son cálculos finales ni tienen validez legal: para una liquidación o un acta de jubilación patronal necesitas el cálculo oficial de Actuaria."
+    - status [ref=f2e329]
+  - tooltip "Volver a la tasa del estudio (5.26%)" [ref=f2e330]
+```
+
+# Test source
+
+```ts
+  127 | 	await test.step('Abrir Calculadora de escenarios', async () => {
+  128 | 		await calculadoraPage.navigate();
+  129 | 		await expect(calculadoraPage.heading).toBeVisible();
+  130 | 		await expect(calculadoraPage.tab).toHaveAttribute('aria-selected', 'true');
+  131 | 	});
+  132 | }
+  133 | 
+  134 | async function saveScenarioWorkbook(download: Download): Promise<{ path: string; dir: string }> {
+  135 | 	const dir = mkdtempSync(join(tmpdir(), 'calculadora-escenarios-'));
+  136 | 	const filePath = join(dir, download.suggestedFilename() || SCENARIO_XLSX_FILENAME);
+  137 | 	await download.saveAs(filePath);
+  138 | 	return { path: filePath, dir };
+  139 | }
+  140 | 
+  141 | /** Devuelve las filas de una hoja como matriz, con celdas vacías normalizadas a ''. */
+  142 | function readSheetRows(workbook: XLSX.WorkBook, sheetName: string): string[][] {
+  143 | 	const sheet = workbook.Sheets[sheetName];
+  144 | 	if (!sheet) throw new Error(`[Calculadora] La hoja "${sheetName}" no existe en el Excel descargado. Hojas: ${workbook.SheetNames.join(', ')}`);
+  145 | 	return XLSX.utils.sheet_to_json<unknown[]>(sheet, { header: 1, raw: true, defval: '' }).map(row => row.map(cell => String(cell ?? '').trim()));
+  146 | }
+  147 | 
+  148 | /** Índice de la fila de encabezados que coincide exactamente con el arreglo esperado. */
+  149 | function findHeaderRow(rows: string[][], expectedHeaders: readonly string[]): number {
+  150 | 	return rows.findIndex(row => row.length >= expectedHeaders.length && expectedHeaders.every((header, index) => row[index] === header));
+  151 | }
+  152 | 
+  153 | export async function verifyCalculadoraDefaultViewWorkflow(calculadoraPage: CalculadoraEscenariosPage): Promise<void> {
+  154 | 	await open(calculadoraPage);
+  155 | 
+  156 | 	await test.step('Validar contexto, modos e inputs por defecto', async () => {
+  157 | 		expect(calculadoraPage.page.url()).toContain('/calculadora-escenarios');
+  158 | 		// El nombre de la empresa vive en su propio párrafo desde el build
+  159 | 		// 2026-12-03; el subtítulo sólo trae el corte y la nómina.
+  160 | 		// La empresa conserva la errata histórica ("CALCULIS" con una L).
+  161 | 		expect(await calculadoraPage.getCompanySubtitleText()).toMatch(/CALCUL+IS S\.A\./i);
+  162 | 		expect(await calculadoraPage.getSubtitleText()).toContain(`${CALCULADORA_ACTIVE_PAYROLL} trabajadores activos`);
+  163 | 		expect(await calculadoraPage.getSelectedCollaborator()).not.toBe('');
+  164 | 		await expect(calculadoraPage.page.getByRole('button', { name: 'Un trabajador', exact: true })).toHaveAttribute('aria-pressed', 'true');
+  165 | 		await expect(calculadoraPage.page.getByRole('combobox', { name: 'Cómo defines la salida' })).toHaveValue('tiempoServicio');
+  166 | 		await expect(calculadoraPage.page.getByRole('combobox', { name: 'Remuneración base' })).toHaveValue('estudio');
+  167 | 		expect(await calculadoraPage.getYears()).toBe('25');
+  168 | 		const studyRate = await calculadoraPage.getStudyRate();
+  169 | 		expect(studyRate, 'No se capturó tasaPasivaEstudio del endpoint /estudio').not.toBeNull();
+  170 | 		const expectedRate = ((studyRate as number) * 100).toFixed(4);
+  171 | 		const displayedRate = await calculadoraPage.getRate();
+  172 | 		expect(displayedRate, `tasa por defecto: el estudio dice ${expectedRate}%, la pantalla muestra ${displayedRate}%`).toBe(expectedRate);
+  173 | 	});
+  174 | 
+  175 | 	await test.step('Validar los cinco KPIs y el detalle del cálculo', async () => {
+  176 | 		await calculadoraPage.setRate(BASELINE_RATE);
+  177 | 		const kpis = await waitForKpis(calculadoraPage, DEFAULT_KPIS);
+  178 | 		expectFinancialInvariants(kpis);
+  179 | 		const cards = await calculadoraPage.getKpiCardTexts();
+  180 | 		expect(cards[0]).toContain('Fondo global');
+  181 | 		expect(cards[1]).toContain(`${DEFAULT_COLLABORATOR_DESAHUCIO_YEARS} años de servicio`);
+  182 | 		expect(cards[2]).toContain(`${DEFAULT_COLLABORATOR_DESPIDO_YEARS} años de servicio`);
+  183 | 		expect(cards[3]).toContain('Jubilación patronal + desahucio + indemnización');
+  184 | 		expect(cards[4]).toContain('Jubilación patronal + desahucio');
+  185 | 
+  186 | 		const detail = await calculadoraPage.getDetailText();
+  187 | 		expect(detail).toContain(DEFAULT_DETAIL.fechaSalida);
+  188 | 		expect(detail).toContain(DEFAULT_DETAIL.edadAlSalir);
+  189 | 		expect(detail).toContain(DEFAULT_DETAIL.tiempoServicioAlSalir);
+  190 | 		expect(detail).toContain(DEFAULT_DETAIL.remuneracionJubilacion);
+  191 | 		expect(detail).toContain(DEFAULT_DETAIL.remuneracionDesahucio);
+  192 | 		expect(detail).toContain(DEFAULT_DETAIL.expectativaVida);
+  193 | 		expect(detail).toContain(DEFAULT_DETAIL.pensionesEstimadas);
+  194 | 		expect(detail).toContain(DEFAULT_DETAIL.tasaPasiva);
+  195 | 	});
+  196 | 
+  197 | 	await test.step('Validar composición por defecto y aviso legal', async () => {
+  198 | 		await expect(calculadoraPage.page.locator('body')).toContainText(CALCULADORA_DISCLAIMER);
+  199 | 		await expect(calculadoraPage.page.getByRole('button', { name: 'Despido', exact: true })).toHaveAttribute('aria-pressed', 'true');
+  200 | 		expect(await calculadoraPage.getCompositionValue()).toMatch(/\$62\.4K/);
+  201 | 		expect(await calculadoraPage.getCompositionText()).toMatch(/Salida con .* años de servicio/);
+  202 | 	});
+  203 | }
+  204 | 
+  205 | export async function verifyCalculadoraFinancialInvariantsWorkflow(calculadoraPage: CalculadoraEscenariosPage): Promise<void> {
+  206 | 	await open(calculadoraPage);
+  207 | 	await calculadoraPage.setRate(BASELINE_RATE);
+  208 | 
+  209 | 	await test.step('Verificar importes positivos y sumas de la salida', async () => {
+  210 | 		const kpis = await waitForKpis(calculadoraPage, DEFAULT_KPIS);
+  211 | 		expectFinancialInvariants(kpis);
+  212 | 		for (const [label, value] of Object.entries(kpis)) {
+  213 | 			expect(Number.isFinite(value), `${label} debe ser numérico`).toBe(true);
+  214 | 			expect(value, `${label} no puede ser negativo`).toBeGreaterThanOrEqual(0);
+  215 | 		}
+  216 | 		const texts = await calculadoraPage.getKpiTexts();
+  217 | 		expect(texts.join(' ')).not.toMatch(/NaN|Infinity|undefined/);
+  218 | 	});
+  219 | 
+  220 | 	await test.step('Verificar que el detalle usa las remuneraciones del estudio', async () => {
+  221 | 		const detail = await calculadoraPage.readDetail();
+  222 | 		expect(detail.fechaSalida).toBe(DEFAULT_DETAIL.fechaSalida);
+  223 | 		expect(detail.edadAlSalir).toBe(DEFAULT_DETAIL.edadAlSalir);
+  224 | 		expect(detail.tiempoServicioAlSalir).toBe(DEFAULT_DETAIL.tiempoServicioAlSalir);
+  225 | 		expect(detail.remuneracionJubilacion).toBe(DEFAULT_DETAIL.remuneracionJubilacion);
+  226 | 		expect(detail.remuneracionDesahucio).toBe(DEFAULT_DETAIL.remuneracionDesahucio);
+> 227 | 		expect(detail.tasaPasiva).toBe(DEFAULT_DETAIL.tasaPasiva);
+      |                             ^ Error: expect(received).toBe(expected) // Object.is equality
+  228 | 	});
+  229 | }
+  230 | 
+  231 | export async function verifyCalculadoraYearsWorkflow(calculadoraPage: CalculadoraEscenariosPage): Promise<void> {
+  232 | 	await open(calculadoraPage);
+  233 | 	await calculadoraPage.setRate(BASELINE_RATE);
+  234 | 
+  235 | 	await test.step('25 años solicitados se ajustan al tiempo de servicio actual', async () => {
+  236 | 		const initial = await waitForKpis(calculadoraPage, DEFAULT_KPIS);
+  237 | 		expect(initial.jubilacionPatronal).toBe(DEFAULT_KPIS.jubilacionPatronal);
+  238 | 		expect(await calculadoraPage.getYears()).toBe('25');
+  239 | 	});
+  240 | 
+  241 | 	await test.step('30 años de servicio recalculan el fondo y las prestaciones', async () => {
+  242 | 		await calculadoraPage.setYears(30);
+  243 | 		const kpis = await waitForKpis(calculadoraPage, YEARS_30_KPIS);
+  244 | 		expectFinancialInvariants(kpis);
+  245 | 		expect(kpis.jubilacionPatronal).toBeGreaterThan(DEFAULT_KPIS.jubilacionPatronal);
+  246 | 		expect(kpis.desahucio).toBeGreaterThan(DEFAULT_KPIS.desahucio);
+  247 | 		await expect(calculadoraPage.page.getByText(/Si ya tiene más de 30 años de servicio/).first()).toBeVisible();
+  248 | 	});
+  249 | 
+  250 | 	await test.step('60 años de servicio recalculan sin desbordar la UI', async () => {
+  251 | 		await calculadoraPage.setYears(60);
+  252 | 		const kpis = await waitForKpis(calculadoraPage, YEARS_60_KPIS);
+  253 | 		expectFinancialInvariants(kpis);
+  254 | 		expect(kpis.jubilacionPatronal).toBeGreaterThan(YEARS_30_KPIS.jubilacionPatronal);
+  255 | 		await expect(calculadoraPage.page.getByText(/Si ya tiene más de 60 años de servicio/).first()).toBeVisible();
+  256 | 	});
+  257 | 
+  258 | 	await test.step('Volver a 25 años restaura el estado base', async () => {
+  259 | 		await calculadoraPage.setYears(25);
+  260 | 		await waitForKpis(calculadoraPage, DEFAULT_KPIS);
+  261 | 	});
+  262 | }
+  263 | 
+  264 | export async function verifyCalculadoraDateWorkflow(calculadoraPage: CalculadoraEscenariosPage): Promise<void> {
+  265 | 	await open(calculadoraPage);
+  266 | 	await calculadoraPage.setRate(BASELINE_RATE);
+  267 | 
+  268 | 	await test.step('La salida por fecha usa 31/12/2027 por defecto', async () => {
+  269 | 		await calculadoraPage.selectExitMode('Por fecha');
+  270 | 		expect(await calculadoraPage.getDate()).toBe('2027-12-31');
+  271 | 		const kpis = await waitForKpis(calculadoraPage, DATE_2027_KPIS);
+  272 | 		const detail = await calculadoraPage.readDetail();
+  273 | 		expectDateFinancialInvariants(kpis, Number.parseFloat(detail.tiempoServicioAlSalir));
+  274 | 		expect(await calculadoraPage.getDetailText()).toContain('31/12/2027');
+  275 | 	});
+  276 | 
+  277 | 	await test.step('Cambiar la fecha a 2030 recalcula los beneficios', async () => {
+  278 | 		await calculadoraPage.setDate('2030-12-31');
+  279 | 		const kpis = await waitForKpis(calculadoraPage, DATE_2030_KPIS);
+  280 | 		const detail = await calculadoraPage.readDetail();
+  281 | 		expectDateFinancialInvariants(kpis, Number.parseFloat(detail.tiempoServicioAlSalir));
+  282 | 		expect(await calculadoraPage.getDate()).toBe('2030-12-31');
+  283 | 		expect(await calculadoraPage.getDetailText()).toContain('31/12/2030');
+  284 | 		expect(kpis.jubilacionPatronal).toBeGreaterThan(DATE_2027_KPIS.jubilacionPatronal);
+  285 | 	});
+  286 | 
+  287 | 	await test.step('Volver a años de servicio restaura el estado base', async () => {
+  288 | 		await calculadoraPage.selectExitMode('Por años');
+  289 | 		await waitForKpis(calculadoraPage, DEFAULT_KPIS);
+  290 | 		expect(await calculadoraPage.getYears()).toBe('25');
+  291 | 	});
+  292 | }
+  293 | 
+  294 | export async function verifyCalculadoraSeniorityWorkflow(calculadoraPage: CalculadoraEscenariosPage): Promise<void> {
+  295 | 	await open(calculadoraPage);
+  296 | 	await calculadoraPage.setRate(BASELINE_RATE);
+  297 | 
+  298 | 	await test.step('Rango 20–25 agrega 149 trabajadores', async () => {
+  299 | 		await calculadoraPage.selectMode('Por antigüedad');
+  300 | 		const kpis = await waitForKpis(calculadoraPage, SENIORITY_20_25_KPIS);
+  301 | 		expectFinancialInvariants(kpis);
+  302 | 		const cards = await calculadoraPage.getKpiCardTexts();
+  303 | 		expect(cards[0]).toContain(`${SENIORITY_20_25_COUNT} trabajadores`);
+  304 | 		expect(cards[1]).toContain(`${SENIORITY_20_25_COUNT} trabajadores`);
+  305 | 		expect(await calculadoraPage.getSeniorityRange()).toEqual({ desde: '20', hasta: '25' });
+  306 | 	});
+  307 | 
+  308 | 	await test.step('Rango 20–24 reduce el agregado a 120 trabajadores', async () => {
+  309 | 		await calculadoraPage.setSeniorityRange(20, 24);
+  310 | 		const kpis = await waitForKpis(calculadoraPage, SENIORITY_20_24_KPIS);
+  311 | 		expectFinancialInvariants(kpis);
+  312 | 		expect(kpis.jubilacionPatronal).toBeLessThan(SENIORITY_20_25_KPIS.jubilacionPatronal);
+  313 | 		expect(kpis.desahucio).toBeLessThan(SENIORITY_20_25_KPIS.desahucio);
+  314 | 		const cards = await calculadoraPage.getKpiCardTexts();
+  315 | 		expect(cards[0]).toContain(`${SENIORITY_20_24_COUNT} trabajadores`);
+  316 | 	});
+  317 | 
+  318 | 	await test.step('Volver a un trabajador restaura el estado base', async () => {
+  319 | 		await calculadoraPage.selectMode('Un trabajador');
+  320 | 		await waitForKpis(calculadoraPage, DEFAULT_KPIS);
+  321 | 	});
+  322 | }
+  323 | 
+  324 | export async function verifyCalculadoraWholePayrollWorkflow(calculadoraPage: CalculadoraEscenariosPage): Promise<void> {
+  325 | 	await open(calculadoraPage);
+  326 | 	await calculadoraPage.setRate(BASELINE_RATE);
+  327 | 
+```

@@ -1,0 +1,497 @@
+# Instructions
+
+- Following Playwright test failed.
+- Explain why, be concise, respect Playwright best practices.
+- Provide a snippet of code with the fix, if possible.
+
+# Test info
+
+- Name: specs/Simulador/calculadoraEscenarios.test.ts >> Calculadora de escenarios >> Calculadora | [HP] | TC_CE09: Verificar escenarios, descarga Excel y limpieza @daily
+- Location: tests/specs/Simulador/calculadoraEscenarios.test.ts:56:3
+
+# Error details
+
+```
+Error: expect(received).toMatchObject(expected)
+
+- Expected  - 4
++ Received  + 4
+
+  Object {
+    "desahucio": "$6,298",
+-   "despido": "$62,446",
++   "despido": "$62,470",
+    "despidoIntempestivo": "$26,241",
+    "escenario": "25 años",
+-   "jubilacion": "$29,908",
++   "jubilacion": "$29,931",
+    "remuneracion": "$1,050",
+-   "renuncia": "$36,206",
+-   "tasa": "5.2980%",
++   "renuncia": "$36,229",
++   "tasa": "5.29%",
+  }
+```
+
+# Page snapshot
+
+```yaml
+- generic [ref=f2e2]:
+  - generic [ref=f2e3]:
+    - button "Contraer menú" [expanded] [ref=f2e4] [cursor=pointer]
+    - complementary [ref=f2e6]:
+      - generic [ref=f2e7]:
+        - link "actuaria+, ir al inicio" [ref=f2e8] [cursor=pointer]:
+          - /url: /dashboard/portal/home
+          - img "actuaria+" [ref=f2e10]
+        - navigation "Menú principal" [ref=f2e11]:
+          - link "Inicio" [ref=f2e12] [cursor=pointer]:
+            - /url: /dashboard/portal/home
+          - generic [ref=f2e17]: Servicios
+          - link "Estudios actuariales" [ref=f2e19] [cursor=pointer]:
+            - /url: /dashboard/estudios/mis-estudios
+          - link "Impuestos diferidos" [ref=f2e24] [cursor=pointer]:
+            - /url: /dashboard/impuestos-diferidos/mis-informes-nic12
+          - link "Control tributario" [ref=f2e28] [cursor=pointer]:
+            - /url: /dashboard/control-tributario/resumen
+          - link "Simulador de beneficios" [ref=f2e33] [cursor=pointer]:
+            - /url: /dashboard/pasivo-laboral/simulador
+          - link "Benchmark salarial Beta" [ref=f2e38] [cursor=pointer]:
+            - /url: /dashboard/benchmark-salarial
+          - link "Análisis de competencia Beta" [ref=f2e41] [cursor=pointer]:
+            - /url: /dashboard/analisis-mercado
+          - link "Actas de jubilación" [ref=f2e46] [cursor=pointer]:
+            - /url: /dashboard/actas/mis-actas
+          - generic [ref=f2e52]: Gestión
+          - link "Nómina" [ref=f2e54] [cursor=pointer]:
+            - /url: /dashboard/nomina
+          - button "Mi cuenta" [ref=f2e59] [cursor=pointer]
+          - button "Pagos y cobros" [ref=f2e69] [cursor=pointer]
+          - button "Recursos" [ref=f2e76] [cursor=pointer]
+        - generic [ref=f2e84]:
+          - generic [ref=f2e85]:
+            - generic [ref=f2e86]: actuaria+ Stage · v 2.1.0
+            - generic [ref=f2e87]: soporteplus@actuaria.com
+          - link "WhatsApp" [ref=f2e88] [cursor=pointer]:
+            - /url: https://wa.me/593979133351/?text=Hola+Actuaria,+tengo+novedades+sobre+el+Portal+de+Clientes
+    - generic [ref=f2e92]:
+      - banner [ref=f2e93]:
+        - generic [ref=f2e94]:
+          - form "NavIA" [ref=f2e95]:
+            - button "Abrir el panel de NavIA" [ref=f2e96] [cursor=pointer]: NavIA
+            - textbox "Pregunta para NavIA" [ref=f2e103]:
+              - /placeholder: Pregunta a NavIA sobre tus provisiones, tus pedidos o tu plan…
+            - button "Preguntar a NavIA" [ref=f2e104] [cursor=pointer]
+          - button "Notificaciones, 114 sin leer" [ref=f2e108] [cursor=pointer]:
+            - generic [ref=f2e109]: 99+
+          - button "C CALCULLIS S.A. Plan Enterprise" [ref=f2e114] [cursor=pointer]:
+            - generic [ref=f2e115]: C
+            - generic [ref=f2e116]:
+              - paragraph [ref=f2e117]: CALCULLIS S.A.
+              - generic [ref=f2e118]: Plan Enterprise
+      - main [ref=f2e122]:
+        - generic [ref=f2e125]:
+          - generic [ref=f2e127]:
+            - heading "Simulador de beneficios post-empleo" [level=1] [ref=f2e128]
+            - paragraph [ref=f2e129]: Nómina activa al 31 de diciembre de 2026 · 1220 trabajadores activos
+          - paragraph [ref=f2e130]: CALCULIS S.A.
+          - tablist [ref=f2e134]:
+            - tab "Proyección nominal" [ref=f2e135] [cursor=pointer]
+            - tab "Calculadora de escenarios" [selected] [ref=f2e136] [cursor=pointer]
+            - tab "Proyección de reservas" [ref=f2e137] [cursor=pointer]
+          - region "Supuestos del escenario" [ref=f2e139]:
+            - generic [ref=f2e140]:
+              - group "A quién quieres simular" [ref=f2e142]:
+                - button "Un trabajador" [pressed] [ref=f2e143] [cursor=pointer]
+                - button "Por antigüedad" [ref=f2e144] [cursor=pointer]
+                - button "Toda la nómina" [ref=f2e145] [cursor=pointer]
+              - button [active] [ref=f2e146] [cursor=pointer]
+            - generic [ref=f2e150]:
+              - generic [ref=f2e152]:
+                - generic [ref=f2e153]: Trabajador
+                - generic [ref=f2e154]:
+                  - combobox "Trabajador" [ref=f2e155]: Abdon Genaro Cruz Alvarez, 1206170217
+                  - button "Open" [ref=f2e157] [cursor=pointer]
+                  - group
+              - generic [ref=f2e160]:
+                - generic [ref=f2e161]: Sale al cumplir estos años de servicio
+                - generic [ref=f2e162]:
+                  - generic [ref=f2e164]:
+                    - combobox "Cómo defines la salida" [ref=f2e165] [cursor=pointer]:
+                      - option "Por años" [selected]
+                      - option "Por fecha"
+                    - group
+                  - generic [ref=f2e166]:
+                    - button "−" [ref=f2e167] [cursor=pointer]
+                    - generic [ref=f2e169]:
+                      - textbox "Sale al cumplir estos años de servicio" [ref=f2e170]: "25"
+                      - group
+                    - button "+" [ref=f2e171] [cursor=pointer]
+              - generic [ref=f2e172]:
+                - generic [ref=f2e173]: Remuneración base
+                - generic [ref=f2e174]:
+                  - generic [ref=f2e176]:
+                    - combobox "Remuneración base" [ref=f2e177] [cursor=pointer]:
+                      - option "Del estudio" [selected]
+                      - option "Otra"
+                    - group
+                  - generic [ref=f2e179]:
+                    - textbox "Remuneración base del estudio" [ref=f2e180]: $875
+                    - group
+              - generic [ref=f2e181]:
+                - generic [ref=f2e182]: Tasa pasiva
+                - generic [ref=f2e183]:
+                  - textbox "Tasa pasiva referencial" [ref=f2e184]: "5.29"
+                  - generic [ref=f2e185]:
+                    - text: "%"
+                    - button "Volver a la tasa del estudio" [ref=f2e186] [cursor=pointer]
+                  - group
+            - generic [ref=f2e189]:
+              - paragraph [ref=f2e190]: "Datos de tu estudio: edad 38 años · remuneración $875 · servicio para jubilación 17.52 años · servicio para desahucio 17 años"
+              - paragraph [ref=f2e191]: Si ya tiene más de 25 años de servicio, calculamos su salida al 31 de diciembre de 2026.
+          - generic [ref=f2e192]:
+            - generic [ref=f2e194]:
+              - generic [ref=f2e195]:
+                - paragraph [ref=f2e197]: Jubilación patronal
+                - paragraph [ref=f2e199]: $29,931
+                - paragraph [ref=f2e200]: Fondo global · pensión de $117 al mes
+              - generic [ref=f2e201]:
+                - paragraph [ref=f2e203]: Desahucio
+                - paragraph [ref=f2e205]: $6,298
+                - paragraph [ref=f2e206]: Con 24 años de servicio
+              - generic [ref=f2e207]:
+                - paragraph [ref=f2e209]: Despido intempestivo
+                - paragraph [ref=f2e211]: $26,241
+                - paragraph [ref=f2e212]: Con 25 años de servicio, la fracción cuenta como año
+              - generic [ref=f2e213]:
+                - paragraph [ref=f2e215]: Si sale por despido
+                - paragraph [ref=f2e217]: $62,470
+                - paragraph [ref=f2e218]: Jubilación patronal + desahucio + indemnización
+              - generic [ref=f2e219]:
+                - paragraph [ref=f2e221]: Si renuncia
+                - paragraph [ref=f2e223]: $36,229
+                - paragraph [ref=f2e224]: Jubilación patronal + desahucio
+            - generic [ref=f2e225]:
+              - generic [ref=f2e226]:
+                - generic [ref=f2e227]:
+                  - generic [ref=f2e228]:
+                    - heading "¿De qué se compone?" [level=2] [ref=f2e229]
+                    - paragraph [ref=f2e230]: Salida con 25 años de servicio
+                  - group [ref=f2e231]:
+                    - button "Despido" [pressed] [ref=f2e232] [cursor=pointer]
+                    - button "Renuncia" [ref=f2e233] [cursor=pointer]
+                - generic [ref=f2e234]:
+                  - generic [ref=f2e235]:
+                    - generic:
+                      - generic: Despido
+                      - paragraph: $62.5K
+                  - list [ref=f2e237]:
+                    - listitem [ref=f2e238]:
+                      - generic [ref=f2e240]: Jubilación patronal
+                    - listitem [ref=f2e241]:
+                      - generic [ref=f2e243]: Desahucio
+                    - listitem [ref=f2e244]:
+                      - generic [ref=f2e246]: Despido intempestivo
+              - generic [ref=f2e247]:
+                - heading "Detalle del cálculo" [level=2] [ref=f2e250]
+                - generic [ref=f2e251]:
+                  - paragraph [ref=f2e253]: Fecha de salida
+                  - generic [ref=f2e254]: 22/06/2034
+                - generic [ref=f2e255]:
+                  - paragraph [ref=f2e257]: Edad al salir
+                  - generic [ref=f2e258]: 45 años
+                - generic [ref=f2e259]:
+                  - paragraph [ref=f2e261]: Tiempo de servicio al salir
+                  - generic [ref=f2e262]: 25.00 años
+                - generic [ref=f2e263]:
+                  - paragraph [ref=f2e265]: Remuneración para jubilación al salir
+                  - generic [ref=f2e266]: $1,050
+                - generic [ref=f2e267]:
+                  - paragraph [ref=f2e269]: Remuneración para desahucio al salir
+                  - generic [ref=f2e270]: $1,050
+                - generic [ref=f2e271]:
+                  - paragraph [ref=f2e273]: Expectativa de vida
+                  - generic [ref=f2e274]: 26.44 años
+                - generic [ref=f2e275]:
+                  - paragraph [ref=f2e277]: Pensiones estimadas de por vida (referencial)
+                  - generic [ref=f2e278]: $56,289
+                - generic [ref=f2e279]:
+                  - paragraph [ref=f2e281]: Tasa pasiva referencial
+                  - generic [ref=f2e282]: 5.29%
+            - generic [ref=f2e283]:
+              - generic [ref=f2e285]:
+                - heading "¿Qué pasa si cambia la tasa pasiva referencial?" [level=2] [ref=f2e286]
+                - paragraph [ref=f2e287]: Tu fondo global con la tasa medio punto y un punto arriba y abajo
+              - generic [ref=f2e288]:
+                - generic [ref=f2e289]:
+                  - generic "4.29%" [ref=f2e290]
+                  - generic [ref=f2e294]: $33.2K
+                - generic [ref=f2e295]:
+                  - generic "4.79%" [ref=f2e296]
+                  - generic [ref=f2e300]: $31.5K
+                - generic [ref=f2e301]:
+                  - generic "5.29% (tu escenario)" [ref=f2e302]
+                  - generic [ref=f2e306]: $29.9K
+                - generic [ref=f2e307]:
+                  - generic "5.79%" [ref=f2e308]
+                  - generic [ref=f2e312]: $28.5K
+                - generic [ref=f2e313]:
+                  - generic "6.29%" [ref=f2e314]
+                  - generic [ref=f2e318]: $27.2K
+          - generic [ref=f2e319]:
+            - generic [ref=f2e320]:
+              - generic [ref=f2e321]:
+                - heading "Tus escenarios" [level=2] [ref=f2e322]
+                - paragraph [ref=f2e323]: 1 valoración · 1 hoja en el anexo
+              - button [ref=f2e324] [cursor=pointer]
+            - table [ref=f2e329]:
+              - rowgroup [ref=f2e330]:
+                - row [ref=f2e331]:
+                  - columnheader "Hoja" [ref=f2e332]
+                  - columnheader "Escenario" [ref=f2e333]
+                  - columnheader "Trabajador" [ref=f2e334]
+                  - columnheader "Tasa" [ref=f2e335]
+                  - columnheader "Remuneración" [ref=f2e336]
+                  - columnheader "Jubilación" [ref=f2e337]
+                  - columnheader "Desahucio" [ref=f2e338]
+                  - columnheader "Despido intempestivo" [ref=f2e339]
+                  - columnheader "Despido" [ref=f2e340]
+                  - columnheader "Renuncia" [ref=f2e341]
+                  - columnheader [ref=f2e342]:
+                    - button "Quitar todos los escenarios" [ref=f2e343] [cursor=pointer]
+              - rowgroup [ref=f2e346]:
+                - row [ref=f2e347]:
+                  - cell "1" [ref=f2e348]
+                  - cell "25 años" [ref=f2e349]
+                  - cell [ref=f2e350]:
+                    - paragraph [ref=f2e351]: Abdon Genaro Cruz Alvarez
+                  - cell "5.29%" [ref=f2e352]
+                  - cell "$1,050" [ref=f2e353]
+                  - cell "$29,931" [ref=f2e354]
+                  - cell "$6,298" [ref=f2e355]
+                  - cell "$26,241" [ref=f2e356]
+                  - cell "$62,470" [ref=f2e357]
+                  - cell "$36,229" [ref=f2e358]
+                  - cell [ref=f2e359]:
+                    - button "Quitar el escenario de la hoja 1" [ref=f2e360] [cursor=pointer]
+            - generic [ref=f2e363]:
+              - heading "Comparación de escenarios" [level=3] [ref=f2e364]
+              - list [ref=f2e365]:
+                - listitem [ref=f2e366]:
+                  - generic [ref=f2e368]: Jubilación patronal
+                - listitem [ref=f2e369]:
+                  - generic [ref=f2e371]: Desahucio
+                - listitem [ref=f2e372]:
+                  - generic [ref=f2e374]: Despido intempestivo
+              - img "Comparación de jubilación, desahucio y despido entre tus escenarios" [ref=f2e375]
+          - alert [ref=f2e377]:
+            - generic [ref=f2e381]: "Estos valores son referenciales y para uso interno de tu empresa. No son cálculos finales ni tienen validez legal: para una liquidación o un acta de jubilación patronal necesitas el cálculo oficial de Actuaria."
+  - status [ref=f2e382]
+```
+
+# Test source
+
+```ts
+  328 | 	await test.step('Calcular el agregado del rango 20–25 como referencia', async () => {
+  329 | 		await calculadoraPage.selectMode('Por antigüedad');
+  330 | 		await waitForKpis(calculadoraPage, SENIORITY_20_25_KPIS);
+  331 | 	});
+  332 | 
+  333 | 	await test.step('Toda la nómina incluye 1220 trabajadores activos', async () => {
+  334 | 		await calculadoraPage.selectMode('Toda la nómina');
+  335 | 		const kpis = await waitForKpis(calculadoraPage, WHOLE_PAYROLL_KPIS);
+  336 | 		expectFinancialInvariants(kpis);
+  337 | 		await expect(calculadoraPage.page.getByText(new RegExp(`${CALCULADORA_ACTIVE_PAYROLL} trabajadores activos`)).first()).toBeVisible();
+  338 | 		const cards = await calculadoraPage.getKpiCardTexts();
+  339 | 		expect(cards[0]).toContain(`${CALCULADORA_ACTIVE_PAYROLL} trabajadores`);
+  340 | 		expect(kpis.jubilacionPatronal).toBeGreaterThan(SENIORITY_20_25_KPIS.jubilacionPatronal);
+  341 | 		expect(kpis.desahucio).toBeGreaterThan(SENIORITY_20_25_KPIS.desahucio);
+  342 | 	});
+  343 | 
+  344 | 	await test.step('Volver a un trabajador restaura el estado base', async () => {
+  345 | 		await calculadoraPage.selectMode('Un trabajador');
+  346 | 		await waitForKpis(calculadoraPage, DEFAULT_KPIS);
+  347 | 	});
+  348 | }
+  349 | 
+  350 | export async function verifyCalculadoraRateWorkflow(calculadoraPage: CalculadoraEscenariosPage): Promise<void> {
+  351 | 	await open(calculadoraPage);
+  352 | 	await calculadoraPage.setRate(BASELINE_RATE);
+  353 | 
+  354 | 	await test.step('La sensibilidad muestra el escenario y ±0.5 puntos', async () => {
+  355 | 		await waitForKpis(calculadoraPage, DEFAULT_KPIS);
+  356 | 		const sensitivity = await calculadoraPage.getSensitivityText();
+  357 | 		for (const row of DEFAULT_SENSITIVITY) {
+  358 | 			expect(sensitivity).toContain(row.tasa.replace(' (tu escenario)', ''));
+  359 | 			expect(sensitivity).toContain(row.fondoGlobal);
+  360 | 		}
+  361 | 		expect(sensitivity).toContain('5.2980% (tu escenario)');
+  362 | 	});
+  363 | 
+  364 | 	await test.step('Subir la tasa baja el fondo global y deja el nominal intacto', async () => {
+  365 | 		await calculadoraPage.setRate(6.298);
+  366 | 		const kpis = await waitForKpis(calculadoraPage, RATE_6298_KPIS);
+  367 | 		expectFinancialInvariants(kpis);
+  368 | 		expect(kpis.jubilacionPatronal).toBeLessThan(DEFAULT_KPIS.jubilacionPatronal);
+  369 | 		expect(kpis.desahucio).toBe(DEFAULT_KPIS.desahucio);
+  370 | 		expect(kpis.despidoIntempestivo).toBe(DEFAULT_KPIS.despidoIntempestivo);
+  371 | 		expect(await calculadoraPage.getSensitivityText()).toContain('6.2980% (tu escenario)');
+  372 | 	});
+  373 | 
+  374 | 	await test.step('Una tasa no positiva se rechaza y conserva el valor anterior', async () => {
+  375 | 		const rateBefore = await calculadoraPage.getRate();
+  376 | 		await calculadoraPage.setRate(0, false);
+  377 | 		await expect.poll(() => calculadoraPage.getRate(), { timeout: 15_000 }).toBe(rateBefore);
+  378 | 		await waitForKpis(calculadoraPage, RATE_6298_KPIS);
+  379 | 
+  380 | 		await calculadoraPage.setRate(-1, false);
+  381 | 		await expect.poll(() => calculadoraPage.getRate(), { timeout: 15_000 }).toBe(rateBefore);
+  382 | 		await waitForKpis(calculadoraPage, RATE_6298_KPIS);
+  383 | 	});
+  384 | }
+  385 | 
+  386 | export async function verifyCalculadoraPersonalizedWorkflow(calculadoraPage: CalculadoraEscenariosPage): Promise<void> {
+  387 | 	await open(calculadoraPage);
+  388 | 	await calculadoraPage.setRate(BASELINE_RATE);
+  389 | 
+  390 | 	await test.step('Otra revela las dos remuneraciones y el checkbox', async () => {
+  391 | 		await calculadoraPage.selectRemuneration('Otra');
+  392 | 		expect(await calculadoraPage.getPersonalizedValues()).toEqual({ jp: '875.05', bd: '875.05' });
+  393 | 		expect(await calculadoraPage.isProjectionChecked()).toBe(true);
+  394 | 		await expect(calculadoraPage.page.getByText(/Proyectar las dos con el incremento salarial/).first()).toBeVisible();
+  395 | 		await expect(calculadoraPage.page.getByText(/2\.30% de incremento salarial/).first()).toBeVisible();
+  396 | 		await waitForKpis(calculadoraPage, DEFAULT_KPIS);
+  397 | 	});
+  398 | 
+  399 | 	await test.step('Subir ambas remuneraciones aumenta el pasivo', async () => {
+  400 | 		await calculadoraPage.setPersonalizedSalaries(1_000, 1_000);
+  401 | 		const kpis = await waitForKpis(calculadoraPage, PERSONALIZED_1000_KPIS);
+  402 | 		expectFinancialInvariants(kpis);
+  403 | 		expect(kpis.jubilacionPatronal).toBeGreaterThan(DEFAULT_KPIS.jubilacionPatronal);
+  404 | 		expect(kpis.desahucio).toBeGreaterThan(DEFAULT_KPIS.desahucio);
+  405 | 	});
+  406 | 
+  407 | 	await test.step('Volver a Del estudio restaura los valores base', async () => {
+  408 | 		await calculadoraPage.selectRemuneration('Del estudio');
+  409 | 		await waitForKpis(calculadoraPage, DEFAULT_KPIS);
+  410 | 		await expect(calculadoraPage.personalizedJpInput).toBeHidden();
+  411 | 	});
+  412 | }
+  413 | 
+  414 | export async function verifyCalculadoraScenariosWorkflow(calculadoraPage: CalculadoraEscenariosPage): Promise<void> {
+  415 | 	await open(calculadoraPage);
+  416 | 	await calculadoraPage.setRate(BASELINE_RATE);
+  417 | 
+  418 | 	await test.step('Sin escenarios la descarga está deshabilitada', async () => {
+  419 | 		expect(await calculadoraPage.isDownloadDisabled()).toBe(true);
+  420 | 		expect(await calculadoraPage.getScenarioSectionText()).toContain('Aún no agregas escenarios');
+  421 | 	});
+  422 | 
+  423 | 	await test.step('Agregar un escenario crea la fila y habilita la descarga', async () => {
+  424 | 		await calculadoraPage.addScenario();
+  425 | 		expect(await calculadoraPage.getScenarioRowCount()).toBe(1);
+  426 | 		const table = await calculadoraPage.getScenarioTable();
+  427 | 		expect(table.headers).toEqual(expect.arrayContaining(['Hoja', 'Escenario', 'Trabajador', 'Tasa', 'Remuneración', 'Jubilación', 'Desahucio', 'Despido intempestivo', 'Despido', 'Renuncia']));
+> 428 | 		expect(table.rows[0]).toMatchObject(DEFAULT_SCENARIO_ROW);
+      |                         ^ Error: expect(received).toMatchObject(expected)
+  429 | 		expect(await calculadoraPage.isDownloadDisabled()).toBe(false);
+  430 | 	});
+  431 | 
+  432 | 	await test.step('El Excel contiene resumen, detalle por trabajador y los valores de la UI', async () => {
+  433 | 		const download = await calculadoraPage.downloadScenarios();
+  434 | 		expect(download.suggestedFilename(), 'Nombre del Excel de escenarios').toMatch(SCENARIO_XLSX_FILENAME_PATTERN);
+  435 | 		const { path, dir } = await saveScenarioWorkbook(download);
+  436 | 		try {
+  437 | 			const buffer = readFileSync(path);
+  438 | 			expect(buffer.length, 'El Excel no puede estar vacío').toBeGreaterThan(0);
+  439 | 			const workbook = XLSX.read(buffer, { type: 'buffer' });
+  440 | 			expect(workbook.SheetNames, 'Hojas del Excel de escenarios').toEqual(['Resumen', '1. 25 años · 5.2980%']);
+  441 | 
+  442 | 			const summaryRows = readSheetRows(workbook, 'Resumen');
+  443 | 			const summaryHeaderIndex = findHeaderRow(summaryRows, EXPECTED_SCENARIO_SUMMARY_HEADERS);
+  444 | 			expect(summaryHeaderIndex, 'Encabezados exactos de la hoja Resumen').toBeGreaterThanOrEqual(0);
+  445 | 			const summaryHeader = summaryRows[summaryHeaderIndex].slice(0, EXPECTED_SCENARIO_SUMMARY_HEADERS.length);
+  446 | 			expect(summaryHeader).toEqual([...EXPECTED_SCENARIO_SUMMARY_HEADERS]);
+  447 | 			const summaryData = summaryRows.slice(summaryHeaderIndex + 1).filter(row => row.some(cell => cell !== ''));
+  448 | 			expect(summaryData, 'Una fila de resumen por escenario').toHaveLength(1);
+  449 | 			const summaryRow = summaryData[0];
+  450 | 			expect(summaryRow).toHaveLength(EXPECTED_SCENARIO_SUMMARY_HEADERS.length);
+  451 | 			expect(summaryRow[0]).toBe('1');
+  452 | 			expect(summaryRow[1]).toBe(DEFAULT_SCENARIO_NAME);
+  453 | 			// La celda numérica del Excel serializa la tasa sin ceros de relleno (5.298).
+  454 | 			expect(summaryRow[2]).toBe('5.298');
+  455 | 			expect(summaryRow[3]).toBe('1');
+  456 | 			expect(Math.abs(Number(summaryRow[4]) - DEFAULT_KPIS.jubilacionPatronal)).toBeLessThanOrEqual(CALCULADORA_TOLERANCE_ABS);
+  457 | 			expect(Math.abs(Number(summaryRow[5]) - DEFAULT_KPIS.desahucio)).toBeLessThanOrEqual(CALCULADORA_TOLERANCE_ABS);
+  458 | 			expect(Math.abs(Number(summaryRow[6]) - DEFAULT_KPIS.despidoIntempestivo)).toBeLessThanOrEqual(CALCULADORA_TOLERANCE_ABS);
+  459 | 			expect(Math.abs(Number(summaryRow[7]) - DEFAULT_KPIS.salidaPorDespido)).toBeLessThanOrEqual(CALCULADORA_TOLERANCE_ABS);
+  460 | 			expect(Math.abs(Number(summaryRow[8]) - DEFAULT_KPIS.renuncia)).toBeLessThanOrEqual(CALCULADORA_TOLERANCE_ABS);
+  461 | 
+  462 | 			const detailRows = readSheetRows(workbook, '1. 25 años · 5.2980%');
+  463 | 			const detailHeaderIndex = findHeaderRow(detailRows, EXPECTED_SCENARIO_DETAIL_HEADERS);
+  464 | 			expect(detailHeaderIndex, 'Encabezados exactos de la hoja de detalle').toBeGreaterThanOrEqual(0);
+  465 | 			const detailHeader = detailRows[detailHeaderIndex].slice(0, EXPECTED_SCENARIO_DETAIL_HEADERS.length);
+  466 | 			expect(detailHeader).toEqual([...EXPECTED_SCENARIO_DETAIL_HEADERS]);
+  467 | 			const detailData = detailRows.slice(detailHeaderIndex + 1).filter(row => row.some(cell => cell !== '') && row[0] !== 'Total');
+  468 | 			expect(detailData, 'Una fila de detalle por trabajador').toHaveLength(1);
+  469 | 			const row = detailData[0];
+  470 | 			expect(row).toHaveLength(EXPECTED_SCENARIO_DETAIL_HEADERS.length);
+  471 | 			expect(row[0], 'Nombre del trabajador no vacío').not.toBe('');
+  472 | 			expect(row[1], 'Cédula del trabajador no vacía').not.toBe('');
+  473 | 			expect(Math.abs(Number(row[11]) - DEFAULT_KPIS.jubilacionPatronal)).toBeLessThanOrEqual(CALCULADORA_TOLERANCE_ABS);
+  474 | 			expect(Math.abs(Number(row[14]) - DEFAULT_KPIS.desahucio)).toBeLessThanOrEqual(CALCULADORA_TOLERANCE_ABS);
+  475 | 			expect(Math.abs(Number(row[17]) - DEFAULT_KPIS.despidoIntempestivo)).toBeLessThanOrEqual(CALCULADORA_TOLERANCE_ABS);
+  476 | 			expect(Math.abs(Number(row[18]) - DEFAULT_KPIS.salidaPorDespido)).toBeLessThanOrEqual(CALCULADORA_TOLERANCE_ABS);
+  477 | 			expect(Math.abs(Number(row[19]) - DEFAULT_KPIS.renuncia)).toBeLessThanOrEqual(CALCULADORA_TOLERANCE_ABS);
+  478 | 			expect(row[20]).toBe('No');
+  479 | 		} finally {
+  480 | 			rmSync(dir, { recursive: true, force: true });
+  481 | 		}
+  482 | 	});
+  483 | 
+  484 | 	await test.step('Quitar el escenario deja la tabla vacía', async () => {
+  485 | 		await calculadoraPage.removeFirstScenario();
+  486 | 		expect(await calculadoraPage.getScenarioRowCount()).toBe(0);
+  487 | 		expect(await calculadoraPage.isDownloadDisabled()).toBe(true);
+  488 | 	});
+  489 | 
+  490 | 	await test.step('Recargar la página descarta los escenarios', async () => {
+  491 | 		await calculadoraPage.addScenario();
+  492 | 		await calculadoraPage.reload();
+  493 | 		expect(await calculadoraPage.getScenarioRowCount()).toBe(0);
+  494 | 		expect(await calculadoraPage.isDownloadDisabled()).toBe(true);
+  495 | 	});
+  496 | }
+  497 | 
+  498 | export async function verifyCalculadoraValidationWorkflow(calculadoraPage: CalculadoraEscenariosPage): Promise<void> {
+  499 | 	await open(calculadoraPage);
+  500 | 	await calculadoraPage.setRate(BASELINE_RATE);
+  501 | 
+  502 | 	await test.step('Años 0 y negativos se rechazan sin romper los KPIs', async () => {
+  503 | 		await calculadoraPage.setYears(0, false);
+  504 | 		await expect.poll(() => calculadoraPage.getYears(), { timeout: 15_000 }).toBe('25');
+  505 | 		await waitForKpis(calculadoraPage, DEFAULT_KPIS);
+  506 | 
+  507 | 		await calculadoraPage.setYears(-1, false);
+  508 | 		await expect.poll(() => calculadoraPage.getYears(), { timeout: 15_000 }).toBe('25');
+  509 | 		await waitForKpis(calculadoraPage, DEFAULT_KPIS);
+  510 | 	});
+  511 | 
+  512 | 	await test.step('Tasas 0 y negativas se rechazan sin romper los KPIs', async () => {
+  513 | 		await calculadoraPage.setRate(0, false);
+  514 | 		await expect.poll(() => calculadoraPage.getRate(), { timeout: 15_000 }).toBe('5.2980');
+  515 | 		await waitForKpis(calculadoraPage, DEFAULT_KPIS);
+  516 | 
+  517 | 		await calculadoraPage.setRate(-1, false);
+  518 | 		await expect.poll(() => calculadoraPage.getRate(), { timeout: 15_000 }).toBe('5.2980');
+  519 | 		await waitForKpis(calculadoraPage, DEFAULT_KPIS);
+  520 | 	});
+  521 | 
+  522 | 	await test.step('Una fecha anterior a la valoración muestra error y oculta KPIs', async () => {
+  523 | 		await calculadoraPage.selectExitMode('Por fecha');
+  524 | 		await calculadoraPage.setDate('2020-01-01', false);
+  525 | 		await expect(calculadoraPage.page.getByText(new RegExp(PAST_DATE_MESSAGE)).first()).toBeVisible({
+  526 | 			timeout: 15_000,
+  527 | 		});
+  528 | 		expect(await calculadoraPage.hasKpiCards()).toBe(false);
+```

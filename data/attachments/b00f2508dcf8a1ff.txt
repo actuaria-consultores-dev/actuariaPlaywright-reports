@@ -1,0 +1,17 @@
+🎭️ [Mi Cuenta - Tabs Tests] TC04: Verificar estabilidad al hacer clic múltiple en el mismo tab
+🔍 [MiCuentaTabsWorkflows] 🔄 Haciendo 3 clics en tab: Mis datos
+📊 [MiCuentaTabsPage] Verificando que tab "Mis datos" esté activo (aria-selected=true)
+ℹ️  [MiCuentaTabsWorkflows]   ✓ Clic 1: Tab sigue estable y seleccionado
+📊 [MiCuentaTabsPage] Verificando que tab "Mis datos" esté activo (aria-selected=true)
+ℹ️  [MiCuentaTabsWorkflows]   ✓ Clic 2: Tab sigue estable y seleccionado
+📊 [MiCuentaTabsPage] Verificando que tab "Mis datos" esté activo (aria-selected=true)
+ℹ️  [MiCuentaTabsWorkflows]   ✓ Clic 3: Tab sigue estable y seleccionado
+✅ [MiCuentaTabsWorkflows] ✅ Tab "Mis datos" es estable con clics múltiples
+🔄 [Mi Cuenta - Tabs Tests] Cambiando a tab Mis contactos y haciendo clic múltiple
+🔍 [MiCuentaTabsWorkflows] 🔄 Haciendo 2 clics en tab: Mis contactos
+📊 [MiCuentaTabsPage] Verificando que tab "Mis contactos" esté activo (aria-selected=true)
+ℹ️  [MiCuentaTabsWorkflows]   ✓ Clic 1: Tab sigue estable y seleccionado
+📊 [MiCuentaTabsPage] Verificando que tab "Mis contactos" esté activo (aria-selected=true)
+ℹ️  [MiCuentaTabsWorkflows]   ✓ Clic 2: Tab sigue estable y seleccionado
+✅ [MiCuentaTabsWorkflows] ✅ Tab "Mis contactos" es estable con clics múltiples
+✅ [Mi Cuenta - Tabs Tests] ✓ Tabs son estables con clics múltiples

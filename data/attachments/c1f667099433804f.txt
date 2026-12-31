@@ -1,0 +1,9 @@
+
+===== POSIBLE CAUSA RAÍZ (console/red detectada en la página) =====
+  URL detectada: https://act-compass-stage-proj.firebaseapp.com/dashboard/actas/nueva-acta/AZxz5jCKkAD2KIHpMf9D
+  • CONSOLE ERROR → AxiosError$1 (×2)
+  • RED (4xx/5xx) → POST https://actuaria-plus-gateway-stage-xc998ok.uc.gateway.dev/actuafast/consultar_empleados_by_cedula → 404
+  • RED (4xx/5xx) → POST https://actuaria-plus-gateway-stage-xc998ok.uc.gateway.dev/actas/subir_plantilla → 400
+  • CONSOLE → AxiosError$1 (×2)
+  • CONSOLE → trackEvent navia_ofrecimiento {accion: ofrecido, motivo: errorRepetido}
+===================================================================

@@ -1,0 +1,72 @@
+🎭️ [EstudioActuarial-Pendientes] Preparando entorno → /dashboard/estudios/mis-estudios
+🔐 [EstudioActuarial-Pendientes] Iniciando sesión (ac***@[OCULTO])
+🔐 [LoginPage] Iniciando sesión (ac***@[OCULTO])
+✅ [LoginPage] Login completado
+✅ [EstudioActuarial-Pendientes] Sesión iniciada correctamente
+🔍 [EstudioActuarial-Pendientes] Dashboard cargado correctamente
+🔍 [EstudioActuarial-Pendientes] Navegación exitosa → /dashboard/estudios/mis-estudios
+🎭️ [TC03-01] Eliminación de estudio pendiente desde Mis Estudios
+ℹ️  [TC03-01] Localizando un estudio pendiente en el listado unificado (pagina a pagina si es necesario)
+ℹ️  🔍 Iniciando flujo de verificación de eliminación de estudio pendiente...
+ℹ️  [EstudioActuarialPage] Abriendo el listado unificado de Mis Estudios
+✅ [EstudioActuarialPage] Listado de Mis Estudios cargado
+ℹ️  [EstudioActuarialPage] Total de estudios (paginación "1–5 de 242"): 242
+ℹ️  📊 Total de estudios antes de eliminar: 242
+ℹ️  [EstudioActuarialPage] El listado no ofrece "Filas por página" (paginación fija de 5 fila(s)); no hay nada que ajustar
+ℹ️  [EstudioActuarialPage] Listado posicionado en la página 1
+ℹ️  [EstudioActuarialPage] Buscando estudios "Pendiente" en el listado (tope 1000 página(s), 5 fila(s)/página)
+ℹ️  [EstudioActuarialPage] Revisando página 1 del listado (5 fila(s))
+ℹ️  [EstudioActuarialPage] Revisando página 2 del listado (5 fila(s))
+ℹ️  [EstudioActuarialPage] Revisando página 3 del listado (5 fila(s))
+ℹ️  [EstudioActuarialPage] Revisando página 4 del listado (5 fila(s))
+ℹ️  [EstudioActuarialPage] Revisando página 5 del listado (5 fila(s))
+ℹ️  [EstudioActuarialPage] Revisando página 6 del listado (5 fila(s))
+ℹ️  [EstudioActuarialPage] Revisando página 7 del listado (5 fila(s))
+ℹ️  [EstudioActuarialPage] Revisando página 8 del listado (5 fila(s))
+ℹ️  [EstudioActuarialPage] Revisando página 9 del listado (5 fila(s))
+ℹ️  [EstudioActuarialPage] Revisando página 10 del listado (5 fila(s))
+ℹ️  [EstudioActuarialPage] Revisando página 11 del listado (5 fila(s))
+ℹ️  [EstudioActuarialPage] Revisando página 12 del listado (5 fila(s))
+ℹ️  [EstudioActuarialPage] Revisando página 13 del listado (5 fila(s))
+ℹ️  [EstudioActuarialPage] Revisando página 14 del listado (5 fila(s))
+ℹ️  [EstudioActuarialPage] Revisando página 15 del listado (5 fila(s))
+ℹ️  [EstudioActuarialPage] Revisando página 16 del listado (5 fila(s))
+ℹ️  [EstudioActuarialPage] Revisando página 17 del listado (5 fila(s))
+ℹ️  [EstudioActuarialPage] Revisando página 18 del listado (5 fila(s))
+ℹ️  [EstudioActuarialPage] Revisando página 19 del listado (5 fila(s))
+ℹ️  [EstudioActuarialPage] Revisando página 20 del listado (5 fila(s))
+ℹ️  [EstudioActuarialPage] Revisando página 21 del listado (5 fila(s))
+ℹ️  [EstudioActuarialPage] Revisando página 22 del listado (5 fila(s))
+ℹ️  [EstudioActuarialPage] Revisando página 23 del listado (5 fila(s))
+ℹ️  [EstudioActuarialPage] Revisando página 24 del listado (5 fila(s))
+ℹ️  [EstudioActuarialPage] Revisando página 25 del listado (5 fila(s))
+ℹ️  [EstudioActuarialPage] Revisando página 26 del listado (5 fila(s))
+ℹ️  [EstudioActuarialPage] Revisando página 27 del listado (5 fila(s))
+ℹ️  [EstudioActuarialPage] Revisando página 28 del listado (5 fila(s))
+ℹ️  [EstudioActuarialPage] Revisando página 29 del listado (5 fila(s))
+ℹ️  [EstudioActuarialPage] Revisando página 30 del listado (5 fila(s))
+ℹ️  [EstudioActuarialPage] Revisando página 31 del listado (5 fila(s))
+ℹ️  [EstudioActuarialPage] Revisando página 32 del listado (5 fila(s))
+ℹ️  [EstudioActuarialPage] Revisando página 33 del listado (5 fila(s))
+ℹ️  [EstudioActuarialPage] Revisando página 34 del listado (5 fila(s))
+ℹ️  [EstudioActuarialPage] Revisando página 35 del listado (5 fila(s))
+ℹ️  [EstudioActuarialPage] Revisando página 36 del listado (5 fila(s))
+ℹ️  [EstudioActuarialPage] Revisando página 37 del listado (5 fila(s))
+ℹ️  [EstudioActuarialPage] Revisando página 38 del listado (5 fila(s))
+ℹ️  [EstudioActuarialPage] Revisando página 39 del listado (5 fila(s))
+ℹ️  [EstudioActuarialPage] Revisando página 40 del listado (5 fila(s))
+ℹ️  [EstudioActuarialPage] Revisando página 41 del listado (5 fila(s))
+ℹ️  [EstudioActuarialPage] Revisando página 42 del listado (5 fila(s))
+ℹ️  [EstudioActuarialPage] Revisando página 43 del listado (5 fila(s))
+ℹ️  [EstudioActuarialPage] Revisando página 44 del listado (5 fila(s))
+ℹ️  [EstudioActuarialPage] Revisando página 45 del listado (5 fila(s))
+ℹ️  [EstudioActuarialPage] Revisando página 46 del listado (5 fila(s))
+ℹ️  [EstudioActuarialPage] Revisando página 47 del listado (5 fila(s))
+ℹ️  [EstudioActuarialPage] Revisando página 48 del listado (5 fila(s))
+ℹ️  [EstudioActuarialPage] Revisando página 49 del listado (2 fila(s))
+ℹ️  [EstudioActuarialPage] Fin del listado en la página 49: no hay "Página siguiente" habilitada
+ℹ️  [EstudioActuarialPage] Barrido del listado completado: 49 página(s) revisada(s), 0 estudio(s) "Pendiente" encontrado(s)
+❌ [TC03-01] TC03-01 falló
+   Detalle: Test is skipped: La cuenta de pruebas no tiene ningún estudio en estado "Pendiente" tras recorrer TODO el listado de Mis Estudios: no hay nada que eliminar.
+
+📋 8 console message(s) logged to stderr

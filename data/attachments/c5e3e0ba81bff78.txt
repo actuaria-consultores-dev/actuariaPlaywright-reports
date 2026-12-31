@@ -1,0 +1,124 @@
+🎭️ [EstudioActuarial-CrearNuevo] Preparando entorno → /dashboard/estudios/nuevo-estudio
+🔐 [EstudioActuarial-CrearNuevo] Iniciando sesión (ac***@[OCULTO])
+🔐 [LoginPage] Iniciando sesión (ac***@[OCULTO])
+✅ [LoginPage] Login completado
+✅ [EstudioActuarial-CrearNuevo] Sesión iniciada correctamente
+🔍 [EstudioActuarial-CrearNuevo] Dashboard cargado correctamente
+🔍 [EstudioActuarial-CrearNuevo] Navegación exitosa → /dashboard/estudios/nuevo-estudio
+🎭️ [TC02-01] Nueva empresa - primera vez en el sistema
+ℹ️  [TC02-01] Ejecutando flujo completo de creación de estudio actuarial (wizard de 10 pasos)
+
+======================================================================
+🎯 INICIANDO FLUJO DEL NUEVO WIZARD
+======================================================================
+   • pasoInicial: 1
+   • archivoNomina: ./tests/data/documents/caso1.xlsx
+   • archivoBeneficios: ./tests/data/documents/PagosporEmpleados.xlsx
+   • viaNomina: Sin traspasos
+   • normativa: pymes
+   • saldosContables: Sí, confirmo
+======================================================================
+
+ℹ️  [NuevoEstudioWorkflow] ══════════ MOCK "Enviar pedido" ══════════
+ℹ️  [NuevoEstudioWorkflow] Contexto           : Paso final = botón "Siguiente" (enviar pedido)
+ℹ️  [NuevoEstudioWorkflow] Env                : CONFIRMAR_PEDIDO_MOCK = (no definida)
+ℹ️  [NuevoEstudioWorkflow] Lectura del env    : variable NO definida → por defecto el mock queda ACTIVADO
+ℹ️  [NuevoEstudioWorkflow] Config del TC      : confirmarPedidoMock = { enabled: true, debugNetwork: false }
+ℹ️  [NuevoEstudioWorkflow] Modo efectivo      : 🟢 MOCK ACTIVADO — los endpoints del paso final serán interceptados (el backend real NO se toca)
+✅ [NuevoEstudioWorkflow] INTERCEPTARÁ: sí
+ℹ️  [NuevoEstudioWorkflow] ═══════════════════════════════════════════
+
+📍 Paso 1: Creando estudio y configurando fecha de valoración
+
+📍 Paso 1: Abriendo nuevo estudio actuarial
+ℹ️  [EstudioActuarialPage] Estudio creado por este test: F3h9W6ZmL7PLBSXwQeCm
+✅ [EstudioActuarialPage] Wizard abierto en el Paso 1 de 10 (etapa A · Estudio base)
+
+📍 Paso 1: Configurando fecha de valoración
+👆 [EstudioActuarialPage] 2025: Selección "anioValoracion"
+👆 [EstudioActuarialPage] /Noviembre/i: Selección "mesCorte"
+✓ [EstudioActuarialPage] Año de valoración: esperado "2025" → actual "2025"
+✓ [EstudioActuarialPage] Mes de valoración: esperado "Diciembre" → actual "Diciembre"
+✓ [EstudioActuarialPage] Mes de corte de nómina: esperado "Noviembre" → actual "Noviembre"
+✅ [EstudioActuarialPage] Fecha de valoración configurada
+✅ [NuevoEstudioWorkflow] Fecha de valoración configurada
+👆 [EstudioActuarialPage] avanzó al paso 2: Siguiente
+
+📍 Paso 2: Respondiendo el estudio base (saldos contables / tipo de empresa)
+
+📍 Paso 2: Configurando el estudio base
+⏳ [EstudioActuarialPage] Consulta de estudios anteriores finalizada (~9s)
+ℹ️  [EstudioActuarialPage] Paso 2: variante detectada → "Saldos contables"
+✅ [EstudioActuarialPage] Saldos contables: "Sí, son correctos" (opción Sí)
+✅ [NuevoEstudioWorkflow] Paso 2 respondido
+👆 [EstudioActuarialPage] avanzó al paso 3: Siguiente
+
+📍 Paso 3: Cargando base de nómina
+
+📍 Paso 3: Configurando carga de nómina
+👆 [EstudioActuarialPage] Actualizar mi base del año anterior: Vía de nómina
+✅ [EstudioActuarialPage] Vía de nómina seleccionada: "Actualizar mi base del año anterior"
+ℹ️  [EstudioActuarialPage] Descargando la base del año anterior ya validada
+✅ [EstudioActuarialPage] Base descargada: 149071-plantilla-2024.xlsx
+ℹ️  [EstudioActuarialPage] Archivo seleccionado: caso1.xlsx
+⏳ [EstudioActuarialPage] Procesamiento del archivo finalizado (~5s)
+✅ [EstudioActuarialPage] Archivo procesado correctamente: caso1.xlsx
+✅ [EstudioActuarialPage] Carga de nómina configurada
+✅ [NuevoEstudioWorkflow] Nómina cargada y validada
+👆 [EstudioActuarialPage] avanzó al paso 4: Siguiente
+
+📍 Paso 4: Revisando resumen de la nómina
+
+📍 Paso 4: Confirmando el resumen de la nómina
+✅ [EstudioActuarialPage] Resumen de nómina confirmado
+✅ [NuevoEstudioWorkflow] Resumen de nómina confirmado
+👆 [EstudioActuarialPage] avanzó al paso 5: Siguiente
+
+📍 Paso 5: Configurando tasas y política
+
+📍 Paso 5: Configurando tasas y política del estudio
+ℹ️  [EstudioActuarialPage] Normativa contable heredado del estudio anterior: cabecera="Tipo de normativa contable Del estudio anterior Procedencia: Es la normativa que declaraste en tu estudio anterior. No la volvimos a preguntar: si tu empresa cambió de normativa contable, ábrela y corrígela. Afectación: Define los informes que emitimos y los artículos que se facturan en tu solicitud, y es el criterio contable con el que valoramos la obligación. Cambiarla cambia el detalle de lo que recibes. NIIF para PYMES" · radio marcado=NIIF_PYMES · radios deshabilitados=4/4
+✓ [EstudioActuarialPage] Normativa contable: esperado "pymes" → actual "NIIF_PYMES"
+✓ [EstudioActuarialPage] Incremento salarial estándar: esperado "2.3" → actual "2.3"
+✓ [EstudioActuarialPage] Tasa de rotación estándar: esperado "11.8" → actual "11.8"
+ℹ️  [EstudioActuarialPage] Política de pago heredado del estudio anterior: cabecera="Política de pago de jubilación patronal Del estudio anterior Procedencia: Es la política que declaraste en tu estudio anterior. Si tu empresa la cambió, ábrela y corrígela. Afectación: Determina cómo se valora la obligación: «Pensión mensual» la valora como una renta y «Fondo global» como un pago único, resultados materialmente distintos sobre la misma nómina. Sin política definida aplicamos el mínimo legal. También alimenta el acta de finiquito de jubilación patronal. Pensión mensual" · radio marcado=P · radios deshabilitados=0/3
+✓ [EstudioActuarialPage] Política de pago: esperado "pensionMensual" → actual "P"
+✅ [EstudioActuarialPage] Tasas y política configuradas
+✅ [NuevoEstudioWorkflow] Tasas y política configuradas
+👆 [EstudioActuarialPage] avanzó al paso 6: Siguiente
+
+📍 Paso 6: Configurando beneficios pagados
+
+📍 Paso 6: Configurando beneficios pagados
+ℹ️  [EstudioActuarialPage] Archivo seleccionado: PagosporEmpleados.xlsx
+⏳ [EstudioActuarialPage] Procesamiento del archivo finalizado (~0s)
+❌ [TC02-01] TC02-01 falló
+   Detalle: ⏱️ Timeout esperando resultado del procesamiento del archivo (estado=visible, 240000ms).
+  Locator: getByRole('button', { name: /Previsualizar pagos cargados/i }).first()
+  URL actual: https://act-compass-stage-proj.firebaseapp.com/dashboard/estudios/nuevo-estudio/F3h9W6ZmL7PLBSXwQeCm/6
+  Headings visibles en pantalla: Nuevo estudio actuarial: MODITEX S.A. | 1. Descarga tu archivo de pagos | 2. Sube el archivo completado | 3. ¿Cómo registró tu empresa estos pagos? | NavIA | Cambiar de empresa
+===== POSIBLE CAUSA RAÍZ (console/red detectada en la página) =====
+  URL detectada: https://act-compass-stage-proj.firebaseapp.com/dashboard/estudios/nuevo-estudio/F3h9W6ZmL7PLBSXwQeCm/6
+  • CONSOLE ERROR → Error: La identificación de las filas 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18 no corresponde a los trabajadores desvinculados de tu nómina. Descarga de nuevo la plantilla y completa solo los montos. at validarFilas (https://storage.googleapis.com/bucket-componentes-8479e849/modulo-estudios/dist/assets/NewStudy-Cgdh9eLy.js:33460:11) at procesarArchivoPagos (https://storage.googleapis.com/bucket-componentes-8479e849/modulo-estudios/dist/assets/NewStudy-Cgdh9eLy.js:33485:5) at as…
+  • RED (4xx/5xx) → POST https://actuaria-plus-gateway-stage-xc998ok.uc.gateway.dev/empresas/0p8bga0vZL8jgZdn73XO/oportunidad-pedido → 404 (×2)
+  • CONSOLE → Error: La identificación de las filas 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18 no corresponde a los trabajadores desvinculados de tu nómina. Descarga de nuevo la plantilla y completa solo los montos. at validarFilas (https://storage.googleapis.com/bucket-componentes-8479e849/modulo-estudios/dist/assets/NewStudy-Cgdh9eLy.js:33460:11) at procesarArchivoPagos (https://storage.googleapis.com/bucket-componentes-8479e849/modulo-estudios/dist/assets/NewStudy-Cgdh9eLy.js:33485:5) at as…
+===================================================================
+  Error original: locator.waitFor: Timeout 240000ms exceeded.
+Call log:
+  - waiting for getByRole('button', { name: /Previsualizar pagos cargados/i }).first() to be visible
+
+ℹ️  [EstudioActuarialPage] Abriendo el listado unificado de Mis Estudios
+✅ [EstudioActuarialPage] Listado de Mis Estudios cargado
+ℹ️  [EstudioActuarialPage] El listado no ofrece "Filas por página" (paginación fija de 5 fila(s)); no hay nada que ajustar
+ℹ️  [EstudioActuarialPage] Eliminando el estudio pendiente F3h9W6ZmL7PLBSXwQeCm (página 1, fila 1)
+ℹ️  [EstudioActuarialPage] Datos de la fila: 2025 | 31/12/2026 | — | Pendiente | Beneficios pagados | Continuar
+ℹ️  [EstudioActuarialPage] Intento de eliminación 1 (getByRole("button", /^Eliminar/))...
+✅ [EstudioActuarialPage] Botón "Eliminar" presionado (getByRole("button", /^Eliminar/))
+✅ [EstudioActuarialPage] Eliminación confirmada con "Aceptar"
+
+✅ ✅ ✅ [EstudioActuarialPage] Limpieza: estudio pendiente F3h9W6ZmL7PLBSXwQeCm eliminado
+
+
+ℹ️  3 non-blocking error(s) ignored by filter.
+
+📋 14 console message(s) logged to stderr

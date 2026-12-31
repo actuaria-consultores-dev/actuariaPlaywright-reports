@@ -1,0 +1,17 @@
+🎭️ [Inicio Tests] Empezando pre condición
+🔐 [Inicio Tests] Iniciando sesión (de***@[OCULTO])
+🔐 [LoginPage] Iniciando sesión (de***@[OCULTO])
+✅ [LoginPage] Login completado
+✅ [Inicio Tests] Login exitoso
+🔍 [Inicio Tests] Verificando navegación a página principal
+✅ [Inicio Tests] Navegación exitosa a dashboard
+🎭️ [Inicio Tests] TC02: Verificar datos en pagina principal
+📊 [Inicio Tests] Resumen ejecutivo visible en https://act-compass-stage-proj.firebaseapp.com/dashboard/portal/home
+✅ [Inicio Tests] Resumen ejecutivo y contexto del estudio verificados
+📊 [Inicio Tests] KPI "Masa salarial anual": Masa salarial anual $7.97M $664K al mes
+📊 [Inicio Tests] KPI "Provisión total": Provisión total $6.52M Jubilación $5.15M · Desahucio $1.36M
+📊 [Inicio Tests] KPI "Remuneración promedio": Remuneración promedio $1,093 Hombres $1,080 · Mujeres $1,171
+📊 [Inicio Tests] KPI "Trabajadores activos": Trabajadores activos 608 521 hombres · 87 mujeres
+✅ [Inicio Tests] Las 4 tarjetas KPI tienen título, valor y detalle verificados
+
+📋 6 console message(s) logged to stderr

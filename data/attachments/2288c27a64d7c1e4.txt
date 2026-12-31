@@ -1,0 +1,397 @@
+# Instructions
+
+- Following Playwright test failed.
+- Explain why, be concise, respect Playwright best practices.
+- Provide a snippet of code with the fix, if possible.
+
+# Test info
+
+- Name: specs/EstudioActuarial/crearEstudio.test.ts >> Verificar creacion Estudio actuarial cusando empresa por primea vez en el sistema (no estudios previos) >> Crear Estudio Actuarial | [HP] | TC02-01: Verificar nueva empresa se registra por primera vez @daily
+- Location: tests/specs/EstudioActuarial/crearEstudio.test.ts:147:2
+
+# Error details
+
+```
+Error: ⏱️ Timeout esperando resultado del procesamiento del archivo (estado=visible, 240000ms).
+  Locator: getByRole('button', { name: /Previsualizar pagos cargados/i }).first()
+  URL actual: https://act-compass-stage-proj.firebaseapp.com/dashboard/estudios/nuevo-estudio/F3h9W6ZmL7PLBSXwQeCm/6
+  Headings visibles en pantalla: Nuevo estudio actuarial: MODITEX S.A. | 1. Descarga tu archivo de pagos | 2. Sube el archivo completado | 3. ¿Cómo registró tu empresa estos pagos? | NavIA | Cambiar de empresa
+===== POSIBLE CAUSA RAÍZ (console/red detectada en la página) =====
+  URL detectada: https://act-compass-stage-proj.firebaseapp.com/dashboard/estudios/nuevo-estudio/F3h9W6ZmL7PLBSXwQeCm/6
+  • CONSOLE ERROR → Error: La identificación de las filas 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18 no corresponde a los trabajadores desvinculados de tu nómina. Descarga de nuevo la plantilla y completa solo los montos. at validarFilas (https://storage.googleapis.com/bucket-componentes-8479e849/modulo-estudios/dist/assets/NewStudy-Cgdh9eLy.js:33460:11) at procesarArchivoPagos (https://storage.googleapis.com/bucket-componentes-8479e849/modulo-estudios/dist/assets/NewStudy-Cgdh9eLy.js:33485:5) at as…
+  • RED (4xx/5xx) → POST https://actuaria-plus-gateway-stage-xc998ok.uc.gateway.dev/empresas/0p8bga0vZL8jgZdn73XO/oportunidad-pedido → 404 (×2)
+  • CONSOLE → Error: La identificación de las filas 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18 no corresponde a los trabajadores desvinculados de tu nómina. Descarga de nuevo la plantilla y completa solo los montos. at validarFilas (https://storage.googleapis.com/bucket-componentes-8479e849/modulo-estudios/dist/assets/NewStudy-Cgdh9eLy.js:33460:11) at procesarArchivoPagos (https://storage.googleapis.com/bucket-componentes-8479e849/modulo-estudios/dist/assets/NewStudy-Cgdh9eLy.js:33485:5) at as…
+===================================================================
+  Error original: locator.waitFor: Timeout 240000ms exceeded.
+Call log:
+  - waiting for getByRole('button', { name: /Previsualizar pagos cargados/i }).first() to be visible
+
+```
+
+# Page snapshot
+
+```yaml
+- generic [ref=f4e2]:
+  - generic [ref=f4e3]:
+    - button "Contraer menú" [expanded] [ref=f4e4] [cursor=pointer]
+    - complementary [ref=f4e6]:
+      - generic [ref=f4e7]:
+        - link "actuaria+, ir al inicio" [ref=f4e8] [cursor=pointer]:
+          - /url: /dashboard/portal/home
+          - img "actuaria+" [ref=f4e10]
+        - navigation "Menú principal" [ref=f4e11]:
+          - link "Inicio" [ref=f4e12] [cursor=pointer]:
+            - /url: /dashboard/portal/home
+          - generic [ref=f4e17]: Servicios
+          - link "Estudios actuariales" [ref=f4e19] [cursor=pointer]:
+            - /url: /dashboard/estudios/mis-estudios
+          - link "Impuestos diferidos" [ref=f4e24] [cursor=pointer]:
+            - /url: /dashboard/impuestos-diferidos/mis-informes-nic12
+          - link "Control tributario" [ref=f4e28] [cursor=pointer]:
+            - /url: /dashboard/control-tributario/resumen
+          - link "Simulador de beneficios" [ref=f4e33] [cursor=pointer]:
+            - /url: /dashboard/pasivo-laboral/simulador
+          - link "Actas de jubilación" [ref=f4e38] [cursor=pointer]:
+            - /url: /dashboard/actas/mis-actas
+          - generic [ref=f4e44]: Gestión
+          - link "Nómina" [ref=f4e46] [cursor=pointer]:
+            - /url: /dashboard/nomina
+          - button "Mi cuenta" [ref=f4e51] [cursor=pointer]
+          - button "Pagos y cobros" [ref=f4e61] [cursor=pointer]
+          - button "Recursos" [ref=f4e68] [cursor=pointer]
+        - generic [ref=f4e76]:
+          - generic [ref=f4e77]:
+            - generic [ref=f4e78]: actuaria+ Stage · v 2.1.0
+            - generic [ref=f4e79]: soporteplus@actuaria.com
+          - link "WhatsApp" [ref=f4e80] [cursor=pointer]:
+            - /url: https://wa.me/593979133351/?text=Hola+Actuaria,+tengo+novedades+sobre+el+Portal+de+Clientes
+    - generic [ref=f4e84]:
+      - banner [ref=f4e85]:
+        - generic [ref=f4e86]:
+          - form "NavIA" [ref=f4e87]:
+            - button "Abrir el panel de NavIA" [ref=f4e88] [cursor=pointer]: NavIA
+            - textbox "Pregunta para NavIA" [ref=f4e95]:
+              - /placeholder: Pregunta a NavIA sobre tus provisiones, tus pedidos o tu plan…
+            - button "Preguntar a NavIA" [ref=f4e96] [cursor=pointer]
+          - button "Notificaciones, 412 sin leer" [ref=f4e100] [cursor=pointer]:
+            - generic [ref=f4e101]: 99+
+          - button "M MODITEX Plan Enterprise" [ref=f4e106] [cursor=pointer]:
+            - generic [ref=f4e107]: M
+            - generic [ref=f4e108]:
+              - paragraph [ref=f4e109]: MODITEX
+              - generic [ref=f4e110]: Plan Enterprise
+      - main [ref=f4e114]:
+        - generic [ref=f4e116]:
+          - generic [ref=f4e117]:
+            - generic [ref=f4e118]:
+              - generic [ref=f4e119]:
+                - heading "Estudios actuariales" [level=1] [ref=f4e120]
+                - paragraph [ref=f4e121]: Revisa el avance y los resultados de tus estudios.
+              - button [ref=f4e124] [cursor=pointer]
+            - generic [ref=f4e127]:
+              - paragraph [ref=f4e128]: "Último estudio: 31 de diciembre de 2025"
+              - generic [ref=f4e129]:
+                - generic [ref=f4e130]:
+                  - heading "Provisión total" [level=2] [ref=f4e131]
+                  - generic [ref=f4e132]:
+                    - paragraph [ref=f4e133]: $41.73K
+                    - generic "Frente al estudio anterior" [ref=f4e134]: ↑ 21%
+                  - generic [ref=f4e135]: Jubilación $16.46K · Desahucio $25.27K
+                - generic [ref=f4e136]:
+                  - heading "Trabajadores activos" [level=2] [ref=f4e137]
+                  - generic [ref=f4e138]:
+                    - paragraph [ref=f4e139]: "17"
+                    - generic "Frente al estudio anterior" [ref=f4e140]: ↑ 0
+                  - generic [ref=f4e141]: 10 hombres · 7 mujeres
+                - generic [ref=f4e142]:
+                  - heading "Jubilados" [level=2] [ref=f4e143]
+                  - generic [ref=f4e144]:
+                    - paragraph [ref=f4e145]: "0"
+                    - generic "Frente al estudio anterior" [ref=f4e146]: ↑ 0
+                  - generic [ref=f4e147]: 0 hombres · 0 mujeres
+            - generic [ref=f4e148]:
+              - generic [ref=f4e149]:
+                - generic [ref=f4e150]:
+                  - heading "Mis estudios" [level=2] [ref=f4e151]
+                  - generic "242 estudios" [ref=f4e152]: "242"
+                - generic [ref=f4e154]:
+                  - textbox "Buscar por año o proceso…" [ref=f4e158]
+                  - group
+              - table "Mis estudios" [ref=f4e159]:
+                - rowgroup [ref=f4e160]:
+                  - row [ref=f4e161]:
+                    - columnheader "Año de valoración" [ref=f4e162]
+                    - columnheader "Fecha" [ref=f4e163]
+                    - columnheader "Proceso" [ref=f4e164]
+                    - columnheader "Estado" [ref=f4e165]
+                    - columnheader "Avance" [ref=f4e166]
+                    - columnheader "Acción" [ref=f4e167]
+                - rowgroup [ref=f4e169]:
+                  - row [ref=f4e170]:
+                    - cell [ref=f4e171]:
+                      - paragraph [ref=f4e173]: "2025"
+                    - cell "17/12/2026" [ref=f4e174]
+                    - cell "149095" [ref=f4e175]
+                    - cell "Finalizado" [ref=f4e176]
+                    - cell "—" [ref=f4e180]
+                    - cell [ref=f4e181]:
+                      - link "Ver resultados" [ref=f4e183] [cursor=pointer]:
+                        - /url: /dashboard/estudios/mis-estudios/qAoTitm0Oadsz773cmz4/149095/false
+                  - row [ref=f4e186]:
+                    - cell [ref=f4e187]:
+                      - paragraph [ref=f4e189]: "2026"
+                    - cell "04/12/2026" [ref=f4e190]
+                    - cell "149076" [ref=f4e191]
+                    - cell "En proceso" [ref=f4e192]
+                    - cell "—" [ref=f4e196]
+                    - cell [ref=f4e197]:
+                      - link "Ver estado" [ref=f4e199] [cursor=pointer]:
+                        - /url: /dashboard/estudios/mis-estudios/tracking/ijyChgzZU3Q1zA3i6hkK
+                  - row [ref=f4e202]:
+                    - cell [ref=f4e203]:
+                      - paragraph [ref=f4e205]: "2026"
+                    - cell "04/12/2026" [ref=f4e206]
+                    - cell "149078" [ref=f4e207]
+                    - cell "Finalizado" [ref=f4e208]
+                    - cell "—" [ref=f4e212]
+                    - cell [ref=f4e213]:
+                      - generic [ref=f4e214]:
+                        - link "Ver resultados" [ref=f4e215] [cursor=pointer]:
+                          - /url: /dashboard/estudios/mis-estudios/dVYbLc7C9DNo7u0GFV0h/149078/false
+                        - button "Más acciones" [ref=f4e218] [cursor=pointer]
+                  - row [ref=f4e221]:
+                    - cell [ref=f4e222]:
+                      - paragraph [ref=f4e224]: "2025"
+                    - cell "02/12/2026" [ref=f4e225]
+                    - cell "149072" [ref=f4e226]
+                    - cell "Finalizado" [ref=f4e227]
+                    - cell "—" [ref=f4e231]
+                    - cell [ref=f4e232]:
+                      - link "Ver resultados" [ref=f4e234] [cursor=pointer]:
+                        - /url: /dashboard/estudios/mis-estudios/ug1BpOp68ltC8VlomTp8/149072/false
+                  - row [ref=f4e237]:
+                    - cell [ref=f4e238]:
+                      - paragraph [ref=f4e240]: "2025"
+                    - cell "26/11/2026" [ref=f4e241]
+                    - cell "379484" [ref=f4e242]
+                    - cell "Solicitado" [ref=f4e243]
+                    - cell "—" [ref=f4e247]
+                    - cell [ref=f4e248]:
+                      - link "Ver estado" [ref=f4e250] [cursor=pointer]:
+                        - /url: /dashboard/estudios/mis-estudios/tracking/WvuYvFLDuQd49wKxJV9n
+              - generic [ref=f4e253]:
+                - paragraph [ref=f4e254]: 1–5 de 242
+                - generic [ref=f4e255]:
+                  - button "Página anterior" [disabled]
+                  - button "Página siguiente" [ref=f4e256] [cursor=pointer]
+          - alert [ref=f4e262]:
+            - generic [ref=f4e263]: Estudio eliminado
+  - status [ref=f4e266]
+```
+
+# Test source
+
+```ts
+  1771 | 		for (let i = 0; i < total; i++) {
+  1772 | 			const box = await elegirAll.nth(i).boundingBox();
+  1773 | 			if (!box) continue;
+  1774 | 			const delta = box.y - headingY;
+  1775 | 			if (delta >= -8 && delta < bestDelta) {
+  1776 | 				bestDelta = delta;
+  1777 | 				targetIndex = i;
+  1778 | 			}
+  1779 | 		}
+  1780 | 
+  1781 | 		const target =
+  1782 | 			targetIndex >= 0
+  1783 | 				? elegirAll.nth(targetIndex)
+  1784 | 				: this.page.getByRole('button', { name: /Elegir/i }).first();
+  1785 | 		await this.waitForVisible(target, 'botón "Elegir" de la vía recomendada', 20000);
+  1786 | 		await target.click({ timeout: ACTION_TIMEOUT_MS });
+  1787 | 		this.pageLogger.interaccion('Vía de nómina', 'Actualizar mi base del año anterior');
+  1788 | 	}
+  1789 | 
+  1790 | 	/** Descarga la base del año anterior validada y guarda una copia local. */
+  1791 | 	async downloadBaseValidada(): Promise<string> {
+  1792 | 		this.pageLogger.info('Descargando la base del año anterior ya validada');
+  1793 | 		// El texto del botón cambia según el año de corte (p. ej. "Descargar mi
+  1794 | 		// base 2024 validada" → otro año), por eso se hace match sólo por
+  1795 | 		// "Descargar" en lugar del nombre completo.
+  1796 | 		const downloadButton = this.page.getByRole('button', { name: /Descargar/i }).first();
+  1797 | 		await this.waitForVisible(downloadButton, 'botón "Descargar" de la base validada', SLOW_ACTION_TIMEOUT_MS);
+  1798 | 		const [download] = await Promise.all([
+  1799 | 			this.page.waitForEvent('download', { timeout: 60000 }),
+  1800 | 			downloadButton.click({ timeout: SLOW_ACTION_TIMEOUT_MS }),
+  1801 | 		]);
+  1802 | 		const outDir = 'test-results/downloads';
+  1803 | 		fs.mkdirSync(outDir, { recursive: true });
+  1804 | 		const filePath = path.join(outDir, download.suggestedFilename());
+  1805 | 		await download.saveAs(filePath);
+  1806 | 		this.pageLogger.exito(`Base descargada: ${download.suggestedFilename()}`);
+  1807 | 		return filePath;
+  1808 | 	}
+  1809 | 
+  1810 | 	/** Sube el archivo de nómina/base en el Paso 3 o el de pagos en el Paso 6. */
+  1811 | 	async uploadNominaFile(filePath: string, expectedFileName?: string, resultado?: Locator) {
+  1812 | 		const input = this.page.locator('input[type="file"]').last();
+  1813 | 		await input.waitFor({ state: 'attached', timeout: 30000 });
+  1814 | 		await input.setInputFiles(filePath, { timeout: SLOW_ACTION_TIMEOUT_MS });
+  1815 | 		const name = expectedFileName ?? path.basename(filePath);
+  1816 | 		this.pageLogger.info(`Archivo seleccionado: ${name}`);
+  1817 | 		await this.waitForArchivoProcesado(name, resultado);
+  1818 | 		this.pageLogger.exito(`Archivo procesado correctamente: ${name}`);
+  1819 | 	}
+  1820 | 
+  1821 | 	/**
+  1822 | 	 * Locator del "chip" (fila de la lista) con el nombre del archivo subido.
+  1823 | 	 *
+  1824 | 	 * Build `estudios v1.2.2` (2026-11-24T16:41Z) reemplazó el chip: el nombre ya
+  1825 | 	 * NO es un heading, se pinta como una fila de MUI List —
+  1826 | 	 * `<ul><li><p class="MuiListItemText-primary">caso1.xlsx</p>
+  1827 | 	 * <p>17.46 KB</p> … <button aria-label="Quitar archivo">
+  1828 | 	 * <button aria-label="Descargar archivo"></li></ul>` — observado en el trace
+  1829 | 	 * del run 45443939175 (snapshot inmediatamente posterior a `setInputFiles`).
+  1830 | 	 * Con `getByRole('heading')` el widget existía pero el locator nunca
+  1831 | 	 * resolvía y el caso fallaba a los 90 s.
+  1832 | 	 *
+  1833 | 	 * Se ancla al `listitem` que contiene el nombre Y el botón de quitar
+  1834 | 	 * archivo, para no confundirlo con el nombre repetido en otras zonas
+  1835 | 	 * (banner "Archivo procesado", resúmenes). El heading se conserva como
+  1836 | 	 * alternativa para builds anteriores del mismo widget.
+  1837 | 	 */
+  1838 | 	private archivoChipLocator(fileName: string): Locator {
+  1839 | 		const nombre = new RegExp(escapeRegExp(fileName), 'i');
+  1840 | 		const filaDelArchivo = this.page
+  1841 | 			.getByRole('listitem')
+  1842 | 			.filter({ has: this.page.getByRole('button', { name: /^(Quitar|Eliminar) archivo$/i }) })
+  1843 | 			.filter({ hasText: nombre });
+  1844 | 		return filaDelArchivo.or(this.page.getByRole('heading', { name: nombre })).first();
+  1845 | 	}
+  1846 | 
+  1847 | 	/**
+  1848 | 	 * Espera a que la app TERMINE de procesar el archivo subido.
+  1849 | 	 *
+  1850 | 	 * Al seleccionar el archivo la app muestra el chip con su nombre de
+  1851 | 	 * inmediato, pero el parseo/validación del libro corre después: durante ese
+  1852 | 	 * tiempo aparece el toast "Procesando archivo…", el overlay "Cargando…" y el
+  1853 | 	 * botón "Siguiente" permanece deshabilitado (>40s con la base de 17
+  1854 | 	 * trabajadores). Por eso NO basta con esperar el nombre del archivo.
+  1855 | 	 *
+  1856 | 	 * @param expectedFileName nombre del archivo mostrado por el widget
+  1857 | 	 * @param resultado        locator de la señal de "listo" propia del paso
+  1858 | 	 *                         (p. ej. botones "Quitar archivo"/"Descargar archivo")
+  1859 | 	 */
+  1860 | 	private async waitForArchivoProcesado(expectedFileName: string, resultado?: Locator, timeout = 240000) {
+  1861 | 		await expect(this.archivoChipLocator(expectedFileName)).toBeVisible({ timeout: 90000 });
+  1862 | 
+  1863 | 		const inicio = Date.now();
+  1864 | 		const procesando = this.page.getByText(/Procesando archivo/i).first();
+  1865 | 		await this.waitForHidden(procesando, 'indicador "Procesando archivo…"', timeout).catch(() => {
+  1866 | 			this.pageLogger.advertencia('El indicador "Procesando archivo…" no desapareció en el tiempo esperado');
+  1867 | 		});
+  1868 | 		this.pageLogger.espera(`Procesamiento del archivo finalizado (~${Math.round((Date.now() - inicio) / 1000)}s)`);
+  1869 | 
+  1870 | 		if (resultado) {
+> 1871 | 			await this.waitForVisible(resultado, 'resultado del procesamiento del archivo', timeout);
+       |               ^ Error: ⏱️ Timeout esperando resultado del procesamiento del archivo (estado=visible, 240000ms).
+  1872 | 		}
+  1873 | 	}
+  1874 | 
+  1875 | 	/**
+  1876 | 	 * PASO 4 — Etapa B · Parámetros e información (2/4):
+  1877 | 	 * "Esto entendimos de tu información" (resumen de la nómina parseada).
+  1878 | 	 *
+  1879 | 	 * El rediseño convirtió el paso en un mini-stepper de cuatro sub-pasos:
+  1880 | 	 *   1) "Nómina de activos"   — resumen por tiempo de servicio (`verifyResumenTiempoServicio`).
+  1881 | 	 *   2) "Inconsistencias"     — tarjetas pendientes de revisar que se aprueban con "Aprobar".
+  1882 | 	 *   3) "Desvinculaciones"    — tarjetas con los desvinculados de cada tramo: hay que marcar
+  1883 | 	 *      todas sus filas ("Seleccionar todos: …") y asignarles el motivo con el desplegable
+  1884 | 	 *      `aria-label="Cambiar motivo (N seleccionados)"`.
+  1885 | 	 *   4) "Confirmación"        — "Resumen de validación" + checkbox obligatorio
+  1886 | 	 *      `Confirmo que esta información refleja mi nómina al cierre del período.`
+  1887 | 	 *
+  1888 | 	 * Cada sub-paso con contenido se cierra con **"Guardar y avanzar"**, que sólo se habilita
+  1889 | 	 * cuando lo que muestra el sub-paso actual está resuelto, y el siguiente sub-paso **no existe
+  1890 | 	 * hasta pulsarlo**. Por eso el método recorre el mini-stepper: mientras no aparezca el checkbox
+  1891 | 	 * de confirmación resuelve lo que bloquee el sub-paso visible (inconsistencias y
+  1892 | 	 * desvinculaciones) antes de volver a pulsar "Guardar y avanzar". En las nóminas que no
+  1893 | 	 * traen nada que revisar el checkbox aparece en la primera vuelta.
+  1894 | 	 *
+  1895 | 	 * Ojo: "Confirmación" es el último sub-paso y la app **no pinta "Guardar y avanzar"** en él
+  1896 | 	 * (`StepperValidacion` sólo lo ofrece mientras queden sub-pasos por delante): ahí el avance es
+  1897 | 	 * el "Siguiente" del asistente.
+  1898 | 	 *
+  1899 | 	 * Mientras el checkbox siga sin marcar el botón "Siguiente" permanece deshabilitado.
+  1900 | 	 */
+  1901 | 	async confirmNominaSummary(entre1_10?: string, entre10_25?: string) {
+  1902 | 		this.pageLogger.paso(4, 'Confirmando el resumen de la nómina');
+  1903 | 		// v2.0.3: las variantes sin comparación previa ("Es el primer estudio
+  1904 | 		// actuarial de tu empresa" / "Tu empresa inicia operaciones en el año de
+  1905 | 		// valoración") muestran **"No necesitas validar tu nómina"** con
+  1906 | 		// "Siguiente" ya habilitado; el texto anterior ("Este paso no aplica a tu
+  1907 | 		// empresa") ya no se pinta. Sin esta detección el flujo caía en la
+  1908 | 		// aserción `toBeDisabled` y fallaban TC02-02/04/05/06/09/13/21-26/29/32/01-H
+  1909 | 		// (run local del 2026-12-04).
+  1910 | 		const pasoNoAplica = this.page
+  1911 | 			.getByText(/Este paso no aplica a tu empresa|No necesitas validar tu nómina/i)
+  1912 | 			.first();
+  1913 | 		// Margen corto: el contenido del paso se hidrata justo después de cambiar
+  1914 | 		// la URL y en el flujo normal esta señal nunca aparece.
+  1915 | 		if (await pasoNoAplica.waitFor({ state: 'visible', timeout: 3000 }).then(() => true).catch(() => false)) {
+  1916 | 			this.pageLogger.info('La aplicación indica que la revisión de nómina no aplica; se continúa sin confirmación.');
+  1917 | 			return;
+  1918 | 		}
+  1919 | 
+  1920 | 		// Validación del resumen "Nómina de activos" (por tiempo de servicio) DESACTIVADA:
+  1921 | 		// el rediseño aún no pinta esa región (ACTAF-5563) y hacía fallar el Paso 4 por
+  1922 | 		// timeout. El flujo sólo pasa a marcar el checkbox obligatorio de "Confirmación".
+  1923 | 		// Para reactivarla, descomentar la llamada (y las de `verifyResumenTiempoServicio`
+  1924 | 		// en los workflows) o ejecutar `verifyStep4Summary` explícitamente.
+  1925 | 		// if (entre1_10 !== undefined || entre10_25 !== undefined) {
+  1926 | 		// 	await this.verifyStep4Summary(entre1_10, entre10_25);
+  1927 | 		// }
+  1928 | 		void entre1_10;
+  1929 | 		void entre10_25;
+  1930 | 
+  1931 | 		// 1) Con el sub-paso "Confirmación" pendiente, "Siguiente" NO está disponible.
+  1932 | 		await expect(this.nextButton).toBeDisabled({ timeout: 15000 });
+  1933 | 
+  1934 | 		// 2) Recorrer el mini-stepper ("Nómina de activos" → … → "Confirmación") resolviendo
+  1935 | 		//    lo que bloquee cada sub-paso antes de pulsar "Guardar y avanzar".
+  1936 | 		const confirmacion = this.page.getByRole('checkbox', { name: /Confirmo que esta información/i });
+  1937 | 		for (let vuelta = 1; vuelta <= PASO4_MAX_VUELTAS; vuelta++) {
+  1938 | 			if (await confirmacion.isVisible().catch(() => false)) break;
+  1939 | 			await this.resolverSubpasoPaso4();
+  1940 | 			// Al resolver el último sub-paso con contenido ("Desvinculaciones") la app abre
+  1941 | 			// "Confirmación", que ya no ofrece "Guardar y avanzar" (al ser el último sub-paso su
+  1942 | 			// control de avance es el "Siguiente" del asistente, habilitado al marcar el checkbox).
+  1943 | 			if ((await confirmacion.count()) > 0) break;
+  1944 | 			await this.clickGuardarYAvanzarPaso4();
+  1945 | 		}
+  1946 | 
+  1947 | 		// 3) Marcar el checkbox obligatorio; al marcarlo se habilita "Siguiente".
+  1948 | 		await this.waitForVisible(confirmacion, 'checkbox "Confirmo que esta información refleja mi nómina al cierre del período"', 20000);
+  1949 | 		await this.setCheckbox(confirmacion);
+  1950 | 		await expect(this.nextButton).toBeEnabled({ timeout: 20000 });
+  1951 | 		this.pageLogger.exito('Resumen de nómina confirmado');
+  1952 | 	}
+  1953 | 
+  1954 | 	/**
+  1955 | 	 * Deja resuelto el sub-paso visible del Paso 4 (aprobar las tarjetas de "Inconsistencias"
+  1956 | 	 * y asignar el motivo a las de "Desvinculaciones") con "Guardar y avanzar" habilitado.
+  1957 | 	 *
+  1958 | 	 * La app pinta el mini-stepper antes que las tarjetas del sub-paso, así que una primera
+  1959 | 	 * pasada puede no encontrar todavía nada que resolver y dejar el botón deshabilitado
+  1960 | 	 * (parece que al sub-paso no le falta nada cuando en realidad aún no terminó de cargar):
+  1961 | 	 * mientras "Guardar y avanzar" siga deshabilitado se vuelve a intentar.
+  1962 | 	 */
+  1963 | 	private async resolverSubpasoPaso4(): Promise<void> {
+  1964 | 		const intentos = 3;
+  1965 | 		for (let intento = 1; intento <= intentos; intento++) {
+  1966 | 			// "Confirmación" es el último sub-paso y no tiene "Guardar y avanzar": no hay nada
+  1967 | 			// que resolver aquí, el avance lo da el checkbox obligatorio.
+  1968 | 			if (await this.esSubpasoConfirmacionPaso4()) return;
+  1969 | 			const inconsistencias = await this.aprobarInconsistenciasPaso4();
+  1970 | 			const { resueltas: desvinculaciones, motivoEvaluado } = await this.asignarMotivoDesvinculacionesPaso4();
+  1971 | 			if (inconsistencias + desvinculaciones > 0) {
+```

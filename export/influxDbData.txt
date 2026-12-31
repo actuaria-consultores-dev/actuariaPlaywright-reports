@@ -1,0 +1,14 @@
+launch_status failed=7 1798716028000000000
+launch_status broken=0 1798716028000000000
+launch_status passed=32 1798716028000000000
+launch_status skipped=1 1798716028000000000
+launch_status unknown=0 1798716028000000000
+launch_time duration=1077390 1798716028000000000
+launch_time min_duration=5018 1798716028000000000
+launch_time max_duration=308599 1798716028000000000
+launch_time sum_duration=1466869 1798716028000000000
+launch_problems 🐞_defecto_funcional_(aserción)=4 1798716028000000000
+launch_problems 🛠️_locator_/_cambio_de_ui_(mantenimiento_del_test)=2 1798716028000000000
+launch_problems ❓_sin_clasificar_(revisar)=1 1798716028000000000
+launch_retries retries=7 1798716028000000000
+launch_retries run=40 1798716028000000000
